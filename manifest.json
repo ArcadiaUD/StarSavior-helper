@@ -9,36 +9,36 @@
   "notes": ""
  },
  "data": {
-  "version": "2026-11-13.1",
+  "version": "2026-12-03.1",
   "min_app_version": "3.1.0",
-  "released_at": "2026-11-13T09:40:01+08:00",
-  "package_url": "https://github.com/ArcadiaUD/StarSavior-helper/releases/download/data-2026-11-13.1/data-2026-11-13.1.zip",
-  "package_size": 36452759,
-  "sha256": "cc9c719574b0932a9744d4ff7c30c28061ee370d1410fa860a118766bca13e16",
-  "total_size": 53942852,
-  "file_count": 1613,
+  "released_at": "2026-12-03T17:54:35+08:00",
+  "package_url": "https://github.com/ArcadiaUD/StarSavior-helper/releases/download/data-2026-12-03.1/data-2026-12-03.1.zip",
+  "package_size": 40282268,
+  "sha256": "fe56e118bf5a3cd31a5067ddd47dabda9d63d6876f6dc52962eba06d49dff0ac",
+  "total_size": 58721088,
+  "file_count": 1776,
   "stats": {
    "characters": 48,
-   "arcanas": 87,
+   "arcanas": 88,
    "roster": 48,
-   "potentials": 233,
+   "potentials": 235,
    "unreleased": 6,
    "operations": 85,
    "corridors": 4,
    "hunts": 3,
    "equipment": 71,
    "break_skills": 8,
-   "status_effects": 329,
-   "titles": 116,
-   "events": 24,
-   "bosses": 661,
-   "assets_cards": 87,
-   "assets_faces": 68,
-   "assets_portraits": 69,
-   "codex_icons": 1098,
-   "kb_events": 1277,
-   "option_index": 450,
-   "option_index_twn": 446
+   "status_effects": 339,
+   "titles": 119,
+   "events": 25,
+   "bosses": 667,
+   "assets_cards": 88,
+   "assets_faces": 71,
+   "assets_portraits": 195,
+   "codex_icons": 1131,
+   "kb_events": 1280,
+   "option_index": 452,
+   "option_index_twn": 448
   },
   "files": {
    "assets/app.ico": {
@@ -365,6 +365,10 @@
     "size": 8506,
     "sha256": "914bc7bf0f9242fd3e2788f812024cdf5ab7273f2d38f70cdf2d0dd5355fb1b9"
    },
+   "assets/cards/7106401.webp": {
+    "size": 10812,
+    "sha256": "1cc1f3d34bdb53a396db7b1e0edcb90dd2ff1c60582ba577669df8d5f532bb25"
+   },
    "assets/cards/7150101.webp": {
     "size": 11394,
     "sha256": "8a6688525482f2f226d5444bcd8286b05d97bf67c9a411642e2abf4d3fe10036"
@@ -472,6 +476,10 @@
    "assets/codex/BUFF_BUNNY_KNIGHT_1.webp": {
     "size": 1826,
     "sha256": "df3d6e28f1cd8bf81c93d6d4a76d3ee91cb7234894c6996dc93f89cf7ae39da2"
+   },
+   "assets/codex/BUFF_CATHARSIS.webp": {
+    "size": 1724,
+    "sha256": "32637c837d2cd30d0db2f1bcdca4b9f10c9d438f54a8cacac060004c828c0b82"
    },
    "assets/codex/BUFF_CELESTIAL_ART_STRATEGY.webp": {
     "size": 1904,
@@ -612,6 +620,18 @@
    "assets/codex/BUFF_ELECTRIC_SHOCK.webp": {
     "size": 2034,
     "sha256": "34012e64c95d440a067e63eb7659d96c11977008723732d14374a1a4ebad2c67"
+   },
+   "assets/codex/BUFF_EMPTINESS_VEIL.webp": {
+    "size": 1646,
+    "sha256": "6999acf3f91178b1ac4b39359382b026658b2f078ebe837f5b0e969ec177db9c"
+   },
+   "assets/codex/BUFF_END_NIGHT.webp": {
+    "size": 1728,
+    "sha256": "907044babc46965f2569517b6aa3983e5a01deb3a5f3231a1cca8575ee276a8d"
+   },
+   "assets/codex/BUFF_END_STEP.webp": {
+    "size": 1522,
+    "sha256": "b94432b8a3d0e24131be53e12782eb3c6897e7245d936ac138b41a294ffbc2fe"
    },
    "assets/codex/BUFF_ERODE_WILL.webp": {
     "size": 1966,
@@ -789,6 +809,10 @@
     "size": 1714,
     "sha256": "9f4e786a3d9b13a6557a121774720d11ca2aeaf864241a14438eaa05f42bc635"
    },
+   "assets/codex/BUFF_MELODY.webp": {
+    "size": 1764,
+    "sha256": "9f171f79be382e2d55888167aa44627aa3d0dc65a06e37c9d04d535a9cfb939f"
+   },
    "assets/codex/BUFF_MONASTIR_RULES.webp": {
     "size": 1782,
     "sha256": "c239bc6007f86e9914bd56d4221b5dbc7dee2d525589e98cf739168832bae09a"
@@ -809,6 +833,10 @@
     "size": 1806,
     "sha256": "542294456be45fc098796cebc31aa99cf2159aba4d5521b63fcdd72000793eed"
    },
+   "assets/codex/BUFF_NOCTURNE.webp": {
+    "size": 1376,
+    "sha256": "b25da5a3ca92efb45fb106eee02d235f8307f012ecb1426d236db6bdeff884af"
+   },
    "assets/codex/BUFF_NORMAL_BALL.webp": {
     "size": 1880,
     "sha256": "a24686b92b937dc3e57691b0fb5a03d6c5bad119a8f1a81f143837105453f7d8"
@@ -816,6 +844,10 @@
    "assets/codex/BUFF_OMEGA_CARD.webp": {
     "size": 1924,
     "sha256": "246eee840c97c0a402326f398d1cadede85f398e61cf32f94cd73fac43cad415"
+   },
+   "assets/codex/BUFF_OMINOUS_PROTECTION.webp": {
+    "size": 1624,
+    "sha256": "ab823f583fc26c3d5428ab31bb9b1c9bf720220ac9ca07d23fe86f0ecd637c22"
    },
    "assets/codex/BUFF_ORBITAL_ARRAY_OMEGA.webp": {
     "size": 1602,
@@ -828,6 +860,10 @@
    "assets/codex/BUFF_OVER_CLOCK.webp": {
     "size": 1632,
     "sha256": "4fc4d5c0a7d3c66aa5201180e26ab17f6b98484a35b8ee75c2c46b19fb8f6c20"
+   },
+   "assets/codex/BUFF_PATHOS.webp": {
+    "size": 1618,
+    "sha256": "cb3b6069da9007f4132925e1bde7f9e8a7e01175a53c0e3b0b3a45254411b030"
    },
    "assets/codex/BUFF_PERSES_SWORD_1.webp": {
     "size": 1328,
@@ -1197,6 +1233,10 @@
     "size": 1204,
     "sha256": "e4e31d801befb16e7ffc601a038f2ef88730206c500580300c745842ba8a37bf"
    },
+   "assets/codex/DEBUFF_DISTORT_PHASE.webp": {
+    "size": 1434,
+    "sha256": "aa6c03f34d55aa28c221009f91eca74fdc402b95d52dfedd72876d0a96c6c2bc"
+   },
    "assets/codex/DEBUFF_DULL_FANG.webp": {
     "size": 1320,
     "sha256": "c4f9328bcef4602e46bbf09070b3e72ccd6f4461c250977b41b7641bc34b84f1"
@@ -1208,6 +1248,10 @@
    "assets/codex/DEBUFF_EFFECT_EVADE_DECREASE.webp": {
     "size": 1342,
     "sha256": "9b0820c2598b8060348c30dbbbf566917d0fc2b05aa607e8d71c9a36c3cf0b14"
+   },
+   "assets/codex/DEBUFF_END_LAYOFF.webp": {
+    "size": 1192,
+    "sha256": "8a6c13fc3889d3dba5de4524f014dc4230f28c7e3f04d349a11126c1de733359"
    },
    "assets/codex/DEBUFF_EVADE_DECREASE.webp": {
     "size": 1152,
@@ -1881,6 +1925,22 @@
     "size": 18852,
     "sha256": "602c3bce407be435ccde9e968ba8cc2ad80d65a8f384d1a45970267edc75710e"
    },
+   "assets/codex/NKM_UNIT_S_DRESS_DRAGON_ILLUST.webp": {
+    "size": 48950,
+    "sha256": "03c00425190ce98be21649dd2a9c8985e7067a995f7eb3733d69d2e94c9279c2"
+   },
+   "assets/codex/NKM_UNIT_S_DRESS_DRAGON_ILLUST_UI.webp": {
+    "size": 21310,
+    "sha256": "161b9bf168518dd4d81540b6bb1611219296ee59565575107535a949271cfc88"
+   },
+   "assets/codex/NKM_UNIT_S_DRESS_LANTERN_ILLUST.webp": {
+    "size": 37088,
+    "sha256": "d7f136ce99a01640f557e6864a2529853ba17eb06cc10114596d8b44c7e6b1a1"
+   },
+   "assets/codex/NKM_UNIT_S_DRESS_LANTERN_ILLUST_UI.webp": {
+    "size": 31088,
+    "sha256": "cfaeee3cc09681fdd26f2295529ea623a8958e48d53b2de528c8047239c13707"
+   },
    "assets/codex/NKM_UNIT_S_DRESS_STRANIS_ILLUST.webp": {
     "size": 39434,
     "sha256": "874bb3490423519d93702681ed950ba4923de1f15c5beeff229203cecbdc7a5b"
@@ -2128,6 +2188,14 @@
    "assets/codex/NKM_UNIT_S_SAINTESS_ELF_ILLUST_UI.webp": {
     "size": 51000,
     "sha256": "2f320e1f8792b94e7c2b40d97b6c13c4bd9c1b478453625e6b80e5c7eefa6264"
+   },
+   "assets/codex/NKM_UNIT_S_SKIN_DRESS_DRAGON_VARIANT_WHITE_ILLUST.webp": {
+    "size": 49928,
+    "sha256": "54ce5eadf7d5a99aa5460139b8f492d6aaab07e698a15d1f8a33ec1cbb147d4f"
+   },
+   "assets/codex/NKM_UNIT_S_SKIN_DRESS_DRAGON_VARIANT_WHITE_ILLUST_UI.webp": {
+    "size": 21832,
+    "sha256": "15a484f47aa2fdfddf9788f200b963d092d04aa779e0bba5123a4bb49dd8e767"
    },
    "assets/codex/NKM_UNIT_S_SKIN_FLOWER_GAUNTLET_VARIANT_BLACK_ILLUST.webp": {
     "size": 62112,
@@ -2832,6 +2900,38 @@
    "assets/codex/SKILL_DETECTIVE_WATSON_UNIQUE_PASSIVE.webp": {
     "size": 1566,
     "sha256": "a22a0c07a823fdc46fcb3717791d0402fc32e1ad2cc100dac781dbfa5241d0c2"
+   },
+   "assets/codex/SKILL_DRESS_DRAGON_ATTACK.webp": {
+    "size": 2542,
+    "sha256": "84195a853556594602a50758411e4384152f80cae27d89f29ef4a39c80c7eb6a"
+   },
+   "assets/codex/SKILL_DRESS_DRAGON_HYPER.webp": {
+    "size": 2858,
+    "sha256": "9861664e2d15ecb2de2e817703478c7326f3316f3ca88cd92a2efa6df322f00f"
+   },
+   "assets/codex/SKILL_DRESS_DRAGON_SPECIAL.webp": {
+    "size": 3180,
+    "sha256": "1f5e4db80e6418e8719e607d26d845ece03f8c2b19665efa072d45de7aa81925"
+   },
+   "assets/codex/SKILL_DRESS_DRAGON_UNIQUE_PASSIVE.webp": {
+    "size": 1652,
+    "sha256": "f34fa0a2913502091bdd7d3237ef4071dce9e386f3de9443bb24aa6adbfdfc32"
+   },
+   "assets/codex/SKILL_DRESS_LANTERN_ATTACK.webp": {
+    "size": 2116,
+    "sha256": "40f1e4d56856ee6a0c0478affa67b2a4c56377c66e444c696fa9061f1dd91907"
+   },
+   "assets/codex/SKILL_DRESS_LANTERN_HYPER.webp": {
+    "size": 3146,
+    "sha256": "a7822b531e7ce7c90ce0edc107848b0ca0c7ab86b6e7e575b209d07fdf379c7a"
+   },
+   "assets/codex/SKILL_DRESS_LANTERN_SPECIAL.webp": {
+    "size": 3004,
+    "sha256": "a4a3623b0f07f1dabf4d5fbf766b06c8ab1faaee69bbcb5e1efaf371fc628345"
+   },
+   "assets/codex/SKILL_DRESS_LANTERN_UNIQUE_PASSIVE.webp": {
+    "size": 1774,
+    "sha256": "485edef9461d2f001ea1370ec65422dfe8f31390a8e52365c2b609ea9030896c"
    },
    "assets/codex/SKILL_DRESS_STRANIS_ATTACK.webp": {
     "size": 2448,
@@ -3673,6 +3773,10 @@
     "size": 7420,
     "sha256": "6230089f7dae8c5fb43a0ca9f7b97e847f704633589849df115786c10baa6f51"
    },
+   "assets/codex/TAB_EVENT_ROYAL.webp": {
+    "size": 8058,
+    "sha256": "dd5674fdf7bf3648a82e1b4a8f0136088b014b18a457b73983f14d7ef28e34a9"
+   },
    "assets/codex/TAB_EVENT_STARTRAIL.webp": {
     "size": 6848,
     "sha256": "f3d811987f0c83d50af3364143916615c8448d96c3687a4b6a90c86c41e76d3f"
@@ -3945,6 +4049,14 @@
     "size": 7956,
     "sha256": "84595c0b6c3c365228c633c79e1b95300751854b4d250c0bee3ba6b3cca03428"
    },
+   "assets/codex/UFS_NKM_UNIT_S_DRESS_DRAGON.webp": {
+    "size": 8490,
+    "sha256": "a8ed5b0cf9c05bac6c27ed28944b2b12213890f4f853b9409a584c8ed77d1dda"
+   },
+   "assets/codex/UFS_NKM_UNIT_S_DRESS_LANTERN.webp": {
+    "size": 6422,
+    "sha256": "f94619b8628928d4c18b59a977ee834d15a995a572baa812c18594763db022c3"
+   },
    "assets/codex/UFS_NKM_UNIT_S_DRESS_STRANIS.webp": {
     "size": 7968,
     "sha256": "97ef97bec707065593258bce80ac6a5abe937f39d139aef8c6b3a30c68fb7396"
@@ -4076,6 +4188,10 @@
    "assets/codex/UFS_NKM_UNIT_S_SAINTESS_ELF.webp": {
     "size": 7176,
     "sha256": "37b57844829da4f96117c27db268ccf9aee5d697df875b423ebfcd611bbf5582"
+   },
+   "assets/codex/UFS_NKM_UNIT_S_SKIN_DRESS_DRAGON_VARIANT_WHITE.webp": {
+    "size": 8240,
+    "sha256": "10ca171abead617053191f76e790d81ed7789575405dc3271ccb16a04bb1313f"
    },
    "assets/codex/UFS_NKM_UNIT_S_SKIN_FLOWER_GAUNTLET_VARIANT_BLACK.webp": {
     "size": 7324,
@@ -4229,6 +4345,14 @@
     "size": 33936,
     "sha256": "609034f1a1df34e6b069d862684a44c99420a093c75024a6f08590898dfdeb62"
    },
+   "assets/codex/UF_NKM_UNIT_S_DRESS_DRAGON.webp": {
+    "size": 33614,
+    "sha256": "5b0478bf9b9ed9f3f61b892a8eb9e10e92afbd6b227b14b919b6416a6126bf8d"
+   },
+   "assets/codex/UF_NKM_UNIT_S_DRESS_LANTERN.webp": {
+    "size": 29376,
+    "sha256": "d7cde7573e45962c9e52091069793d30ea556b57dfe8c0b6b9d1ab2dc88e4b27"
+   },
    "assets/codex/UF_NKM_UNIT_S_DRESS_STRANIS.webp": {
     "size": 25766,
     "sha256": "ee569eedf376eea5f8f3c363842ce1a491e5dbf417017446fef19c09e65ce1c8"
@@ -4352,6 +4476,10 @@
    "assets/codex/UF_NKM_UNIT_S_SAINTESS_ELF.webp": {
     "size": 31702,
     "sha256": "269f4ca272c8972931a62d80d242fc50ba1c4da3d58bc590e590fc425bbbb448"
+   },
+   "assets/codex/UF_NKM_UNIT_S_SKIN_DRESS_DRAGON_VARIANT_WHITE.webp": {
+    "size": 33738,
+    "sha256": "955e02c3fbcae068213a7c2144aabd77dc6dce8d7445980346f615791afcbb01"
    },
    "assets/codex/UF_NKM_UNIT_S_SKIN_FLOWER_GAUNTLET_VARIANT_BLACK.webp": {
     "size": 32092,
@@ -4532,6 +4660,14 @@
    "assets/codex/UI_PROFILE_TITLE_BG_DETECTIVE_WATSON.webp": {
     "size": 3450,
     "sha256": "562fddb130ddf25ad9ea430daabd4db94a8088ec5186d4c60fd80ecece3193e1"
+   },
+   "assets/codex/UI_PROFILE_TITLE_BG_DRESS_DRAGON.webp": {
+    "size": 3380,
+    "sha256": "b828a062678164a89d498cdf80524505db57ace4373b55e46daebec7a43a33dd"
+   },
+   "assets/codex/UI_PROFILE_TITLE_BG_DRESS_LANTERN.webp": {
+    "size": 3322,
+    "sha256": "f4da25d0ba149547bfd0970fc1c2edeaed68cf0472bb02d1e185eb7ca37d87ad"
    },
    "assets/codex/UI_PROFILE_TITLE_BG_DRESS_STRANIS.webp": {
     "size": 3338,
@@ -4802,8 +4938,8 @@
     "sha256": "598869f01e8a9fbec6d2c9bb3da1aece80617c6ff5f60d5a1b9324140a16d531"
    },
    "assets/codex_index.json": {
-    "size": 135216,
-    "sha256": "ec8cf8be4d4b44bfcebe1c91f2b240e58285534d0a4f55d74e19dad57812cf18"
+    "size": 139119,
+    "sha256": "4146858c8bbc8cf0d92401427aec87815fb1b9693573961a86a6e386dd5f8399"
    },
    "assets/faces/UFS_NKM_UNIT_S_APOSTLE_GILLE.webp": {
     "size": 5808,
@@ -4868,6 +5004,14 @@
    "assets/faces/UFS_NKM_UNIT_S_DETECTIVE_WATSON.webp": {
     "size": 8460,
     "sha256": "93319173126cd3e1d83d6e2dc6798ecc7b940394b20817e14a8650b7227eab4b"
+   },
+   "assets/faces/UFS_NKM_UNIT_S_DRESS_DRAGON.webp": {
+    "size": 9032,
+    "sha256": "eee204a46f8899d5a3ecb209ce1385c59b46a0c761377569e8aa94fa6c25d0c6"
+   },
+   "assets/faces/UFS_NKM_UNIT_S_DRESS_LANTERN.webp": {
+    "size": 7044,
+    "sha256": "afce809579b13b914dd613b217f1cb0aeb4acd21b84aeec82988faa9e7a53b4f"
    },
    "assets/faces/UFS_NKM_UNIT_S_DRESS_STRANIS.webp": {
     "size": 8436,
@@ -4989,6 +5133,10 @@
     "size": 7700,
     "sha256": "5a0e8311a4f01e24150907a9a5d4220e688e5c300652427733341c32ead74809"
    },
+   "assets/faces/UFS_NKM_UNIT_S_SKIN_DRESS_DRAGON_VARIANT_WHITE.webp": {
+    "size": 8846,
+    "sha256": "f2104634d53823dee9b599d89b904b95cf7c1dc9889d542b7b9eab4d79cde6d9"
+   },
    "assets/faces/UFS_NKM_UNIT_S_SKIN_FLOWER_GAUNTLET_VARIANT_BLACK.webp": {
     "size": 7842,
     "sha256": "869af2697abd28d47d93a377ad305b58b1b696aa7262bc549e917a93f7c83577"
@@ -5078,8 +5226,388 @@
     "sha256": "a8558e2fedc670bd6b650f61b67be8a73d0b8b639d815fb095ce9bb979084480"
    },
    "assets/index.json": {
-    "size": 15630,
-    "sha256": "cfddc52597412b860a924054c122ad6decdb98919c851d9139b7e45b4f7fd5e1"
+    "size": 51874,
+    "sha256": "fe51d28a5a0c602362fe13f19bb3f3eeb735f7a08d70761cdc1ba801a77b09c7"
+   },
+   "assets/portraits/NKM_UNIT_S_APOSTLE_GILLE_ILLUST.webp": {
+    "size": 24312,
+    "sha256": "17a021686e9a87969991519ad255fceeb3dca30c2d9348a95cb4125138dce641"
+   },
+   "assets/portraits/NKM_UNIT_S_APOSTLE_GILLE_ILLUST_UI.webp": {
+    "size": 24778,
+    "sha256": "c109662d64ae598dc9e501cf7e83981ecf6bc495b1002f19a48d050e90f66f1b"
+   },
+   "assets/portraits/NKM_UNIT_S_APOSTLE_TYRIA_ILLUST.webp": {
+    "size": 25496,
+    "sha256": "c7075729755eb56e77424b1c6d80e859e92cb6dfefcf441e8bf6f7c026a08bce"
+   },
+   "assets/portraits/NKM_UNIT_S_APOSTLE_TYRIA_ILLUST_UI.webp": {
+    "size": 26990,
+    "sha256": "5c6e944826496113849fe2b0e576b1d7abb0711d3ed44330c7d2d9562d1cd029"
+   },
+   "assets/portraits/NKM_UNIT_S_BUNNY_KNIGHT_ILLUST.webp": {
+    "size": 20638,
+    "sha256": "6a3a4c9ef7341b9d8f8b89ad1ccbb0835df2148761eebb791eabf2be13e989f6"
+   },
+   "assets/portraits/NKM_UNIT_S_BUNNY_KNIGHT_ILLUST_UI.webp": {
+    "size": 24010,
+    "sha256": "fda0be9ca776bed149296b0f85ea097f41ef40fde86a92dafbacdb36ed4e4769"
+   },
+   "assets/portraits/NKM_UNIT_S_BUNNY_PRAY_ILLUST.webp": {
+    "size": 20096,
+    "sha256": "cfdf3646a1c6d981d9d907e3e8b8361be67e58b3a1669c73b45e720ba9f8d4d5"
+   },
+   "assets/portraits/NKM_UNIT_S_BUNNY_PRAY_ILLUST_UI.webp": {
+    "size": 13560,
+    "sha256": "bd820c29ae64a7ac27d4a1ae5c7307aaa9212bd03ec5858e8fe3251ff8e008f1"
+   },
+   "assets/portraits/NKM_UNIT_S_BUNNY_SCISSORS_ILLUST.webp": {
+    "size": 21432,
+    "sha256": "72571f08ba1afcbe29ad12a6d2753936a0da08a7ce7a149385e62943d421d2fd"
+   },
+   "assets/portraits/NKM_UNIT_S_BUNNY_SCISSORS_ILLUST_UI.webp": {
+    "size": 19852,
+    "sha256": "37511ef1aa99a815e039f9a206c07bbd40ac074ce03cfbd08759d8a97d24afcb"
+   },
+   "assets/portraits/NKM_UNIT_S_BUNNY_SPEAR_ILLUST.webp": {
+    "size": 24324,
+    "sha256": "6bc838f18704f84b672a4c381dc653b34a3128b86f08166438e2d20454e8fa59"
+   },
+   "assets/portraits/NKM_UNIT_S_BUNNY_SPEAR_ILLUST_UI.webp": {
+    "size": 23626,
+    "sha256": "3171efbe00d692534d11f957ea61b0e6379a9b5741c7d9f696527e6c9b67d509"
+   },
+   "assets/portraits/NKM_UNIT_S_CONSTRUCT_BOMB_ILLUST.webp": {
+    "size": 25680,
+    "sha256": "86935c8fa3f366b6d410fc0fcfeca71de775d380357dafa91994b1af4076fcbb"
+   },
+   "assets/portraits/NKM_UNIT_S_CONSTRUCT_BOMB_ILLUST_UI.webp": {
+    "size": 21800,
+    "sha256": "595a4c142fdd28c522147c0c2c72a897b458c33696227d5243a14caa93fce143"
+   },
+   "assets/portraits/NKM_UNIT_S_CONSTRUCT_GADGET_ILLUST.webp": {
+    "size": 20198,
+    "sha256": "a0f24d8fcd723f319f1532f8e5cf364255490fc7b8e043014c7530c1fbeeb164"
+   },
+   "assets/portraits/NKM_UNIT_S_CONSTRUCT_GADGET_ILLUST_UI.webp": {
+    "size": 25936,
+    "sha256": "ae5db5781c5079fdc7cee27d1994aeabc823bc318c1561bdac9959e0e0b55a8d"
+   },
+   "assets/portraits/NKM_UNIT_S_CONSTRUCT_WRENCH_ILLUST.webp": {
+    "size": 37352,
+    "sha256": "41705ba622d3f91b95369d094b653f42b32d72c0a971f4d93a9dd04e4c6f0e6f"
+   },
+   "assets/portraits/NKM_UNIT_S_CONSTRUCT_WRENCH_ILLUST_UI.webp": {
+    "size": 18644,
+    "sha256": "282fb8f0c6867eb3cb01e29ed06ff6cf1e780d2c724d123b9e045d8a38858841"
+   },
+   "assets/portraits/NKM_UNIT_S_COUNTERSIDE_HILDE_ILLUST.webp": {
+    "size": 24290,
+    "sha256": "5f5fb727bac9d64c0b04ac303ee0a3e245a4724412a39c24d9e273be2bbdeb11"
+   },
+   "assets/portraits/NKM_UNIT_S_COUNTERSIDE_HILDE_ILLUST_UI.webp": {
+    "size": 18078,
+    "sha256": "f91dbc058420e25c6752aa9cef859c47441c54bfbb911ccca61b06fafc6763ba"
+   },
+   "assets/portraits/NKM_UNIT_S_COUNTERSIDE_MINA_ILLUST.webp": {
+    "size": 22220,
+    "sha256": "b36266e4d002a852fe3b88bb68e4b2d77dd26d6972882a74ddb7f71562b314ec"
+   },
+   "assets/portraits/NKM_UNIT_S_COUNTERSIDE_MINA_ILLUST_UI.webp": {
+    "size": 21546,
+    "sha256": "cb04a4cdc2bd7c6daf8c0450c2908c9f09148d17e5df665f63fbc418f10e5c4a"
+   },
+   "assets/portraits/NKM_UNIT_S_COUNTERSIDE_ROSARIA_ILLUST.webp": {
+    "size": 33174,
+    "sha256": "77052846bdc9a65f9d1a7fbdda0686fc82081fae91cb02d0575482ee95d360b7"
+   },
+   "assets/portraits/NKM_UNIT_S_COUNTERSIDE_ROSARIA_ILLUST_UI.webp": {
+    "size": 25304,
+    "sha256": "aa00bf1150337bc5a7180ec58b0ebf788cf9281424758cf286625312d8e89d5d"
+   },
+   "assets/portraits/NKM_UNIT_S_DARK_UNKNOWN_ILLUST.webp": {
+    "size": 40052,
+    "sha256": "d20ce4d3b9d5c73cbeff5166e39062fe3084250c607ee58a58f4c37a8643d26d"
+   },
+   "assets/portraits/NKM_UNIT_S_DARK_UNKNOWN_ILLUST_UI.webp": {
+    "size": 34752,
+    "sha256": "23ba9db29ba2ae63a8b9e16621db5867be7a539c4b540681569e94a0a6605c6f"
+   },
+   "assets/portraits/NKM_UNIT_S_DETECTIVE_PROFESSOR_ILLUST.webp": {
+    "size": 17774,
+    "sha256": "08d224baac0061cd7df0b36d7e281e602957c9904824ec62af74139f597f4b9d"
+   },
+   "assets/portraits/NKM_UNIT_S_DETECTIVE_PROFESSOR_ILLUST_UI.webp": {
+    "size": 25546,
+    "sha256": "93b104809f556a67c8d071ab7824c5e43ca3519c3370c79881f4d1a8ffe5329d"
+   },
+   "assets/portraits/NKM_UNIT_S_DETECTIVE_SHERIFF_ILLUST.webp": {
+    "size": 21008,
+    "sha256": "288039766023b1aa365c49a4c8db654aae3a08ccd7e32d0cb0d44e423ebdf3bb"
+   },
+   "assets/portraits/NKM_UNIT_S_DETECTIVE_SHERIFF_ILLUST_UI.webp": {
+    "size": 25526,
+    "sha256": "75b734f4e7ad884aff06fdc810a56f35672837b0817f7549421d1b8a09a95e1f"
+   },
+   "assets/portraits/NKM_UNIT_S_DETECTIVE_WATSON_ILLUST.webp": {
+    "size": 26958,
+    "sha256": "621aa12adb3ef69ba4f4ad48c808e41463da3b072fdf9b2101e89ea98b29570d"
+   },
+   "assets/portraits/NKM_UNIT_S_DETECTIVE_WATSON_ILLUST_UI.webp": {
+    "size": 17790,
+    "sha256": "d44014fd7a5554981cfb332714fa1c5be555e0df4775077b4e6a89cd9b08481e"
+   },
+   "assets/portraits/NKM_UNIT_S_DRESS_DRAGON_ILLUST.webp": {
+    "size": 24848,
+    "sha256": "bd29f493a619d1cf013da0fd25b3d9d4052158314e59265d7b9f71040508f77a"
+   },
+   "assets/portraits/NKM_UNIT_S_DRESS_DRAGON_ILLUST_UI.webp": {
+    "size": 20650,
+    "sha256": "91920dd707c4e7fa1b685d51521cc6d396c6bdb2499128136ccf58d7b55b3d14"
+   },
+   "assets/portraits/NKM_UNIT_S_DRESS_LANTERN_ILLUST.webp": {
+    "size": 19190,
+    "sha256": "cb3620eaa272eb300e0bacb0cc97cad644b0b94bbc89f5913f3231d87906f4b4"
+   },
+   "assets/portraits/NKM_UNIT_S_DRESS_LANTERN_ILLUST_UI.webp": {
+    "size": 30190,
+    "sha256": "bf177cf1a97195cfa369b4dd015e00a4f55908e7143c58574a16d8ff92378d6e"
+   },
+   "assets/portraits/NKM_UNIT_S_DRESS_STRANIS_ILLUST.webp": {
+    "size": 19692,
+    "sha256": "ae59f211acc185e17c04a3e90b074cbf9752dfc849759ac52660c4bca78a58be"
+   },
+   "assets/portraits/NKM_UNIT_S_DRESS_STRANIS_ILLUST_UI.webp": {
+    "size": 23150,
+    "sha256": "c6bfb6e10b22583b701203a4dc87d7902765b702d59472d8f695b308a29ed082"
+   },
+   "assets/portraits/NKM_UNIT_S_EASTERN_OWL_ILLUST.webp": {
+    "size": 25826,
+    "sha256": "c1de603823e223e7211490908f1546e6461e00caa18291fed856bbb4a930011c"
+   },
+   "assets/portraits/NKM_UNIT_S_EASTERN_OWL_ILLUST_UI.webp": {
+    "size": 29006,
+    "sha256": "848455df6b1f90b8d0dde894586b0596a7e0cb9be6f36323c6e7d62eb414e9ef"
+   },
+   "assets/portraits/NKM_UNIT_S_EASTERN_SWORDMASTER_ILLUST.webp": {
+    "size": 19744,
+    "sha256": "63364f4a12a173d43af922d0d68db72222b541ef379d273e5890e3acb1baa038"
+   },
+   "assets/portraits/NKM_UNIT_S_EASTERN_SWORDMASTER_ILLUST_UI.webp": {
+    "size": 26768,
+    "sha256": "2ad791856fd328db8ef9d6a0371b2eacd422fd7250ec14c0437316f064366e39"
+   },
+   "assets/portraits/NKM_UNIT_S_GRACE_DUALSWORD_ILLUST.webp": {
+    "size": 26628,
+    "sha256": "61f5766473aa07fe447c4d32a64ab3a0e78f29bf1ba78ddd87d5e81510988d57"
+   },
+   "assets/portraits/NKM_UNIT_S_GRACE_DUALSWORD_ILLUST_UI.webp": {
+    "size": 17340,
+    "sha256": "90c6912ce0a8295c0a9614aa942f5adc0e7ff3839a1c1ed8dcc7fc953e9820a9"
+   },
+   "assets/portraits/NKM_UNIT_S_HALLOWEEN_BEAMSWORD_ILLUST.webp": {
+    "size": 24246,
+    "sha256": "2cd63c36e048a0922c85ea15da2a4cdbc07e37bf8d369982fd6cf3368a8c54b2"
+   },
+   "assets/portraits/NKM_UNIT_S_HALLOWEEN_BEAMSWORD_ILLUST_UI.webp": {
+    "size": 23058,
+    "sha256": "d2cc6e358b5a4fd398ec302d228de648b4b30305ce0193cc9056dda7c74c60a6"
+   },
+   "assets/portraits/NKM_UNIT_S_HALLOWEEN_ROD_ILLUST.webp": {
+    "size": 21658,
+    "sha256": "e94d6737f48d1746384d8a0a43aaec968e1740981fdfcd04bfe2d9992b27d0b9"
+   },
+   "assets/portraits/NKM_UNIT_S_HALLOWEEN_ROD_ILLUST_UI.webp": {
+    "size": 22264,
+    "sha256": "f29b743c29050aa21607c1470e3520db9ea2996238fa2f19a377bfddff7b539e"
+   },
+   "assets/portraits/NKM_UNIT_S_INCOGNITA_FLOWER_ILLUST.webp": {
+    "size": 22066,
+    "sha256": "9a3341f605ec8371bab19e2308fcc6552612059d0383c1c582cd8b1e1b86f21a"
+   },
+   "assets/portraits/NKM_UNIT_S_INCOGNITA_FLOWER_ILLUST_UI.webp": {
+    "size": 28210,
+    "sha256": "d713225f9a6f52789340d3fb01bd6ed00f4d50ca9a03dcf070a531870a71f355"
+   },
+   "assets/portraits/NKM_UNIT_S_INCOGNITA_LANDGRAVE_ILLUST.webp": {
+    "size": 24790,
+    "sha256": "d1a941f9cad8345e7eb25b54e2d6b4e3fbda28733502793cb9754778b6738071"
+   },
+   "assets/portraits/NKM_UNIT_S_INCOGNITA_LANDGRAVE_ILLUST_UI.webp": {
+    "size": 24046,
+    "sha256": "cb63ae5c0a90c6ba72cf1c679d0a73f4b6536b8685c646a002fda3e6c1ef816b"
+   },
+   "assets/portraits/NKM_UNIT_S_INDEPENDENT_DRAGON_ILLUST.webp": {
+    "size": 22704,
+    "sha256": "94cebfed9721580c45d32e2068f96c219fc956c39052b46065c270b5c8be6968"
+   },
+   "assets/portraits/NKM_UNIT_S_INDEPENDENT_DRAGON_ILLUST_UI.webp": {
+    "size": 23842,
+    "sha256": "b12ad1a1c3ff63b82539c2a70aeafd1181b0ebeaa3a49872576671606533feb6"
+   },
+   "assets/portraits/NKM_UNIT_S_INDEPENDENT_VAGABOND_ILLUST.webp": {
+    "size": 28140,
+    "sha256": "a7ba8c2bd61a496cb460b6c9ad9830de3fe36e74af3eea3cb4ba2bdf603b20a8"
+   },
+   "assets/portraits/NKM_UNIT_S_INDEPENDENT_VAGABOND_ILLUST_UI.webp": {
+    "size": 25578,
+    "sha256": "6898aa161da54655f1d8264419debd5cf3ddf59676c3bd75772cc12f36346f9b"
+   },
+   "assets/portraits/NKM_UNIT_S_KINGDOM_KNIGHT_ILLUST.webp": {
+    "size": 23546,
+    "sha256": "b1d6ec44fab4c14497eed63b83500a70ef35856334a95ee1615d30583f0bcf1c"
+   },
+   "assets/portraits/NKM_UNIT_S_KINGDOM_KNIGHT_ILLUST_UI.webp": {
+    "size": 20266,
+    "sha256": "67defaeb8f468e02474e6f54e918ea968db294356b082510f55e91f86bb597a5"
+   },
+   "assets/portraits/NKM_UNIT_S_KINGDOM_PRAY_ILLUST.webp": {
+    "size": 21910,
+    "sha256": "3dcf32987c82298fddd9570a3f9bbbb7129e4a3d5add7c967eb8a378aec9d7de"
+   },
+   "assets/portraits/NKM_UNIT_S_KINGDOM_PRAY_ILLUST_UI.webp": {
+    "size": 28238,
+    "sha256": "b0e1220519befbe79ca95a9fe275c7dd4e53dc9c8b544300f4c872303ed43e6c"
+   },
+   "assets/portraits/NKM_UNIT_S_KINGDOM_SHIELDER_ILLUST.webp": {
+    "size": 24828,
+    "sha256": "d02a2b8afc66b7f2166221abfc5eac32dde625cb983855ecc9a2db6a0979b87c"
+   },
+   "assets/portraits/NKM_UNIT_S_KINGDOM_SHIELDER_ILLUST_UI.webp": {
+    "size": 24546,
+    "sha256": "bf7eb74e37b2c371236f4ecfd559ffe6bdc8a7c65049c0e503abffb463a8693c"
+   },
+   "assets/portraits/NKM_UNIT_S_LPU_POST_ILLUST.webp": {
+    "size": 35566,
+    "sha256": "68c58388f726647ebcb9c63c0a2c8e7201b636dfe475b8adafec54d914bec948"
+   },
+   "assets/portraits/NKM_UNIT_S_LPU_POST_ILLUST_UI.webp": {
+    "size": 23888,
+    "sha256": "becec7e5a7db8f6daecc7f09cb785b5ae80d907e45da43ead0f9d95d66e180a9"
+   },
+   "assets/portraits/NKM_UNIT_S_MAGICIAN_DRUID_ILLUST.webp": {
+    "size": 33540,
+    "sha256": "f693f7bc833cbf7a319bee21ae33e8eb76851255b284122a708129bff989adf9"
+   },
+   "assets/portraits/NKM_UNIT_S_MAGICIAN_DRUID_ILLUST_UI.webp": {
+    "size": 19444,
+    "sha256": "d7530c7f6c70187aa1d9c458717ef03ecfa47dbad0e440ea572ca2be4c12e09b"
+   },
+   "assets/portraits/NKM_UNIT_S_MAGICIAN_SNIPER_ILLUST.webp": {
+    "size": 26808,
+    "sha256": "9d2ba91bb87ddbe5df42dbc91092be7676979b5a3b3439391e4cf0fd9dde2ef5"
+   },
+   "assets/portraits/NKM_UNIT_S_MAGICIAN_SNIPER_ILLUST_UI.webp": {
+    "size": 22502,
+    "sha256": "bf56cf85a5fdffcaf8e18e103843d4e7d3308f928c9f1137ccf036c9d0b2eda9"
+   },
+   "assets/portraits/NKM_UNIT_S_MAID_BELL_ILLUST.webp": {
+    "size": 19288,
+    "sha256": "b89b06f4d1557a05321cadcfc1b2e788be748fd7382e801e2613d3a6d12b3228"
+   },
+   "assets/portraits/NKM_UNIT_S_MAID_BELL_ILLUST_UI.webp": {
+    "size": 24820,
+    "sha256": "e3553f67437fcdfded7cf28fe091249509696bd61c27270f8136bfa7485293c9"
+   },
+   "assets/portraits/NKM_UNIT_S_MAID_LANTERN_ILLUST.webp": {
+    "size": 24784,
+    "sha256": "41b8ebfffd53304ec81f1a33553eb64e7f8fb65a0cf3946b4238be51f67dd726"
+   },
+   "assets/portraits/NKM_UNIT_S_MAID_LANTERN_ILLUST_UI.webp": {
+    "size": 28002,
+    "sha256": "122d50fa5bbf44af4f820a8f8cf85968a0af822f8d860152741bf3aa0f1d4a1a"
+   },
+   "assets/portraits/NKM_UNIT_S_MAID_SCISSORS_ILLUST.webp": {
+    "size": 25910,
+    "sha256": "652d073802efe9f2123bda9c216e8705a4625ec1062544cbefb919287786b370"
+   },
+   "assets/portraits/NKM_UNIT_S_MAID_SCISSORS_ILLUST_UI.webp": {
+    "size": 22794,
+    "sha256": "9deac956b1ce41a052b73a9141105eafb2839a516d1f67aa5ca138abe6cb762a"
+   },
+   "assets/portraits/NKM_UNIT_S_MAID_SPEAR_ILLUST.webp": {
+    "size": 21254,
+    "sha256": "53b3b4ac5104130ea4e0e50b391bbb1969cde64d63a89f6c5953b80fe31ecb26"
+   },
+   "assets/portraits/NKM_UNIT_S_MAID_SPEAR_ILLUST_UI.webp": {
+    "size": 21810,
+    "sha256": "cf82bb36e83c0f694c05a4baec408411f1a9e638e1ad07fd44feade5f5e52b7b"
+   },
+   "assets/portraits/NKM_UNIT_S_MAID_TWOHANDER_ILLUST.webp": {
+    "size": 22932,
+    "sha256": "fbda523e78c4bc2cda272dd2c82ad23998b9d97470c9e8ce8d5e7183cf0fbeaa"
+   },
+   "assets/portraits/NKM_UNIT_S_MAID_TWOHANDER_ILLUST_UI.webp": {
+    "size": 29214,
+    "sha256": "8bd070200491feebd7642eafa44ef7b26be7b4d9b6b2d57ac11bd69aa6c39cfe"
+   },
+   "assets/portraits/NKM_UNIT_S_MUTANT_MASK_ILLUST.webp": {
+    "size": 31904,
+    "sha256": "f961b9a5f1a60380d1b27a6e2ee47abe090eabe2684122d6dace94b8c16eef05"
+   },
+   "assets/portraits/NKM_UNIT_S_MUTANT_MASK_ILLUST_UI.webp": {
+    "size": 30852,
+    "sha256": "342ee077cbf87c33572f245a04489104a3c8d8649e2d00705b7fb70bd294c22e"
+   },
+   "assets/portraits/NKM_UNIT_S_NIGHTMARE_REAPER_ILLUST.webp": {
+    "size": 23656,
+    "sha256": "1897d25738c953bb04f89a8d1f07b929646ee5de52c5b3b36dc9b564a223a765"
+   },
+   "assets/portraits/NKM_UNIT_S_NIGHTMARE_REAPER_ILLUST_UI.webp": {
+    "size": 24508,
+    "sha256": "e925fbd05f33bd58113939e9e957ae6725dd363eed4e5c111af59acc53a0105b"
+   },
+   "assets/portraits/NKM_UNIT_S_NOA_OBSERVER_ILLUST.webp": {
+    "size": 28322,
+    "sha256": "280ccc3f0c28e18a70b2a91398767f990ab1a6da4da4f71af60d7c1d06032ff2"
+   },
+   "assets/portraits/NKM_UNIT_S_NOA_OBSERVER_ILLUST_UI.webp": {
+    "size": 18442,
+    "sha256": "86026158bb2c57fc7be4b9cff3107a41a51dc8036ae5eb15124f0ee946db9560"
+   },
+   "assets/portraits/NKM_UNIT_S_OFFICER_POLICE_ILLUST.webp": {
+    "size": 22882,
+    "sha256": "4d7b8154d4bf90e331403fb4a9061674739ed075c99109e7f627771d15f447b6"
+   },
+   "assets/portraits/NKM_UNIT_S_OFFICER_POLICE_ILLUST_UI.webp": {
+    "size": 31806,
+    "sha256": "6b42986941949ae252b8efa65298012844f41461c0642c33c127d7262861da81"
+   },
+   "assets/portraits/NKM_UNIT_S_RECON_AMULET_ILLUST.webp": {
+    "size": 20182,
+    "sha256": "9d398cec8e7d773a64a88c0b0fea6c4bbd48b565fe7fa0f9cd50d92f14cd7eae"
+   },
+   "assets/portraits/NKM_UNIT_S_RECON_AMULET_ILLUST_UI.webp": {
+    "size": 20922,
+    "sha256": "5227309d34e57ca667c186085b4f9599f04febf8854b7bd8d366658c9810e2d9"
+   },
+   "assets/portraits/NKM_UNIT_S_RECON_KNUCKLE_ILLUST.webp": {
+    "size": 30762,
+    "sha256": "76e53f98400cd0715e7e51d3232744b58ae9454de09fd985216224537388ccef"
+   },
+   "assets/portraits/NKM_UNIT_S_RECON_KNUCKLE_ILLUST_UI.webp": {
+    "size": 20380,
+    "sha256": "a8accfae02fefb6141ea529de1e961c3945fcd711fa4298d32a226cf01d9b8dd"
+   },
+   "assets/portraits/NKM_UNIT_S_SAINTESS_DEMON_ILLUST.webp": {
+    "size": 22086,
+    "sha256": "925eab5bb1c0de745a5ecf481941ea0dc34043a6b866dd01d4aa0e179a0df390"
+   },
+   "assets/portraits/NKM_UNIT_S_SAINTESS_DEMON_ILLUST_UI.webp": {
+    "size": 31660,
+    "sha256": "5be081f567ca90229ec587a6cb29eb50349e65134ae7b4e2f53c63ff16ab6784"
+   },
+   "assets/portraits/NKM_UNIT_S_SAINTESS_ELF_ILLUST.webp": {
+    "size": 30494,
+    "sha256": "e926175fde0231daa863de5808f37fe375f0c36a153c3bf4d1d714c824a9dc48"
+   },
+   "assets/portraits/NKM_UNIT_S_SAINTESS_ELF_ILLUST_UI.webp": {
+    "size": 48870,
+    "sha256": "4a45bd6ec95872102f8026802d552eeb7ef69d41d6be971af13ae33d323ca6b1"
+   },
+   "assets/portraits/NKM_UNIT_S_SKIN_DRESS_DRAGON_VARIANT_WHITE_ILLUST.webp": {
+    "size": 24656,
+    "sha256": "67def47aede0703b4606a8691556b2daacf31f1720f7c0ba75a4473ad6656aef"
    },
    "assets/portraits/NKM_UNIT_S_SKIN_FLOWER_GAUNTLET_VARIANT_BLACK_ILLUST.webp": {
     "size": 30494,
@@ -5112,6 +5640,126 @@
    "assets/portraits/NKM_UNIT_S_SKIN_WEDDING_SHIELDER_VARIANT_BLACK_ILLUST.webp": {
     "size": 30920,
     "sha256": "cd67112d7c6f39f0357d18b94e1aef7b04e2f01d36d806a663524209e4ec1a42"
+   },
+   "assets/portraits/NKM_UNIT_S_STARPIERCER_OMEGA_ILLUST.webp": {
+    "size": 32238,
+    "sha256": "81be65db74288de073fb69a3e53bfb32e84bd54f0bf5f666433e00743d242256"
+   },
+   "assets/portraits/NKM_UNIT_S_STARPIERCER_OMEGA_ILLUST_UI.webp": {
+    "size": 22550,
+    "sha256": "9369d190e5c57bd81567669c542ab819b96e357b173773d88e2ae87fc9bf1ffb"
+   },
+   "assets/portraits/NKM_UNIT_S_STELLAR_THIEF_ILLUST.webp": {
+    "size": 17038,
+    "sha256": "1419a380fad8642ba0b83ac90363835ae12d79bdcb785f20ed5379c6f56765bd"
+   },
+   "assets/portraits/NKM_UNIT_S_STELLAR_THIEF_ILLUST_UI.webp": {
+    "size": 24070,
+    "sha256": "02e889aa6f420b0c7a8ea6abaa5bf00c0dba4cea253bd74d1236ff6b5750536c"
+   },
+   "assets/portraits/NKM_UNIT_S_STRANISEARL_ROSEBLADE_ILLUST.webp": {
+    "size": 27532,
+    "sha256": "5a53cf4e0c2046d8b1f8876d5cc1fbf5d887b057ea3b70daa68e5b42cfc247c7"
+   },
+   "assets/portraits/NKM_UNIT_S_STRANISEARL_ROSEBLADE_ILLUST_UI.webp": {
+    "size": 19800,
+    "sha256": "3c9463941ab1d46995d528cc0bc11a2ac05ff2d5e195f4949a59eee4f8bdf655"
+   },
+   "assets/portraits/NKM_UNIT_S_SUMMER_ORACLE_ILLUST.webp": {
+    "size": 21498,
+    "sha256": "b32fe3ec923233b35c2d9298329929e725a3db1859a3ae19b5a6e34c86ba2b0b"
+   },
+   "assets/portraits/NKM_UNIT_S_SUMMER_ORACLE_ILLUST_UI.webp": {
+    "size": 23400,
+    "sha256": "68685993a5cb8544f1b9dc426cc75434c7ff69d72703a126787331d93fab94e4"
+   },
+   "assets/portraits/NKM_UNIT_S_SUMMER_SMILE_ILLUST.webp": {
+    "size": 24506,
+    "sha256": "75bfa40110faa1c5e0c502015a240fec6ea00559f3e3292ecef707c484c7cd47"
+   },
+   "assets/portraits/NKM_UNIT_S_SUMMER_SMILE_ILLUST_UI.webp": {
+    "size": 22788,
+    "sha256": "fc732d5b5a9a9d8e7a01840d9fe47353f3c925d4edfa8e2733a803cbb3d404da"
+   },
+   "assets/portraits/NKM_UNIT_S_VOYAGER_GUNBLADE_ILLUST.webp": {
+    "size": 24086,
+    "sha256": "c036fa3d7dae26b0062e2675186519968bd891a72a7ff6596066ce663b0e8f80"
+   },
+   "assets/portraits/NKM_UNIT_S_VOYAGER_GUNBLADE_ILLUST_UI.webp": {
+    "size": 25842,
+    "sha256": "038047c250a778d3b48d5b9d11c1034f8be1883f561e6923e994e8f5d0ed1a2c"
+   },
+   "assets/portraits/NKM_UNIT_S_VOYAGER_ORACLE_ILLUST.webp": {
+    "size": 40098,
+    "sha256": "5ea0872acb73d980d4d9e5a0cd384cf2464208436e2c20f43dec1f3ad6a29da1"
+   },
+   "assets/portraits/NKM_UNIT_S_VOYAGER_ORACLE_ILLUST_UI.webp": {
+    "size": 37864,
+    "sha256": "931d01c5b7929b3b9b90ffd8e7d5b84a053a52103eeac08254ca9fe74c09e3ea"
+   },
+   "assets/portraits/NKM_UNIT_S_VOYAGER_SMILE_ILLUST.webp": {
+    "size": 33634,
+    "sha256": "591c59b48f0c534d90fb76c61ee1b99da8900503dd7510587550f21651213526"
+   },
+   "assets/portraits/NKM_UNIT_S_VOYAGER_SMILE_ILLUST_UI.webp": {
+    "size": 29076,
+    "sha256": "9b6301cea3343973feb8aeb4a639189c383828b7d97d033dde0d6a62638c071d"
+   },
+   "assets/portraits/NKM_UNIT_S_VOYAGER_STRANIS_ILLUST.webp": {
+    "size": 34888,
+    "sha256": "0895caa198421d4fbab5aa524711b0192da180a0b9a9b5e036729ae2232f35cd"
+   },
+   "assets/portraits/NKM_UNIT_S_VOYAGER_STRANIS_ILLUST_UI.webp": {
+    "size": 25096,
+    "sha256": "ab16f6bdd0d03804923cfc9735e8d216ff9d302188146e30fabb9b25d9c25f1d"
+   },
+   "assets/portraits/NKM_UNIT_S_WEDDING_DUALSWORD_ILLUST.webp": {
+    "size": 25490,
+    "sha256": "72deb91fd9d40ffbf16aa1036c9e383156ae56656141c008064e7d5bf5835f20"
+   },
+   "assets/portraits/NKM_UNIT_S_WEDDING_DUALSWORD_ILLUST_UI.webp": {
+    "size": 23412,
+    "sha256": "64f2b0020918f533855be9a1844ec2f1f07b6b7be54debeb1d37b6402b79777d"
+   },
+   "assets/portraits/NKM_UNIT_S_WEDDING_SHIELDER_ILLUST.webp": {
+    "size": 34780,
+    "sha256": "de91d5031beacc13bf5154e3243584ffd1405bf632bebd5dc8ac021ae1cdc589"
+   },
+   "assets/portraits/NKM_UNIT_S_WEDDING_SHIELDER_ILLUST_UI.webp": {
+    "size": 28774,
+    "sha256": "cf25952dcd6f2bb89acc2775a3942c5314b8d4fad118ffb914291c09c9f1ba65"
+   },
+   "assets/portraits/NKM_UNIT_S_WEST_BEAMSWORD_ILLUST.webp": {
+    "size": 23092,
+    "sha256": "3dcb24ce9ac7bb5fb9cb185e81e446cbe32e46bfa4eed9edba87ac1b069f3d04"
+   },
+   "assets/portraits/NKM_UNIT_S_WEST_BEAMSWORD_ILLUST_UI.webp": {
+    "size": 22722,
+    "sha256": "439838027da1b824129a267275aa072d9f87f562afe6f5fba108ba2a5502b7db"
+   },
+   "assets/portraits/NKM_UNIT_S_WEST_LANCER_ILLUST.webp": {
+    "size": 25162,
+    "sha256": "c0881a8c02e9ab6ba44e1bcf5609f824fea3931b65ef7af8aa3e2d17b9ee7d64"
+   },
+   "assets/portraits/NKM_UNIT_S_WEST_LANCER_ILLUST_UI.webp": {
+    "size": 21874,
+    "sha256": "5ac7f35423ad04737412cb888857049091f04136fc4f76c71bf282e5941ee304"
+   },
+   "assets/portraits/NKM_UNIT_S_WEST_ROD_ILLUST.webp": {
+    "size": 27444,
+    "sha256": "9246dcaa92d1963d1e8924309e7d9ab89c065d4def4ff6fbc7a0aabd7dbd028d"
+   },
+   "assets/portraits/NKM_UNIT_S_WEST_ROD_ILLUST_UI.webp": {
+    "size": 33934,
+    "sha256": "597fc277edc75caaeefcbbf33b650465bc9b8f2162bd42e0d6b9744e271125c6"
+   },
+   "assets/portraits/NKM_UNIT_S_WILD_HOG_ILLUST.webp": {
+    "size": 21284,
+    "sha256": "feeeb80cfeadc27be3a93e613803a60a438a43ae8e0285a7a3c7fa3fdd983b5f"
+   },
+   "assets/portraits/NKM_UNIT_S_WILD_HOG_ILLUST_UI.webp": {
+    "size": 32078,
+    "sha256": "cbd4910d88ebad9a820b6a7b43d9576c812b80a689debc7c76533710fd3d3e54"
    },
    "assets/portraits/UFS_NKM_UNIT_S_APOSTLE_GILLE.webp": {
     "size": 15384,
@@ -5176,6 +5824,10 @@
    "assets/portraits/UFS_NKM_UNIT_S_DETECTIVE_WATSON.webp": {
     "size": 22104,
     "sha256": "7fa2fe1805c42b84d98a1595cfd473d0f58abcb34e2375e9fff8b817a477ad9c"
+   },
+   "assets/portraits/UFS_NKM_UNIT_S_DRESS_DRAGON.webp": {
+    "size": 23924,
+    "sha256": "a4f005e30c6e76a753d4c69adcb0def2b6536ba05e176ee0eb535f410ce0d836"
    },
    "assets/portraits/UFS_NKM_UNIT_S_DRESS_STRANIS.webp": {
     "size": 21376,
@@ -6406,8 +7058,8 @@
     "sha256": "b6a8c5cbf2ff80cf7010ad0ccd69d5c88c996ff7c04c56275d90f65919687e48"
    },
    "out/codex.json": {
-    "size": 16162140,
-    "sha256": "c6609885b7a8ce155d640a9f6dc05a0823837ed593a3dca404f7d323d2a34563"
+    "size": 17182411,
+    "sha256": "b624c353b834bf6fddcb3a6f5236a9e3852a80ec2eb4148f5f28a79f2bf78698"
    },
    "out/guide.json": {
     "size": 3902,
@@ -6482,16 +7134,16 @@
     "sha256": "369cb0978c261addbe3425607e27f5de81d9fec9522cfd1b360da00ee2b5dc79"
    },
    "out/journey_kb.json": {
-    "size": 1742000,
-    "sha256": "0be8be37024e30e1639479b7fb84f89951d27d2d5ad742a9ea71d4c9e93cac04"
+    "size": 1747912,
+    "sha256": "60dab05b7d8f365fddab3d8a72aa3cad135cdb5b3de4c0154fde097aecc2a8cf"
    },
    "out/portrait_index.json": {
-    "size": 133158,
-    "sha256": "86457591545c902df6117f921328db2d46b61b0298ce2b3b49978dbc4dae7c48"
+    "size": 242408,
+    "sha256": "16dd0f1fd65d3b5376572ea5af68c47dc07efc91242db6c9ba3eda25a63c4b7f"
    },
    "out/role_sheets.json": {
-    "size": 392508,
-    "sha256": "df66641711bf3eed26f1bae9901d13bd4f9e3161ba682e81f97db47d5e10c898"
+    "size": 394070,
+    "sha256": "29fedda4e11659adc803c2dea6befc0e3a5f22dc783627fd9a59b5edab31a963"
    }
   }
  },
