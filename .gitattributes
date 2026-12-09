@@ -1,0 +1,8 @@
+# 数据文件按字节保存，禁止任何换行转换。
+#
+# 客户端按清单里的 sha256 逐文件校验：git 一旦做了 CRLF 转换，下载回来的字节
+# 与清单对不上，每个文件都会判「校验失败」，整个数据包等于废掉。
+# 与源码仓库 NEO/V3.3/.gitattributes 的 data/**、assets/** 规则一致。
+data/** -text
+assets/** -text
+manifest.json -text

@@ -1,0 +1,1986 @@
+{
+ "1000": {
+  "unit_id": 1000,
+  "name": "SI_NIEL",
+  "form": "航行者救援团",
+  "face": "UFS_NKM_UNIT_S_NIEL.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0005",
+    "name": "洞察感知",
+    "desc": "暴击率小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1006",
+    "name": "破坏技巧",
+    "desc": "暴击伤害增加{0}%。",
+    "icon": "POTEN_2_RATE_CRITICAL_DAMAGE.png"
+   }
+  ]
+ },
+ "1001": {
+  "unit_id": 1001,
+  "name": "亚瑟菈",
+  "form": "航行者救援团",
+  "face": "UFS_NKM_UNIT_S_VOYAGER_STRANIS.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0005",
+    "name": "洞察感知",
+    "desc": "暴击率小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1006",
+    "name": "破坏技巧",
+    "desc": "暴击伤害增加{0}%。",
+    "icon": "POTEN_2_RATE_CRITICAL_DAMAGE.png"
+   }
+  ]
+ },
+ "1002": {
+  "unit_id": 1002,
+  "name": "微笑",
+  "form": "航行者救援团",
+  "face": "UFS_NKM_UNIT_S_VOYAGER_SMILE.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1007",
+    "name": "专注技巧",
+    "desc": "效果命中增加{0}%。",
+    "icon": "POTEN_2_RATE_EFFECT_HIT.png"
+   }
+  ]
+ },
+ "1003": {
+  "unit_id": 1003,
+  "name": "露娜",
+  "form": "航行者救援团",
+  "face": "UFS_NKM_UNIT_S_VOYAGER_ORACLE.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0006",
+    "name": "破坏感知",
+    "desc": "暴击伤害小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL_DAMAGE.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1005",
+    "name": "洞察技巧",
+    "desc": "暴击率增加{0}%。",
+    "icon": "POTEN_2_RATE_CRITICAL.png"
+   }
+  ]
+ },
+ "1005": {
+  "unit_id": 1005,
+  "name": "卡奈莉亚",
+  "form": "流浪者",
+  "face": "UFS_NKM_UNIT_S_MAID_LANTERN.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0005",
+    "name": "洞察感知",
+    "desc": "暴击率小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1008": {
+  "unit_id": 1008,
+  "name": "贝尔·莉丝",
+  "form": "烛光广场",
+  "face": "UFS_NKM_UNIT_S_MAID_BELL.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0004",
+    "name": "速度感知",
+    "desc": "速度小幅增加一定数值。",
+    "icon": "POTEN_1_TRUN_SPEED.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0007",
+    "name": "专注感知",
+    "desc": "效果命中小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_HIT.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1004",
+    "name": "速度技巧",
+    "desc": "速度增加{0}。",
+    "icon": "POTEN_2_TRUN_SPEED.png"
+   }
+  ]
+ },
+ "1009": {
+  "unit_id": 1009,
+  "name": "埃米莉",
+  "form": "烛光广场",
+  "face": "UFS_NKM_UNIT_S_MAID_TWOHANDER.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0005",
+    "name": "洞察感知",
+    "desc": "暴击率小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1006",
+    "name": "破坏技巧",
+    "desc": "暴击伤害增加{0}%。",
+    "icon": "POTEN_2_RATE_CRITICAL_DAMAGE.png"
+   }
+  ]
+ },
+ "1010": {
+  "unit_id": 1010,
+  "name": "夏尔",
+  "form": "莫纳斯提尔骑士团",
+  "face": "UFS_NKM_UNIT_S_KINGDOM_KNIGHT.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1011": {
+  "unit_id": 1011,
+  "name": "卡蜜",
+  "form": "莫纳斯提尔骑士团",
+  "face": "UFS_NKM_UNIT_S_KINGDOM_SHIELDER.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0003",
+    "name": "防御感知",
+    "desc": "防御力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_DEF.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1002",
+    "name": "生命技巧",
+    "desc": "最大生命力增加{0}%。",
+    "icon": "POTEN_2_RATE_HP.png"
+   }
+  ]
+ },
+ "1013": {
+  "unit_id": 1013,
+  "name": "芙蕾",
+  "form": "莫纳斯提尔骑士团",
+  "face": "UFS_NKM_UNIT_S_KINGDOM_PRAY.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0003",
+    "name": "防御感知",
+    "desc": "防御力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_DEF.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1002",
+    "name": "生命技巧",
+    "desc": "最大生命力增加{0}%。",
+    "icon": "POTEN_2_RATE_HP.png"
+   }
+  ]
+ },
+ "1014": {
+  "unit_id": 1014,
+  "name": "赛拉",
+  "form": "梦魇",
+  "face": "UFS_NKM_UNIT_S_NIGHTMARE_REAPER.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1015": {
+  "unit_id": 1015,
+  "name": "崔瑞丝",
+  "form": "阿塞卢斯协会",
+  "face": "UFS_NKM_UNIT_S_STELLAR_THIEF.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0008",
+    "name": "保护感知",
+    "desc": "效果抗性小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_EVADE.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1005",
+    "name": "洞察技巧",
+    "desc": "暴击率增加{0}%。",
+    "icon": "POTEN_2_RATE_CRITICAL.png"
+   }
+  ]
+ },
+ "1016": {
+  "unit_id": 1016,
+  "name": "凌",
+  "form": "风月堂",
+  "face": "UFS_NKM_UNIT_S_EASTERN_SWORDMASTER.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1004",
+    "name": "速度技巧",
+    "desc": "速度增加{0}。",
+    "icon": "POTEN_2_TRUN_SPEED.png"
+   }
+  ]
+ },
+ "1017": {
+  "unit_id": 1017,
+  "name": "克莉丝特",
+  "form": "莫雷尔海运商会",
+  "face": "UFS_NKM_UNIT_S_INCOGNITA_LANDGRAVE.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0007",
+    "name": "专注感知",
+    "desc": "效果命中小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_HIT.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1018": {
+  "unit_id": 1018,
+  "name": "艾黛",
+  "form": "莫雷尔海运商会",
+  "face": "UFS_NKM_UNIT_S_INCOGNITA_FLOWER.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0008",
+    "name": "保护感知",
+    "desc": "效果抗性小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_EVADE.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1003",
+    "name": "防御技巧",
+    "desc": "防御力增加{0}%。",
+    "icon": "POTEN_2_RATE_DEF.png"
+   }
+  ]
+ },
+ "1019": {
+  "unit_id": 1019,
+  "name": "瑟乐芬",
+  "form": "风月堂",
+  "face": "UFS_NKM_UNIT_S_EASTERN_OWL.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0008",
+    "name": "保护感知",
+    "desc": "效果抗性小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_EVADE.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1007",
+    "name": "专注技巧",
+    "desc": "效果命中增加{0}%。",
+    "icon": "POTEN_2_RATE_EFFECT_HIT.png"
+   }
+  ]
+ },
+ "1020": {
+  "unit_id": 1020,
+  "name": "吉莱",
+  "form": "执行者",
+  "face": "UFS_NKM_UNIT_S_APOSTLE_GILLE.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0006",
+    "name": "破坏感知",
+    "desc": "暴击伤害小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL_DAMAGE.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1021": {
+  "unit_id": 1021,
+  "name": "达娜",
+  "form": "卡诺普斯警备队",
+  "face": "UFS_NKM_UNIT_S_MAGICIAN_DRUID.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0006",
+    "name": "破坏感知",
+    "desc": "暴击伤害小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL_DAMAGE.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1005",
+    "name": "洞察技巧",
+    "desc": "暴击率增加{0}%。",
+    "icon": "POTEN_2_RATE_CRITICAL.png"
+   }
+  ]
+ },
+ "1023": {
+  "unit_id": 1023,
+  "name": "缪莉尔",
+  "form": "莫诺利斯教团",
+  "face": "UFS_NKM_UNIT_S_SAINTESS_DEMON.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0007",
+    "name": "专注感知",
+    "desc": "效果命中小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_HIT.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1007",
+    "name": "专注技巧",
+    "desc": "效果命中增加{0}%。",
+    "icon": "POTEN_2_RATE_EFFECT_HIT.png"
+   }
+  ]
+ },
+ "1024": {
+  "unit_id": 1024,
+  "name": "艾莉莎",
+  "form": "莫诺利斯教团",
+  "face": "UFS_NKM_UNIT_S_SAINTESS_ELF.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0003",
+    "name": "防御感知",
+    "desc": "防御力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_DEF.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1002",
+    "name": "生命技巧",
+    "desc": "最大生命力增加{0}%。",
+    "icon": "POTEN_2_RATE_HP.png"
+   }
+  ]
+ },
+ "1025": {
+  "unit_id": 1025,
+  "name": "缇莉雅",
+  "form": "执行者",
+  "face": "UFS_NKM_UNIT_S_APOSTLE_TYRIA.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1026": {
+  "unit_id": 1026,
+  "name": "萝贝塔",
+  "form": "轨道搜索队",
+  "face": "UFS_NKM_UNIT_S_RECON_KNUCKLE.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1027": {
+  "unit_id": 1027,
+  "name": "卢格",
+  "form": "轨道搜索队",
+  "face": "UFS_NKM_UNIT_S_RECON_AMULET.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0007",
+    "name": "专注感知",
+    "desc": "效果命中小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_HIT.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1007",
+    "name": "专注技巧",
+    "desc": "效果命中增加{0}%。",
+    "icon": "POTEN_2_RATE_EFFECT_HIT.png"
+   }
+  ]
+ },
+ "1029": {
+  "unit_id": 1029,
+  "name": "霏",
+  "form": "流浪者",
+  "face": "UFS_NKM_UNIT_S_INDEPENDENT_VAGABOND.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0008",
+    "name": "保护感知",
+    "desc": "效果抗性小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_EVADE.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1030": {
+  "unit_id": 1030,
+  "name": "艾芬黛尔",
+  "form": "奥尔兰家族",
+  "face": "UFS_NKM_UNIT_S_GRACE_DUALSWORD.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0008",
+    "name": "保护感知",
+    "desc": "效果抗性小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_EVADE.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1005",
+    "name": "洞察技巧",
+    "desc": "暴击率增加{0}%。",
+    "icon": "POTEN_2_RATE_CRITICAL.png"
+   }
+  ]
+ },
+ "1031": {
+  "unit_id": 1031,
+  "name": "奥米嘉",
+  "form": "航行者救援团",
+  "face": "UFS_NKM_UNIT_S_STARPIERCER_OMEGA.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1004",
+    "name": "速度技巧",
+    "desc": "速度增加{0}。",
+    "icon": "POTEN_2_TRUN_SPEED.png"
+   }
+  ]
+ },
+ "1032": {
+  "unit_id": 1032,
+  "name": "夏尔",
+  "form": "莫纳斯提尔之心",
+  "face": "UFS_NKM_UNIT_S_BUNNY_KNIGHT.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0005",
+    "name": "洞察感知",
+    "desc": "暴击率小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1005",
+    "name": "洞察技巧",
+    "desc": "暴击率增加{0}%。",
+    "icon": "POTEN_2_RATE_CRITICAL.png"
+   }
+  ]
+ },
+ "1033": {
+  "unit_id": 1033,
+  "name": "瑟莱丝",
+  "form": "西部收复部队",
+  "face": "UFS_NKM_UNIT_S_WEST_BEAMSWORD.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0004",
+    "name": "速度感知",
+    "desc": "速度小幅增加一定数值。",
+    "icon": "POTEN_1_TRUN_SPEED.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1034": {
+  "unit_id": 1034,
+  "name": "莉迪亚",
+  "form": "西部收复部队",
+  "face": "UFS_NKM_UNIT_S_WEST_ROD.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0007",
+    "name": "专注感知",
+    "desc": "效果命中小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_HIT.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1007",
+    "name": "专注技巧",
+    "desc": "效果命中增加{0}%。",
+    "icon": "POTEN_2_RATE_EFFECT_HIT.png"
+   }
+  ]
+ },
+ "1039": {
+  "unit_id": 1039,
+  "name": "M教授",
+  "form": "兰帕迪斯",
+  "face": "UFS_NKM_UNIT_S_DETECTIVE_PROFESSOR.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0004",
+    "name": "速度感知",
+    "desc": "速度小幅增加一定数值。",
+    "icon": "POTEN_1_TRUN_SPEED.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1040": {
+  "unit_id": 1040,
+  "name": "克温",
+  "form": "兰帕迪斯",
+  "face": "UFS_NKM_UNIT_S_DETECTIVE_SHERIFF.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1041": {
+  "unit_id": 1041,
+  "name": "哈莉",
+  "form": "地狱救援者",
+  "face": "UFS_NKM_UNIT_S_WILD_HOG.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0008",
+    "name": "保护感知",
+    "desc": "效果抗性小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_EVADE.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1002",
+    "name": "生命技巧",
+    "desc": "最大生命力增加{0}%。",
+    "icon": "POTEN_2_RATE_HP.png"
+   }
+  ]
+ },
+ "1042": {
+  "unit_id": 1042,
+  "name": "佩特拉",
+  "form": "佩特拉联合",
+  "face": "UFS_NKM_UNIT_S_CONSTRUCT_BOMB.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0007",
+    "name": "专注感知",
+    "desc": "效果命中小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_HIT.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1007",
+    "name": "专注技巧",
+    "desc": "效果命中增加{0}%。",
+    "icon": "POTEN_2_RATE_EFFECT_HIT.png"
+   }
+  ]
+ },
+ "1043": {
+  "unit_id": 1043,
+  "name": "丝卡蕾",
+  "form": "小暴君",
+  "face": "UFS_NKM_UNIT_S_BUNNY_SCISSORS.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1007",
+    "name": "专注技巧",
+    "desc": "效果命中增加{0}%。",
+    "icon": "POTEN_2_RATE_EFFECT_HIT.png"
+   }
+  ]
+ },
+ "1044": {
+  "unit_id": 1044,
+  "name": "克莱儿",
+  "form": "无瑕蓝玫瑰​",
+  "face": "UFS_NKM_UNIT_S_BUNNY_SPEAR.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1045": {
+  "unit_id": 1045,
+  "name": "露娜",
+  "form": "白珍珠",
+  "face": "UFS_NKM_UNIT_S_SUMMER_ORACLE.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0007",
+    "name": "专注感知",
+    "desc": "效果命中小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_HIT.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1002",
+    "name": "生命技巧",
+    "desc": "最大生命力增加{0}%。",
+    "icon": "POTEN_2_RATE_HP.png"
+   }
+  ]
+ },
+ "1046": {
+  "unit_id": 1046,
+  "name": "微笑",
+  "form": "阳光猫娘",
+  "face": "UFS_NKM_UNIT_S_SUMMER_SMILE.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0004",
+    "name": "速度感知",
+    "desc": "速度小幅增加一定数值。",
+    "icon": "POTEN_1_TRUN_SPEED.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1007",
+    "name": "专注技巧",
+    "desc": "效果命中增加{0}%。",
+    "icon": "POTEN_2_RATE_EFFECT_HIT.png"
+   }
+  ]
+ },
+ "1049": {
+  "unit_id": 1049,
+  "name": "莱希",
+  "form": "流浪者",
+  "face": "UFS_NKM_UNIT_S_INDEPENDENT_DRAGON.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0004",
+    "name": "速度感知",
+    "desc": "速度小幅增加一定数值。",
+    "icon": "POTEN_1_TRUN_SPEED.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0007",
+    "name": "专注感知",
+    "desc": "效果命中小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_HIT.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1004",
+    "name": "速度技巧",
+    "desc": "速度增加{0}。",
+    "icon": "POTEN_2_TRUN_SPEED.png"
+   }
+  ]
+ },
+ "1051": {
+  "unit_id": 1051,
+  "name": "塔妮娅",
+  "form": "佩特拉联合",
+  "face": "UFS_NKM_UNIT_S_CONSTRUCT_GADGET.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0003",
+    "name": "防御感知",
+    "desc": "防御力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_DEF.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1002",
+    "name": "生命技巧",
+    "desc": "最大生命力增加{0}%。",
+    "icon": "POTEN_2_RATE_HP.png"
+   }
+  ]
+ },
+ "1052": {
+  "unit_id": 1052,
+  "name": "莉莉",
+  "form": "兰帕迪斯",
+  "face": "UFS_NKM_UNIT_S_DETECTIVE_WATSON.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0007",
+    "name": "专注感知",
+    "desc": "效果命中小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_HIT.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1007",
+    "name": "专注技巧",
+    "desc": "效果命中增加{0}%。",
+    "icon": "POTEN_2_RATE_EFFECT_HIT.png"
+   }
+  ]
+ },
+ "1053": {
+  "unit_id": 1053,
+  "name": "绮拉",
+  "form": "绮拉根本没有朋友",
+  "face": "UFS_NKM_UNIT_S_MUTANT_MASK.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0005",
+    "name": "洞察感知",
+    "desc": "暴击率小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1054": {
+  "unit_id": 1054,
+  "name": "亚瑟菈",
+  "form": "星光华尔兹",
+  "face": "UFS_NKM_UNIT_S_DRESS_STRANIS.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0003",
+    "name": "防御感知",
+    "desc": "防御力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_DEF.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1004",
+    "name": "速度技巧",
+    "desc": "速度增加{0}。",
+    "icon": "POTEN_2_TRUN_SPEED.png"
+   }
+  ]
+ },
+ "1055": {
+  "unit_id": 1055,
+  "name": "卡蜜",
+  "form": "永恒誓约",
+  "face": "UFS_NKM_UNIT_S_WEDDING_SHIELDER.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0003",
+    "name": "防御感知",
+    "desc": "防御力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_DEF.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1002",
+    "name": "生命技巧",
+    "desc": "最大生命力增加{0}%。",
+    "icon": "POTEN_2_RATE_HP.png"
+   }
+  ]
+ },
+ "1056": {
+  "unit_id": 1056,
+  "name": "艾芬黛尔",
+  "form": "花绽祝福",
+  "face": "UFS_NKM_UNIT_S_WEDDING_DUALSWORD.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0005",
+    "name": "洞察感知",
+    "desc": "暴击率小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1057": {
+  "unit_id": 1057,
+  "name": "芙蕾",
+  "form": "贵族公主",
+  "face": "UFS_NKM_UNIT_S_BUNNY_PRAY.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0006",
+    "name": "破坏感知",
+    "desc": "暴击伤害小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL_DAMAGE.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1058": {
+  "unit_id": 1058,
+  "name": "阿莫拉",
+  "form": "斯特拉尼斯伯爵家",
+  "face": "UFS_NKM_UNIT_S_STRANISEARL_ROSEBLADE.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0005",
+    "name": "洞察感知",
+    "desc": "暴击率小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1005",
+    "name": "洞察技巧",
+    "desc": "暴击率增加{0}%。",
+    "icon": "POTEN_2_RATE_CRITICAL.png"
+   }
+  ]
+ },
+ "1059": {
+  "unit_id": 1059,
+  "name": "瑟莱丝",
+  "form": "锐利甜心",
+  "face": "UFS_NKM_UNIT_S_HALLOWEEN_BEAMSWORD.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0003",
+    "name": "防御感知",
+    "desc": "防御力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_DEF.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1004",
+    "name": "速度技巧",
+    "desc": "速度增加{0}。",
+    "icon": "POTEN_2_TRUN_SPEED.png"
+   }
+  ]
+ },
+ "1060": {
+  "unit_id": 1060,
+  "name": "莉迪亚",
+  "form": "乖巧萌犬",
+  "face": "UFS_NKM_UNIT_S_HALLOWEEN_ROD.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0005",
+    "name": "洞察感知",
+    "desc": "暴击率小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1061": {
+  "unit_id": 1061,
+  "name": "亚瑟菈",
+  "form": "偏爱魔女",
+  "face": "UFS_NKM_UNIT_S_DARK_UNKNOWN.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0004",
+    "name": "速度感知",
+    "desc": "速度小幅增加一定数值。",
+    "icon": "POTEN_1_TRUN_SPEED.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1064": {
+  "unit_id": 1064,
+  "name": "莱希",
+  "form": "蝶梦",
+  "face": "UFS_NKM_UNIT_S_DRESS_DRAGON.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0005",
+    "name": "洞察感知",
+    "desc": "暴击率小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1065": {
+  "unit_id": 1065,
+  "name": "卡奈莉亚",
+  "form": "夜幕前夕",
+  "face": "UFS_NKM_UNIT_S_DRESS_LANTERN.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0006",
+    "name": "破坏感知",
+    "desc": "暴击伤害小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL_DAMAGE.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "1501": {
+  "unit_id": 1501,
+  "name": "薇丝塔",
+  "form": "西部收复部队",
+  "face": "UFS_NKM_UNIT_S_WEST_LANCER.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0003",
+    "name": "防御感知",
+    "desc": "防御力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_DEF.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1002",
+    "name": "生命技巧",
+    "desc": "最大生命力增加{0}%。",
+    "icon": "POTEN_2_RATE_HP.png"
+   }
+  ]
+ },
+ "1502": {
+  "unit_id": 1502,
+  "name": "安娜",
+  "form": "NOA城镇守卫",
+  "face": "UFS_NKM_UNIT_S_OFFICER_POLICE.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0003",
+    "name": "防御感知",
+    "desc": "防御力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_DEF.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1002",
+    "name": "生命技巧",
+    "desc": "最大生命力增加{0}%。",
+    "icon": "POTEN_2_RATE_HP.png"
+   }
+  ]
+ },
+ "1506": {
+  "unit_id": 1506,
+  "name": "玛尔希",
+  "form": "佩特拉联合",
+  "face": "UFS_NKM_UNIT_S_CONSTRUCT_WRENCH.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0005",
+    "name": "洞察感知",
+    "desc": "暴击率小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1005",
+    "name": "洞察技巧",
+    "desc": "暴击率增加{0}%。",
+    "icon": "POTEN_2_RATE_CRITICAL.png"
+   }
+  ]
+ },
+ "1507": {
+  "unit_id": 1507,
+  "name": "贝拉",
+  "form": "送货员协会",
+  "face": "UFS_NKM_UNIT_S_LPU_POST.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0008",
+    "name": "保护感知",
+    "desc": "效果抗性小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_EVADE.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1008",
+    "name": "保护技巧",
+    "desc": "效果抗性增加{0}%。",
+    "icon": "POTEN_2_RATE_EFFECT_EVADE.png"
+   }
+  ]
+ },
+ "1508": {
+  "unit_id": 1508,
+  "name": "娜鲁",
+  "form": "轨道搜索队",
+  "face": "UFS_NKM_UNIT_S_NOA_OBSERVER.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1007",
+    "name": "专注技巧",
+    "desc": "效果命中增加{0}%。",
+    "icon": "POTEN_2_RATE_EFFECT_HIT.png"
+   }
+  ]
+ },
+ "1509": {
+  "unit_id": 1509,
+  "name": "克莱儿",
+  "form": "烛光广场",
+  "face": "UFS_NKM_UNIT_S_MAID_SPEAR.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0008",
+    "name": "保护感知",
+    "desc": "效果抗性小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_EVADE.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1006",
+    "name": "破坏技巧",
+    "desc": "暴击伤害增加{0}%。",
+    "icon": "POTEN_2_RATE_CRITICAL_DAMAGE.png"
+   }
+  ]
+ },
+ "1510": {
+  "unit_id": 1510,
+  "name": "丝卡蕾",
+  "form": "烛光广场",
+  "face": "UFS_NKM_UNIT_S_MAID_SCISSORS.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1007",
+    "name": "专注技巧",
+    "desc": "效果命中增加{0}%。",
+    "icon": "POTEN_2_RATE_EFFECT_HIT.png"
+   }
+  ]
+ },
+ "1511": {
+  "unit_id": 1511,
+  "name": "克拉丽莎",
+  "form": "卡诺普斯警备队",
+  "face": "UFS_NKM_UNIT_S_MAGICIAN_SNIPER.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0005",
+    "name": "洞察感知",
+    "desc": "暴击率小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_CRITICAL.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1006",
+    "name": "破坏技巧",
+    "desc": "暴击伤害增加{0}%。",
+    "icon": "POTEN_2_RATE_CRITICAL_DAMAGE.png"
+   }
+  ]
+ },
+ "3001": {
+  "unit_id": 3001,
+  "name": "希尔德",
+  "form": "芬里尔小队",
+  "face": "UFS_NKM_UNIT_S_COUNTERSIDE_HILDE.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0003",
+    "name": "防御感知",
+    "desc": "防御力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_DEF.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1002",
+    "name": "生命技巧",
+    "desc": "最大生命力增加{0}%。",
+    "icon": "POTEN_2_RATE_HP.png"
+   }
+  ]
+ },
+ "3002": {
+  "unit_id": 3002,
+  "name": "刘米娜",
+  "form": "芬里尔小队",
+  "face": "UFS_NKM_UNIT_S_COUNTERSIDE_MINA.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0007",
+    "name": "专注感知",
+    "desc": "效果命中小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_HIT.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ },
+ "3003": {
+  "unit_id": 3003,
+  "name": "罗莎莉亚",
+  "form": "堕落之鹰",
+  "face": "UFS_NKM_UNIT_S_COUNTERSIDE_ROSARIA.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0004",
+    "name": "速度感知",
+    "desc": "速度小幅增加一定数值。",
+    "icon": "POTEN_1_TRUN_SPEED.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
+ }
+}

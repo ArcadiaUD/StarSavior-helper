@@ -1,0 +1,1863 @@
+{
+  "grades": {
+    "M教授": "SSR",
+    "M教授|兰帕迪斯": "SSR",
+    "丝卡蕾": "SR",
+    "丝卡蕾|小暴君": "SSR",
+    "丝卡蕾|烛光广场": "SR",
+    "亚瑟菈": "SSR",
+    "亚瑟菈|星光华尔兹": "SSR",
+    "亚瑟菈|航行者救援团": "SSR",
+    "佩特拉": "SSR",
+    "佩特拉|佩特拉联合": "SSR",
+    "克拉丽莎": "SR",
+    "克拉丽莎|卡诺普斯警备队": "SR",
+    "克温": "SSR",
+    "克温|兰帕迪斯": "SSR",
+    "克莉丝特": "SSR",
+    "克莉丝特|莫雷尔海运商会": "SSR",
+    "克莱儿": "SR",
+    "克莱儿|无瑕蓝玫瑰": "SSR",
+    "克莱儿|烛光广场": "SR",
+    "凌": "SSR",
+    "凌|风月堂": "SSR",
+    "刘米娜": "SSR",
+    "刘米娜|芬里尔小队": "SSR",
+    "卡奈莉亚": "SSR",
+    "卡奈莉亚|流浪者": "SSR",
+    "卡蜜": "SSR",
+    "卡蜜|永恒誓约": "SSR",
+    "卡蜜|莫纳斯提尔骑士团": "SSR",
+    "卢格": "SSR",
+    "卢格|轨道搜索队": "SSR",
+    "哈莉": "SSR",
+    "哈莉|地狱救援者": "SSR",
+    "埃米莉": "SSR",
+    "埃米莉|烛光广场": "SSR",
+    "塔妮娅": "SSR",
+    "塔妮娅|佩特拉联合": "SSR",
+    "夏尔": "SSR",
+    "夏尔|莫纳斯提尔之心": "SSR",
+    "夏尔|莫纳斯提尔骑士团": "SSR",
+    "奥米嘉": "SSR",
+    "奥米嘉|航行者救援团": "SSR",
+    "娜鲁": "SR",
+    "娜鲁|轨道搜索队": "SR",
+    "安娜": "SR",
+    "安娜|NOA城镇守卫": "SR",
+    "崔瑞丝": "SSR",
+    "崔瑞丝|阿塞卢斯协会": "SSR",
+    "希尔德": "SSR",
+    "希尔德|芬里尔小队": "SSR",
+    "微笑": "SSR",
+    "微笑|航行者救援团": "SSR",
+    "微笑|阳光猫娘": "SSR",
+    "玛尔希": "SR",
+    "玛尔希|佩特拉联合": "SR",
+    "瑟乐芬": "SSR",
+    "瑟乐芬|风月堂": "SSR",
+    "瑟莱丝": "SSR",
+    "瑟莱丝|西部收复部队": "SSR",
+    "瑟莱丝|锐利甜心": "SSR",
+    "绮拉": "SSR",
+    "绮拉|绮拉根本没有朋友": "SSR",
+    "缇莉雅": "SSR",
+    "缇莉雅|执行者": "SSR",
+    "缪莉尔": "SSR",
+    "缪莉尔|莫诺利斯教团": "SSR",
+    "罗莎莉亚": "SSR",
+    "罗莎莉亚|堕落之鹰": "SSR",
+    "艾芬黛尔": "SSR",
+    "艾芬黛尔|奥尔兰家族": "SSR",
+    "艾芬黛尔|花绽祝福": "SSR",
+    "艾莉莎": "SSR",
+    "艾莉莎|莫诺利斯教团": "SSR",
+    "艾黛": "SSR",
+    "艾黛|莫雷尔海运商会": "SSR",
+    "芙蕾": "SSR",
+    "芙蕾|莫纳斯提尔骑士团": "SSR",
+    "芙蕾|贵族公主": "SSR",
+    "莉莉": "SSR",
+    "莉莉|兰帕迪斯": "SSR",
+    "莉迪亚": "SSR",
+    "莉迪亚|乖巧萌犬": "SSR",
+    "莉迪亚|西部收复部队": "SSR",
+    "莱希": "SSR",
+    "莱希|流浪者": "SSR",
+    "萝贝塔": "SSR",
+    "萝贝塔|轨道搜索队": "SSR",
+    "薇丝塔": "SR",
+    "薇丝塔|西部收复部队": "SR",
+    "贝尔·莉丝": "SSR",
+    "贝尔·莉丝|烛光广场": "SSR",
+    "贝拉": "SR",
+    "贝拉|送货员协会": "SR",
+    "赛拉": "SSR",
+    "赛拉|梦魇": "SSR",
+    "达娜": "SSR",
+    "达娜|卡诺普斯警备队": "SSR",
+    "阿莫拉": "SSR",
+    "阿莫拉|斯特拉尼斯伯爵家": "SSR",
+    "霏": "SSR",
+    "霏|流浪者": "SSR",
+    "露娜": "SSR",
+    "露娜|白珍珠": "SSR",
+    "露娜|航行者救援团": "SSR",
+    "니엘": "SSR",
+    "니엘|航行者救援团": "SSR",
+    "亚瑟菈|偏爱魔女": "SSR",
+    "吉莱": "SSR",
+    "吉莱|执行者": "SSR"
+  },
+  "h": 8331,
+  "items": [
+    {
+      "box": [
+        -5,
+        -13,
+        3634,
+        7268
+      ],
+      "file": "layers/背景.png",
+      "seq": 1,
+      "t": "img"
+    },
+    {
+      "box": [
+        3232,
+        175,
+        385,
+        354
+      ],
+      "file": "layers/UI_CHAT_EMO_CHAR_04.png",
+      "seq": 2,
+      "t": "img"
+    },
+    {
+      "box": [
+        -23,
+        191,
+        348,
+        349
+      ],
+      "file": "layers/UI_CHAT_EMO_SUMMER_ORACLE_EXCITED_01.png",
+      "seq": 3,
+      "t": "img"
+    },
+    {
+      "box": [
+        1,
+        517,
+        3626,
+        7814
+      ],
+      "file": "layers/图层 1.png",
+      "seq": 4,
+      "t": "img"
+    },
+    {
+      "box": [
+        21,
+        8255,
+        3620,
+        76
+      ],
+      "file": "layers/底边.png",
+      "seq": 5,
+      "t": "img"
+    },
+    {
+      "bold": true,
+      "box": [
+        1843,
+        197,
+        1139,
+        143
+      ],
+      "color": "rgb(48, 48, 48)",
+      "fs": 112,
+      "lh": 143,
+      "seq": 6,
+      "t": "text",
+      "text": "强度排行榜推荐"
+    },
+    {
+      "box": [
+        664,
+        169,
+        1137,
+        253
+      ],
+      "file": "layers/DM_20260814174448_001.png",
+      "seq": 7,
+      "t": "img"
+    },
+    {
+      "bold": true,
+      "box": [
+        1845,
+        359,
+        1136,
+        56
+      ],
+      "color": "rgb(48, 48, 48)",
+      "fs": 44,
+      "lh": 56,
+      "seq": 8,
+      "t": "text",
+      "text": "图片版本:M教授 格温 更新时间10月16号"
+    },
+    {
+      "box": [
+        3082,
+        7905,
+        443,
+        426
+      ],
+      "file": "layers/人物持立牌图片.png",
+      "seq": 9,
+      "t": "img"
+    },
+    {
+      "bold": true,
+      "box": [
+        751,
+        529,
+        2152,
+        116
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 45,
+      "lh": 58,
+      "seq": 10,
+      "t": "text",
+      "text": "作者:老顾不烦  校对：月光双蝶/神奈真白 交流①群:1091915990  交流②群:1093860836\n叠甲:尽量客观全面,有何疑问可加群询问或直接跟老顾等人讨论,不喜勿喷,谢谢配合"
+    },
+    {
+      "bold": true,
+      "box": [
+        43,
+        3635,
+        2322,
+        146
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 57,
+      "lh": 73,
+      "seq": 11,
+      "t": "text",
+      "text": "全属性梯度排行榜\n排名规则：依据出场率，输出能力，机制进行排序，由专业高手校对，放心参考即可。"
+    },
+    {
+      "bold": true,
+      "box": [
+        44,
+        3009,
+        449,
+        74
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 58,
+      "lh": 74,
+      "seq": 12,
+      "t": "text",
+      "text": "T2功能角色"
+    },
+    {
+      "cell": true,
+      "char": "芙蕾",
+      "form": "莫纳斯提尔骑士团",
+      "group": "T2功能角色"
+    },
+    {
+      "abs": true,
+      "box": [
+        96,
+        3464,
+        202,
+        50
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 13,
+      "t": "text",
+      "text": "水奶下位"
+    },
+    {
+      "cell": true,
+      "char": "绮拉",
+      "form": "绮拉根本没有朋友",
+      "group": "T2功能角色"
+    },
+    {
+      "abs": true,
+      "box": [
+        568,
+        3453,
+        98,
+        50
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 14,
+      "t": "text",
+      "text": "隐身"
+    },
+    {
+      "cell": true,
+      "char": "瑟乐芬",
+      "form": "风月堂",
+      "group": "T2功能角色"
+    },
+    {
+      "abs": true,
+      "box": [
+        866,
+        3457,
+        320,
+        50
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 15,
+      "t": "text",
+      "text": "免疫单次伤害/奶妈"
+    },
+    {
+      "cell": true,
+      "char": "贝拉",
+      "form": "送货员协会",
+      "group": "T2功能角色"
+    },
+    {
+      "abs": true,
+      "box": [
+        1309,
+        3453,
+        253,
+        50
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 16,
+      "t": "text",
+      "text": "跑得快奶妈"
+    },
+    {
+      "cell": true,
+      "char": "希尔德",
+      "form": "芬里尔小队",
+      "group": "T2功能角色"
+    },
+    {
+      "abs": true,
+      "box": [
+        1736,
+        3457,
+        221,
+        50
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 17,
+      "t": "text",
+      "text": "嘲讽/护盾"
+    },
+    {
+      "cell": true,
+      "char": "凌",
+      "form": "风月堂",
+      "group": "T2功能角色"
+    },
+    {
+      "abs": true,
+      "box": [
+        2120,
+        3458,
+        272,
+        50
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 18,
+      "t": "text",
+      "text": "草叠层/增伤"
+    },
+    {
+      "cell": true,
+      "char": "佩特拉",
+      "form": "佩特拉联合",
+      "group": "T2功能角色"
+    },
+    {
+      "abs": true,
+      "box": [
+        2496,
+        3457,
+        320,
+        50
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 19,
+      "t": "text",
+      "text": "高破韧/挂减防"
+    },
+    {
+      "bold": true,
+      "box": [
+        44,
+        2416,
+        1342,
+        80
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 62,
+      "lh": 80,
+      "seq": 27,
+      "t": "text",
+      "text": "T1功能角色（包含副C/叠层/挂db手）"
+    },
+    {
+      "cell": true,
+      "char": "赛拉",
+      "form": "梦魇",
+      "group": "T1功能角色"
+    },
+    {
+      "abs": true,
+      "box": [
+        45,
+        2877,
+        321,
+        50
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 28,
+      "t": "text",
+      "text": "增伤/拉条/减速"
+    },
+    {
+      "cell": true,
+      "char": "安娜",
+      "form": "NOA城镇守卫",
+      "group": "T1功能角色"
+    },
+    {
+      "abs": true,
+      "box": [
+        1682,
+        2877,
+        321,
+        50
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 29,
+      "t": "text",
+      "text": "加防御/挂减攻"
+    },
+    {
+      "cell": true,
+      "char": "克莉丝特",
+      "form": "莫雷尔海运商会",
+      "group": "T1功能角色"
+    },
+    {
+      "abs": true,
+      "box": [
+        866,
+        2877,
+        321,
+        50
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 30,
+      "t": "text",
+      "text": "挂燃烧/自拉条"
+    },
+    {
+      "cell": true,
+      "char": "瑟莱丝",
+      "form": "锐利甜心",
+      "group": "T1功能角色"
+    },
+    {
+      "abs": true,
+      "box": [
+        1275,
+        2877,
+        320,
+        50
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 31,
+      "t": "text",
+      "text": "强回血/加攻击/净化"
+    },
+    {
+      "cell": true,
+      "char": "哈莉",
+      "form": "地狱救援者",
+      "group": "T1功能角色"
+    },
+    {
+      "abs": true,
+      "box": [
+        472,
+        2877,
+        274,
+        50
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 32,
+      "t": "text",
+      "text": "推条/加防御"
+    },
+    {
+      "cell": true,
+      "char": "露娜",
+      "form": "白珍珠",
+      "group": "T1功能角色"
+    },
+    {
+      "abs": true,
+      "box": [
+        2088,
+        2880,
+        320,
+        100
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 33,
+      "t": "text",
+      "text": "队友挨打暴击反击\n挂减攻"
+    },
+    {
+      "cell": true,
+      "char": "缪莉尔",
+      "form": "莫诺利斯教团",
+      "group": "T1功能角色"
+    },
+    {
+      "abs": true,
+      "box": [
+        2496,
+        2879,
+        320,
+        50
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 34,
+      "t": "text",
+      "text": "挂减攻/挂燃烧"
+    },
+    {
+      "cell": true,
+      "char": "莱希",
+      "form": "流浪者",
+      "group": "T1功能角色"
+    },
+    {
+      "abs": true,
+      "box": [
+        2903,
+        2877,
+        320,
+        50
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 35,
+      "t": "text",
+      "text": "挂减攻/挨打回血"
+    },
+    {
+      "cell": true,
+      "char": "薇丝塔",
+      "form": "西部收复部队",
+      "group": "T1功能角色"
+    },
+    {
+      "abs": true,
+      "box": [
+        3356,
+        2874,
+        210,
+        50
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 36,
+      "t": "text",
+      "text": "AOE对策"
+    },
+    {
+      "box": [
+        32,
+        3915,
+        687,
+        3965
+      ],
+      "file": "layers/光系__矩形 1.png",
+      "seq": 46,
+      "t": "img"
+    },
+    {
+      "cell": true,
+      "char": "亚瑟菈",
+      "form": "星光华尔兹",
+      "group": "秩序",
+      "tier": "T0"
+    },
+    {
+      "cell": true,
+      "char": "阿莫拉",
+      "group": "秩序",
+      "tier": "T0"
+    },
+    {
+      "box": [
+        259,
+        3800,
+        233,
+        233
+      ],
+      "file": "layers/光系__光标.png",
+      "seq": 49,
+      "t": "img"
+    },
+    {
+      "bold": true,
+      "box": [
+        324,
+        4066,
+        134,
+        59
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 46,
+      "lh": 59,
+      "seq": 50,
+      "t": "text",
+      "text": "T0"
+    },
+    {
+      "bold": true,
+      "box": [
+        326,
+        4654,
+        132,
+        58
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 45,
+      "lh": 58,
+      "seq": 51,
+      "t": "text",
+      "text": "T1"
+    },
+    {
+      "cell": true,
+      "char": "露娜",
+      "form": "航行者救援团",
+      "group": "秩序",
+      "tier": "T1"
+    },
+    {
+      "cell": true,
+      "char": "赛拉",
+      "form": "梦魇",
+      "group": "秩序",
+      "tier": "T1"
+    },
+    {
+      "box": [
+        2875,
+        3915,
+        687,
+        3965
+      ],
+      "file": "layers/草系__矩形 1.png",
+      "seq": 54,
+      "t": "img"
+    },
+    {
+      "box": [
+        3102,
+        3800,
+        233,
+        233
+      ],
+      "file": "layers/草系__光标.png",
+      "seq": 55,
+      "t": "img"
+    },
+    {
+      "bold": true,
+      "box": [
+        3176,
+        4066,
+        134,
+        59
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 46,
+      "lh": 59,
+      "seq": 56,
+      "t": "text",
+      "text": "T0"
+    },
+    {
+      "bold": true,
+      "box": [
+        3178,
+        4654,
+        132,
+        58
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 45,
+      "lh": 58,
+      "seq": 57,
+      "t": "text",
+      "text": "T1"
+    },
+    {
+      "bold": true,
+      "box": [
+        3177,
+        5012,
+        133,
+        58
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 45,
+      "lh": 58,
+      "seq": 58,
+      "t": "text",
+      "text": "T2"
+    },
+    {
+      "bold": true,
+      "box": [
+        3177,
+        5600,
+        133,
+        59
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 46,
+      "lh": 59,
+      "seq": 59,
+      "t": "text",
+      "text": "T3"
+    },
+    {
+      "bold": true,
+      "box": [
+        3176,
+        6188,
+        135,
+        58
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 45,
+      "lh": 58,
+      "seq": 60,
+      "t": "text",
+      "text": "T4"
+    },
+    {
+      "cell": true,
+      "char": "奥米嘉",
+      "group": "星辰",
+      "tier": "T3"
+    },
+    {
+      "cell": true,
+      "char": "达娜",
+      "group": "星辰",
+      "tier": "T4"
+    },
+    {
+      "cell": true,
+      "char": "刘米娜",
+      "group": "星辰",
+      "tier": "T3"
+    },
+    {
+      "cell": true,
+      "char": "微笑",
+      "group": "星辰",
+      "tier": "T2"
+    },
+    {
+      "cell": true,
+      "char": "贝尔·莉丝",
+      "group": "星辰",
+      "tier": "T2"
+    },
+    {
+      "cell": true,
+      "char": "崔瑞丝",
+      "group": "星辰",
+      "tier": "T3"
+    },
+    {
+      "cell": true,
+      "char": "芙蕾",
+      "group": "星辰",
+      "tier": "T4"
+    },
+    {
+      "cell": true,
+      "char": "薇丝塔",
+      "group": "星辰",
+      "tier": "T4"
+    },
+    {
+      "cell": true,
+      "char": "萝贝塔",
+      "group": "星辰",
+      "tier": "T2"
+    },
+    {
+      "cell": true,
+      "char": "娜鲁",
+      "group": "星辰",
+      "tier": "T1"
+    },
+    {
+      "cell": true,
+      "char": "克温",
+      "group": "星辰",
+      "tier": "T1"
+    },
+    {
+      "cell": true,
+      "char": "克拉丽莎",
+      "group": "星辰",
+      "tier": "T0"
+    },
+    {
+      "cell": true,
+      "char": "凌",
+      "group": "星辰",
+      "tier": "T2"
+    },
+    {
+      "cell": true,
+      "char": "微笑",
+      "form": "阳光猫娘",
+      "group": "星辰",
+      "tier": "T0"
+    },
+    {
+      "cell": true,
+      "char": "艾黛",
+      "group": "星辰",
+      "tier": "T0"
+    },
+    {
+      "box": [
+        2162,
+        3915,
+        687,
+        3965
+      ],
+      "file": "layers/水系__矩形 1.png",
+      "seq": 77,
+      "t": "img"
+    },
+    {
+      "box": [
+        2389,
+        3800,
+        233,
+        233
+      ],
+      "file": "layers/水系__光标.png",
+      "seq": 78,
+      "t": "img"
+    },
+    {
+      "bold": true,
+      "box": [
+        2456,
+        4066,
+        134,
+        59
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 46,
+      "lh": 59,
+      "seq": 79,
+      "t": "text",
+      "text": "T0"
+    },
+    {
+      "bold": true,
+      "box": [
+        2458,
+        5012,
+        132,
+        58
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 45,
+      "lh": 58,
+      "seq": 80,
+      "t": "text",
+      "text": "T1"
+    },
+    {
+      "bold": true,
+      "box": [
+        2457,
+        5958,
+        133,
+        58
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 45,
+      "lh": 58,
+      "seq": 81,
+      "t": "text",
+      "text": "T2"
+    },
+    {
+      "bold": true,
+      "box": [
+        2457,
+        6546,
+        133,
+        59
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 46,
+      "lh": 59,
+      "seq": 82,
+      "t": "text",
+      "text": "T3"
+    },
+    {
+      "bold": true,
+      "box": [
+        2456,
+        6904,
+        135,
+        58
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 45,
+      "lh": 58,
+      "seq": 83,
+      "t": "text",
+      "text": "T4"
+    },
+    {
+      "cell": true,
+      "char": "贝拉",
+      "group": "月亮",
+      "tier": "T4"
+    },
+    {
+      "cell": true,
+      "char": "亚瑟菈",
+      "group": "月亮",
+      "tier": "T3"
+    },
+    {
+      "cell": true,
+      "char": "莉莉",
+      "group": "月亮",
+      "tier": "T3"
+    },
+    {
+      "cell": true,
+      "char": "芙蕾",
+      "form": "贵族公主",
+      "group": "月亮",
+      "tier": "T2"
+    },
+    {
+      "cell": true,
+      "char": "艾芬黛尔",
+      "group": "月亮",
+      "tier": "T2"
+    },
+    {
+      "cell": true,
+      "char": "M教授",
+      "form": "兰帕迪斯",
+      "group": "月亮",
+      "tier": "T0"
+    },
+    {
+      "bold": true,
+      "box": [
+        2514,
+        4533,
+        311,
+        186
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 48,
+      "lh": 62,
+      "seq": 90,
+      "t": "text",
+      "text": "闪避成功T0\n闪避失败\nT10086"
+    },
+    {
+      "cell": true,
+      "char": "克莱儿",
+      "face": "faces/UFS_NKM_UNIT_S_BUNNY_SPEAR.webp",
+      "form": "无瑕蓝玫瑰",
+      "group": "月亮",
+      "ringColor": "rgb(254, 221, 98)",
+      "tier": "T1"
+    },
+    {
+      "cell": true,
+      "char": "克莱儿",
+      "group": "月亮",
+      "tier": "T1"
+    },
+    {
+      "cell": true,
+      "char": "埃米莉",
+      "group": "月亮",
+      "tier": "T1"
+    },
+    {
+      "box": [
+        1449,
+        3915,
+        687,
+        3965
+      ],
+      "file": "layers/火系__矩形 1.png",
+      "seq": 98,
+      "t": "img"
+    },
+    {
+      "cell": true,
+      "char": "夏尔",
+      "form": "莫纳斯提尔之心",
+      "group": "太阳",
+      "tier": "T0"
+    },
+    {
+      "cell": true,
+      "char": "缇莉雅",
+      "group": "太阳",
+      "tier": "T0"
+    },
+    {
+      "cell": true,
+      "char": "克莉丝特",
+      "group": "太阳",
+      "tier": "T1"
+    },
+    {
+      "cell": true,
+      "char": "玛尔希",
+      "group": "太阳",
+      "tier": "T1"
+    },
+    {
+      "cell": true,
+      "char": "艾芬黛尔",
+      "form": "花绽祝福",
+      "group": "太阳",
+      "tier": "T1"
+    },
+    {
+      "box": [
+        1676,
+        3800,
+        233,
+        233
+      ],
+      "file": "layers/火系__光标.png",
+      "seq": 104,
+      "t": "img"
+    },
+    {
+      "bold": true,
+      "box": [
+        1750,
+        4066,
+        134,
+        59
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 46,
+      "lh": 59,
+      "seq": 105,
+      "t": "text",
+      "text": "T0"
+    },
+    {
+      "bold": true,
+      "box": [
+        1752,
+        4424,
+        132,
+        58
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 45,
+      "lh": 58,
+      "seq": 106,
+      "t": "text",
+      "text": "T1"
+    },
+    {
+      "bold": true,
+      "box": [
+        1751,
+        5012,
+        133,
+        58
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 45,
+      "lh": 58,
+      "seq": 107,
+      "t": "text",
+      "text": "T2"
+    },
+    {
+      "bold": true,
+      "box": [
+        1751,
+        5830,
+        133,
+        59
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 46,
+      "lh": 59,
+      "seq": 108,
+      "t": "text",
+      "text": "T3"
+    },
+    {
+      "cell": true,
+      "char": "丝卡蕾",
+      "form": "小暴君",
+      "group": "太阳",
+      "ringColor": "rgb(254, 221, 98)",
+      "tier": "T3"
+    },
+    {
+      "cell": true,
+      "char": "佩特拉",
+      "group": "太阳",
+      "tier": "T3"
+    },
+    {
+      "cell": true,
+      "char": "希尔德",
+      "group": "太阳",
+      "tier": "T3"
+    },
+    {
+      "cell": true,
+      "char": "安娜",
+      "group": "太阳",
+      "tier": "T3"
+    },
+    {
+      "cell": true,
+      "char": "绮拉",
+      "group": "太阳",
+      "tier": "T2"
+    },
+    {
+      "cell": true,
+      "char": "丝卡蕾",
+      "group": "太阳",
+      "tier": "T2"
+    },
+    {
+      "cell": true,
+      "char": "夏尔",
+      "group": "太阳",
+      "tier": "T2"
+    },
+    {
+      "cell": true,
+      "char": "缪莉尔",
+      "group": "太阳",
+      "tier": "T2"
+    },
+    {
+      "cell": true,
+      "char": "露娜",
+      "form": "白珍珠",
+      "group": "太阳",
+      "tier": "T2"
+    },
+    {
+      "cell": true,
+      "char": "哈莉",
+      "group": "太阳",
+      "tier": "T2"
+    },
+    {
+      "box": [
+        735,
+        3915,
+        689,
+        3965
+      ],
+      "file": "layers/暗系__矩形 1.png",
+      "seq": 119,
+      "t": "img"
+    },
+    {
+      "cell": true,
+      "char": "卡奈莉亚",
+      "group": "混沌",
+      "tier": "T0"
+    },
+    {
+      "box": [
+        963,
+        3800,
+        233,
+        233
+      ],
+      "file": "layers/暗系__光标.png",
+      "seq": 121,
+      "t": "img"
+    },
+    {
+      "bold": true,
+      "box": [
+        1032,
+        4066,
+        134,
+        59
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 46,
+      "lh": 59,
+      "seq": 122,
+      "t": "text",
+      "text": "T0"
+    },
+    {
+      "bold": true,
+      "box": [
+        1034,
+        4424,
+        132,
+        58
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 45,
+      "lh": 58,
+      "seq": 123,
+      "t": "text",
+      "text": "T1"
+    },
+    {
+      "bold": true,
+      "box": [
+        1033,
+        4782,
+        133,
+        58
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 45,
+      "lh": 58,
+      "seq": 124,
+      "t": "text",
+      "text": "T2"
+    },
+    {
+      "bold": true,
+      "box": [
+        1033,
+        5140,
+        133,
+        59
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 46,
+      "lh": 59,
+      "seq": 125,
+      "t": "text",
+      "text": "T3"
+    },
+    {
+      "bold": true,
+      "box": [
+        1032,
+        5498,
+        135,
+        58
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 45,
+      "lh": 58,
+      "seq": 126,
+      "t": "text",
+      "text": "T4"
+    },
+    {
+      "cell": true,
+      "char": "艾莉莎",
+      "group": "混沌",
+      "tier": "T4"
+    },
+    {
+      "cell": true,
+      "char": "莱希",
+      "group": "混沌",
+      "tier": "T2"
+    },
+    {
+      "cell": true,
+      "char": "莉迪亚",
+      "group": "混沌",
+      "tier": "T2"
+    },
+    {
+      "cell": true,
+      "char": "罗莎莉亚",
+      "group": "混沌",
+      "tier": "T1"
+    },
+    {
+      "bold": true,
+      "box": [
+        45,
+        1244,
+        605,
+        74
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 58,
+      "lh": 74,
+      "seq": 132,
+      "t": "text",
+      "text": "全场景必练T0.5"
+    },
+    {
+      "cell": true,
+      "char": "微笑",
+      "form": "阳光猫娘",
+      "group": "全场景必练T0.5"
+    },
+    {
+      "cell": true,
+      "char": "克拉丽莎",
+      "form": "卡诺普斯警备队",
+      "group": "全场景必练T0.5"
+    },
+    {
+      "cell": true,
+      "char": "瑟莱丝",
+      "form": "西部收复部队",
+      "group": "全场景必练T0.5"
+    },
+    {
+      "cell": true,
+      "char": "亚瑟菈",
+      "form": "星光华尔兹",
+      "group": "全场景必练T0.5"
+    },
+    {
+      "cell": true,
+      "char": "阿莫拉",
+      "form": "斯特拉尼斯伯爵家",
+      "group": "全场景必练T0.5"
+    },
+    {
+      "bold": true,
+      "box": [
+        45,
+        689,
+        1160,
+        75
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 59,
+      "lh": 75,
+      "seq": 140,
+      "t": "text",
+      "text": "全场景必练T0（含推图+宇宙门）"
+    },
+    {
+      "cell": true,
+      "char": "艾黛",
+      "form": "莫雷尔海运商会",
+      "group": "全场景必练T0"
+    },
+    {
+      "box": [
+        3131,
+        517,
+        472,
+        293
+      ],
+      "file": "layers/特别感谢.png",
+      "seq": 148,
+      "t": "img"
+    },
+    {
+      "cell": true,
+      "char": "夏尔",
+      "form": "莫纳斯提尔之心",
+      "group": "全场景必练T1"
+    },
+    {
+      "cell": true,
+      "char": "缇莉雅",
+      "form": "执行者",
+      "group": "全场景必练T1"
+    },
+    {
+      "cell": true,
+      "char": "卡蜜",
+      "form": "永恒誓约",
+      "group": "全场景必练T1"
+    },
+    {
+      "cell": true,
+      "char": "克温",
+      "form": "兰帕迪斯",
+      "group": "全场景必练T1"
+    },
+    {
+      "abs": true,
+      "box": [
+        1276,
+        2268,
+        320,
+        50
+      ],
+      "color": "rgb(232, 235, 242)",
+      "fs": 40,
+      "lh": 50,
+      "slotid": 1003,
+      "t": "text",
+      "text": "隐身上位"
+    },
+    {
+      "cell": true,
+      "char": "莉迪亚",
+      "form": "乖巧萌犬",
+      "group": "月亮",
+      "tier": "T1.5"
+    },
+    {
+      "cell": true,
+      "char": "瑟乐芬",
+      "form": "风月堂",
+      "group": "太阳",
+      "tier": "T3"
+    },
+    {
+      "cell": true,
+      "char": "卡蜜",
+      "form": "莫纳斯提尔骑士团",
+      "group": "月亮",
+      "tier": "T4"
+    },
+    {
+      "cell": true,
+      "char": "霏",
+      "form": "流浪者",
+      "group": "月亮",
+      "tier": "T0.5"
+    },
+    {
+      "cell": true,
+      "char": "瑟莱丝",
+      "form": "西部收复部队",
+      "group": "月亮",
+      "tier": "T0.5"
+    },
+    {
+      "cell": true,
+      "char": "卡蜜",
+      "form": "永恒誓约",
+      "group": "月亮",
+      "tier": "T0.5"
+    },
+    {
+      "cell": true,
+      "group": "秩序",
+      "tier": "T0",
+      "char": "偏爱魔女",
+      "face": "faces/UFS_NKM_UNIT_S_DARK_UNKNOWN.webp"
+    },
+    {
+      "cell": true,
+      "char": "瑟莱丝",
+      "form": "锐利甜心",
+      "group": "太阳",
+      "tier": "T1"
+    },
+    {
+      "cell": true,
+      "char": "卢格",
+      "form": "轨道搜索队",
+      "group": "月亮",
+      "tier": "T2"
+    },
+    {
+      "bold": true,
+      "box": [
+        326,
+        5370,
+        132,
+        58
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 45,
+      "lh": 58,
+      "seq": 8601,
+      "t": "text",
+      "text": "T3"
+    },
+    {
+      "bold": true,
+      "box": [
+        326,
+        5728,
+        132,
+        58
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 45,
+      "lh": 58,
+      "seq": 8602,
+      "t": "text",
+      "text": "T4"
+    },
+    {
+      "bold": true,
+      "box": [
+        326,
+        5012,
+        132,
+        58
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 45,
+      "lh": 58,
+      "seq": 8604,
+      "t": "text",
+      "text": "T2"
+    },
+    {
+      "bold": true,
+      "box": [
+        45,
+        1821,
+        127,
+        73
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 57,
+      "lh": 73,
+      "seq": 900001,
+      "t": "text",
+      "text": "全场景必练T1"
+    },
+    {
+      "bold": true,
+      "box": [
+        2456,
+        5600,
+        120,
+        60
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 47,
+      "lh": 60,
+      "seq": 900002,
+      "t": "text",
+      "text": "T1.5"
+    },
+    {
+      "bold": true,
+      "box": [
+        2456,
+        4424,
+        120,
+        60
+      ],
+      "color": "rgb(255, 255, 255)",
+      "fs": 47,
+      "lh": 60,
+      "seq": 900003,
+      "t": "text",
+      "text": "T0.5"
+    },
+    {
+      "cell": true,
+      "char": "M教授",
+      "form": "兰帕迪斯",
+      "group": "全场景必练T0"
+    },
+    {
+      "cell": true,
+      "char": "塔妮娅",
+      "form": "",
+      "group": "星辰",
+      "tier": "T4"
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "艾黛",
+      "form": "莫雷尔海运商会",
+      "group": "T0",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "M教授",
+      "form": "兰帕迪斯",
+      "group": "T0",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "克拉丽莎",
+      "form": "卡诺普斯警备队",
+      "group": "T0",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "瑟莱丝",
+      "form": "西部收复部队",
+      "group": "T0",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "瑟莱丝",
+      "form": "锐利甜心",
+      "group": "T0",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "亚瑟菈",
+      "form": "偏爱魔女",
+      "group": "T0",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "阿莫拉",
+      "form": "斯特拉尼斯伯爵家",
+      "group": "T0",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "卡蜜",
+      "form": "永恒誓约",
+      "group": "T0",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "微笑",
+      "form": "阳光猫娘",
+      "group": "T0.5",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "亚瑟菈",
+      "form": "星光华尔兹",
+      "group": "T0.5",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "吉莱",
+      "form": "执行者",
+      "group": "T0.5",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "夏尔",
+      "form": "莫纳斯提尔之心",
+      "group": "T1",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "缇莉雅",
+      "form": "执行者",
+      "group": "T1",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "克温",
+      "form": "兰帕迪斯",
+      "group": "T1",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "埃米莉",
+      "form": "烛光广场",
+      "group": "T1",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "克莉丝特",
+      "form": "莫雷尔海运商会",
+      "group": "T1",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "安娜",
+      "form": "NOA城镇守卫",
+      "group": "T1",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "霏",
+      "form": "流浪者",
+      "group": "T1",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "赛拉",
+      "form": "梦魇",
+      "group": "T2",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "哈莉",
+      "form": "地狱救援者",
+      "group": "T2",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "希尔德",
+      "form": "芬里尔小队",
+      "group": "T2",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "露娜",
+      "form": "白珍珠",
+      "group": "T2",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "缪莉尔",
+      "form": "莫诺利斯教团",
+      "group": "T2",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "薇丝塔",
+      "form": "西部收复部队",
+      "group": "T2",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "芙蕾",
+      "form": "莫纳斯提尔骑士团",
+      "group": "T2",
+      "tier": ""
+    }
+  ],
+  "w": 3621,
+  "modes": {
+    "overall": [
+      "全场景必练T0",
+      "全场景必练T0.5",
+      "全场景必练T1",
+      "T1功能角色",
+      "T2功能角色"
+    ],
+    "element": [
+      "太阳",
+      "月亮",
+      "星辰",
+      "秩序",
+      "混沌"
+    ]
+  },
+  "bases": {
+    "faces": "faces/",
+    "layers": "layers/"
+  }
+}

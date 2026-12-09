@@ -1,0 +1,60 @@
+{
+ "version": 1,
+ "generated_at": "2026-11-29T01:13:39+08:00",
+ "synced_ts": 1795886019.570397,
+ "updated_at": "2026-11-29 01:13",
+ "level": "espr",
+ "level_label": "ESPR.gg",
+ "source_url": "https://ss.espr.gg/zh-CN/news",
+ "bahamut_url": "https://forum.gamer.com.tw/C.php?bsn=81995&snA=36",
+ "bahamut_codes": [
+  "AUTUMN26TOGETHER",
+  "COMINGSOONSHOWCASE",
+  "DONOTENTER",
+  "ENDOFTHEJOURNEY",
+  "FALLINTHE26STARSAVIOR",
+  "GIFTREADYANNIV1ST",
+  "HELLOSTARSAVIOR",
+  "HOTTOHOT26SUMMERSPECIAL",
+  "MONASTIRVALENTINEDAY",
+  "READY26AUTUMNGIFT",
+  "READY26SUMMERSPECIAL26",
+  "STARHALFANNIVSAVIOR",
+  "STARSAVIOR251120",
+  "STARSAVIOR50DAYSTHX",
+  "THXFW26SUMMERSPECIAL",
+  "TOGETHER1STANNIV"
+ ],
+ "cross_checked_at": "2026-11-28 14:14",
+ "stale": false,
+ "error": null,
+ "items": [
+  {
+   "code": "ENDOFTHEJOURNEY",
+   "reward": "2000× 星光石",
+   "deadline": "2026-12-04",
+   "deadline_note": "仅到日",
+   "expired": false,
+   "expires_ts": 1796399940.0,
+   "in_bahamut": true
+  },
+  {
+   "code": "TOGETHER1STANNIV",
+   "reward": "3× 特异点退炉 · 1× 技能重置代码（？）",
+   "deadline": "2026-12-10",
+   "deadline_note": "仅到日",
+   "expired": false,
+   "expires_ts": 1796918340.0,
+   "in_bahamut": true
+  },
+  {
+   "code": "26THXCAPTAIN1ST",
+   "reward": "1120× 星光石 · 300× 1周年特别硬币",
+   "deadline": "2027-01-13",
+   "deadline_note": "仅到日",
+   "expired": false,
+   "expires_ts": 1799855940.0,
+   "in_bahamut": false
+  }
+ ]
+}

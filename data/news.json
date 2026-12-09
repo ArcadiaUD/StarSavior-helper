@@ -1,0 +1,1038 @@
+{
+ "version": 1,
+ "generated_at": "2026-11-29T01:13:39+08:00",
+ "synced_ts": 1795886019.570397,
+ "updated_at": "2026-11-29 01:13",
+ "lang": "tw",
+ "lang_label": "官方繁体",
+ "source_url": "https://starsavior.com/tw/news",
+ "note": "官方站无简体版，标题由繁体转为简体",
+ "new_count": 0,
+ "stale": false,
+ "error": null,
+ "fetch_warnings": null,
+ "items": [
+  {
+   "id": "01a21c25-d238-7135-a526-d4017dcd397b",
+   "category": "NOTICE",
+   "category_label": "公告",
+   "published_at": "2026-11-27 18:20",
+   "date": "2026-11-27",
+   "title": "11/27(五) 无停机服务器更新公告",
+   "title_orig": "11/27(五) 無停機伺服器更新公告",
+   "url": "https://starsavior.com/tw/news/01a21c25-d238-7135-a526-d4017dcd397b",
+   "is_new": false
+  },
+  {
+   "id": "01a2065d-dfba-714b-8e1f-d9d01bbbc04c",
+   "category": "WEBTOON",
+   "category_label": "媒体",
+   "published_at": "2026-11-26 11:30",
+   "date": "2026-11-26",
+   "title": "【拉维斯塔报告】第22集,Brand New Days (ZL100)",
+   "title_orig": "【拉維斯塔報告】第22集,Brand New Days (ZL100)",
+   "url": "https://starsavior.com/tw/news/01a2065d-dfba-714b-8e1f-d9d01bbbc04c",
+   "is_new": false
+  },
+  {
+   "id": "01a20bf8-7e1f-769b-98a7-4c4046a58039",
+   "category": "EVENT",
+   "category_label": "活动",
+   "published_at": "2026-11-26 11:00",
+   "date": "2026-11-26",
+   "title": "11月第四周特别登入活动",
+   "title_orig": "11月第四週特別登入活動",
+   "url": "https://starsavior.com/tw/news/01a20bf8-7e1f-769b-98a7-4c4046a58039",
+   "is_new": false
+  },
+  {
+   "id": "01a20bfa-5d8f-75cc-8e95-7e98968f1c8c",
+   "category": "NOTICE",
+   "category_label": "公告",
+   "published_at": "2026-11-25 16:00",
+   "date": "2026-11-25",
+   "title": "11/26(四) 定期维护公告 (12:00 UTC+9 完成)",
+   "title_orig": "11/26(四) 定期維護公告 (12:00 UTC+9 完成)",
+   "url": "https://starsavior.com/tw/news/01a20bfa-5d8f-75cc-8e95-7e98968f1c8c",
+   "is_new": false
+  },
+  {
+   "id": "01a2109f-1258-76fe-a0b6-fd5ce6b3e440",
+   "category": "UPDATE",
+   "category_label": "更新公告",
+   "published_at": "2026-11-25 16:00",
+   "date": "2026-11-25",
+   "title": "11/26(四) 更新公告",
+   "title_orig": "11/26(四) 更新公告",
+   "url": "https://starsavior.com/tw/news/01a2109f-1258-76fe-a0b6-fd5ce6b3e440",
+   "is_new": false
+  },
+  {
+   "id": "01a1ed65-ff95-7367-ba6f-b942753a018e",
+   "category": "WEBTOON",
+   "category_label": "媒体",
+   "published_at": "2026-11-19 11:30",
+   "date": "2026-11-19",
+   "title": "【四格漫画】第19集, 归乡 (MUINE)",
+   "title_orig": "【四格漫畫】第19集, 歸鄉 (MUINE)",
+   "url": "https://starsavior.com/tw/news/01a1ed65-ff95-7367-ba6f-b942753a018e",
+   "is_new": false
+  },
+  {
+   "id": "01a1f1c2-fe5d-72b2-9a0f-8c6ebfb0078a",
+   "category": "NOTICE",
+   "category_label": "公告",
+   "published_at": "2026-11-19 11:00",
+   "date": "2026-11-19",
+   "title": "1周年纪念优惠券礼物",
+   "title_orig": "1週年紀念優惠券禮物",
+   "url": "https://starsavior.com/tw/news/01a1f1c2-fe5d-72b2-9a0f-8c6ebfb0078a",
+   "is_new": false
+  },
+  {
+   "id": "01a1e860-e4d7-7069-82fc-0054875efe87",
+   "category": "EVENT",
+   "category_label": "活动",
+   "published_at": "2026-11-19 11:00",
+   "date": "2026-11-19",
+   "title": "11月第三周特别登入活动",
+   "title_orig": "11月第三週特別登入活動",
+   "url": "https://starsavior.com/tw/news/01a1e860-e4d7-7069-82fc-0054875efe87",
+   "is_new": false
+  },
+  {
+   "id": "01a1e870-55db-7154-95ac-d4d8ed424748",
+   "category": "NOTICE",
+   "category_label": "公告",
+   "published_at": "2026-11-18 16:00",
+   "date": "2026-11-18",
+   "title": "11/19(四) 定期维护公告 (12:00 UTC+9 完成)",
+   "title_orig": "11/19(四) 定期維護公告 (12:00 UTC+9 完成)",
+   "url": "https://starsavior.com/tw/news/01a1e870-55db-7154-95ac-d4d8ed424748",
+   "is_new": false
+  },
+  {
+   "id": "01a1e887-a501-7277-b017-c7d641bbdcb8",
+   "category": "UPDATE",
+   "category_label": "更新公告",
+   "published_at": "2026-11-18 16:00",
+   "date": "2026-11-18",
+   "title": "11/19(四) 更新公告 (11/19 10:55 UTC+9 新增)",
+   "title_orig": "11/19(四) 更新公告 (11/19 10:55 UTC+9 新增)",
+   "url": "https://starsavior.com/tw/news/01a1e887-a501-7277-b017-c7d641bbdcb8",
+   "is_new": false
+  },
+  {
+   "id": "01a1e24e-5474-7782-93b6-d147a793e714",
+   "category": "NOTICE",
+   "category_label": "公告",
+   "published_at": "2026-11-16 15:30",
+   "date": "2026-11-16",
+   "title": "T2温迪哥装备相关追加修正事项说明",
+   "title_orig": "T2溫迪哥裝備相關追加修正事項說明",
+   "url": "https://starsavior.com/tw/news/01a1e24e-5474-7782-93b6-d147a793e714",
+   "is_new": false
+  },
+  {
+   "id": "01a1e2dc-393a-738b-85ac-69598b76e9a8",
+   "category": "NOTICE",
+   "category_label": "公告",
+   "published_at": "2026-11-16 14:30",
+   "date": "2026-11-16",
+   "title": "11/16(一) 游戏资料更新公告 ",
+   "title_orig": "11/16(一) 遊戲資料更新公告 ",
+   "url": "https://starsavior.com/tw/news/01a1e2dc-393a-738b-85ac-69598b76e9a8",
+   "is_new": false
+  },
+  {
+   "id": "01a1e25f-52fe-76da-a16b-35d770f0b26f",
+   "category": "WEBTOON",
+   "category_label": "媒体",
+   "published_at": "2026-11-16 11:19",
+   "date": "2026-11-16",
+   "title": "【拉维斯塔报告】第21集,一周年方程式 (ZL100)",
+   "title_orig": "【拉維斯塔報告】第21集,一周年方程式 (ZL100)",
+   "url": "https://starsavior.com/tw/news/01a1e25f-52fe-76da-a16b-35d770f0b26f",
+   "is_new": false
+  },
+  {
+   "id": "01a1e203-09fe-7222-842e-6c40058f7b2d",
+   "category": "NOTICE",
+   "category_label": "公告",
+   "published_at": "2026-11-16 10:30",
+   "date": "2026-11-16",
+   "title": "11/16(一) 无停机服务器更新公告",
+   "title_orig": "11/16(一) 無停機伺服器更新公告",
+   "url": "https://starsavior.com/tw/news/01a1e203-09fe-7222-842e-6c40058f7b2d",
+   "is_new": false
+  },
+  {
+   "id": "01a1e221-a6dc-77d6-8eb1-97811c7203d5",
+   "category": "WEBTOON",
+   "category_label": "媒体",
+   "published_at": "2026-11-16 10:12",
+   "date": "2026-11-16",
+   "title": "【四格漫画】第18集, 满载一年的心意 (MUINE)",
+   "title_orig": "【四格漫畫】第18集, 滿載一年的心意 (MUINE)",
+   "url": "https://starsavior.com/tw/news/01a1e221-a6dc-77d6-8eb1-97811c7203d5",
+   "is_new": false
+  },
+  {
+   "id": "01a1d7b5-6f94-7569-a88f-3eeb76b4c7a6",
+   "category": "NOTICE",
+   "category_label": "公告",
+   "published_at": "2026-11-14 10:04",
+   "date": "2026-11-14",
+   "title": "11/14(六) 国际服连线异常修复公告",
+   "title_orig": "11/14(六) 國際服連線異常修復公告",
+   "url": "https://starsavior.com/tw/news/01a1d7b5-6f94-7569-a88f-3eeb76b4c7a6",
+   "is_new": false
+  },
+  {
+   "id": "01a1d3b1-249f-74ff-8c82-d842fbc6c741",
+   "category": "NOTICE",
+   "category_label": "公告",
+   "published_at": "2026-11-13 15:05",
+   "date": "2026-11-13",
+   "title": "11/13(五) 无停机服务器更新公告",
+   "title_orig": "11/13(五) 無停機伺服器更新公告",
+   "url": "https://starsavior.com/tw/news/01a1d3b1-249f-74ff-8c82-d842fbc6c741",
+   "is_new": false
+  },
+  {
+   "id": "01a1bf6f-9dcc-726e-9f56-b32326eafc8d",
+   "category": "EVENT",
+   "category_label": "活动",
+   "published_at": "2026-11-12 15:00",
+   "date": "2026-11-12",
+   "title": "11月第二周特别登入活动",
+   "title_orig": "11月第二週特別登入活動",
+   "url": "https://starsavior.com/tw/news/01a1bf6f-9dcc-726e-9f56-b32326eafc8d",
+   "is_new": false
+  },
+  {
+   "id": "01a1cd52-7407-720e-b6c7-048ad3618333",
+   "category": "WEBTOON",
+   "category_label": "媒体",
+   "published_at": "2026-11-12 11:31",
+   "date": "2026-11-12",
+   "title": "【救援团观测日记】第22集, 失去星辰的世界 (Takiki)",
+   "title_orig": "【救援團觀測日記】第22集, 失去星辰的世界 (Takiki)",
+   "url": "https://starsavior.com/tw/news/01a1cd52-7407-720e-b6c7-048ad3618333",
+   "is_new": false
+  },
+  {
+   "id": "01a1cd4b-1a17-750c-8208-51bb2434a033",
+   "category": "WEBTOON",
+   "category_label": "媒体",
+   "published_at": "2026-11-12 11:30",
+   "date": "2026-11-12",
+   "title": "【救援团观测日记】第21集, 《星之救援者》一周年快乐！(Takiki)",
+   "title_orig": "【救援團觀測日記】第21集, 《星之救援者》一週年快樂！(Takiki)",
+   "url": "https://starsavior.com/tw/news/01a1cd4b-1a17-750c-8208-51bb2434a033",
+   "is_new": false
+  },
+  {
+   "id": "01a1bf72-5ac3-71da-8bfc-6fea33e8cd0e",
+   "category": "UPDATE",
+   "category_label": "更新公告",
+   "published_at": "2026-11-11 19:00",
+   "date": "2026-11-11",
+   "title": "11/12(四) 更新公告 (11/12 11:48 UTC+9 修正)",
+   "title_orig": "11/12(四) 更新公告 (11/12 11:48 UTC+9 修正)",
+   "url": "https://starsavior.com/tw/news/01a1bf72-5ac3-71da-8bfc-6fea33e8cd0e",
+   "is_new": false
+  },
+  {
+   "id": "01a1c449-fdb8-74ca-8aa1-c739be8de90c",
+   "category": "DEVELOPER_NOTE",
+   "category_label": "开发者笔记",
+   "published_at": "2026-11-10 19:00",
+   "date": "2026-11-10",
+   "title": "开发者访谈：《星之救援者》1周年纪念更新特别放送整理",
+   "title_orig": "開發者訪談：《星之救援者》1週年紀念更新特別放送整理",
+   "url": "https://starsavior.com/tw/news/01a1c449-fdb8-74ca-8aa1-c739be8de90c",
+   "is_new": false
+  },
+  {
+   "id": "01a19b6d-8177-775b-bd8d-3d9ec1963eb8",
+   "category": "EVENT",
+   "category_label": "活动",
+   "published_at": "2026-11-05 11:00",
+   "date": "2026-11-05",
+   "title": "11月第一周特别登入活动",
+   "title_orig": "11月第一週特別登入活動",
+   "url": "https://starsavior.com/tw/news/01a19b6d-8177-775b-bd8d-3d9ec1963eb8",
+   "is_new": false
+  },
+  {
+   "id": "01a19fe2-013d-757e-b5ab-bc29f3f41cfa",
+   "category": "UPDATE",
+   "category_label": "更新公告",
+   "published_at": "2026-11-04 16:00",
+   "date": "2026-11-04",
+   "title": "11/05(四) 更新公告 (11/05 17:00 UTC+9 修正)",
+   "title_orig": "11/05(四) 更新公告 (11/05 17:00 UTC+9 修正)",
+   "url": "https://starsavior.com/tw/news/01a19fe2-013d-757e-b5ab-bc29f3f41cfa",
+   "is_new": false
+  },
+  {
+   "id": "01a1804d-56b4-761a-aef7-118ea315c91f",
+   "category": "WEBTOON",
+   "category_label": "媒体",
+   "published_at": "2026-10-29 11:30",
+   "date": "2026-10-29",
+   "title": "【拉维斯塔报告】第20集,请问您今天要来点女仆吗？ (ZL100)",
+   "title_orig": "【拉維斯塔報告】第20集,請問您今天要來點女僕嗎？ (ZL100)",
+   "url": "https://starsavior.com/tw/news/01a1804d-56b4-761a-aef7-118ea315c91f",
+   "is_new": false
+  },
+  {
+   "id": "01a18176-bab5-704e-af69-ecee6efd0775",
+   "category": "EVENT",
+   "category_label": "活动",
+   "published_at": "2026-10-29 11:00",
+   "date": "2026-10-29",
+   "title": "10月第五周特别登入活动",
+   "title_orig": "10月第五週特別登入活動",
+   "url": "https://starsavior.com/tw/news/01a18176-bab5-704e-af69-ecee6efd0775",
+   "is_new": false
+  },
+  {
+   "id": "01a17c90-481b-73a9-860f-fc9f86952e1d",
+   "category": "UPDATE",
+   "category_label": "更新公告",
+   "published_at": "2026-10-28 18:00",
+   "date": "2026-10-28",
+   "title": "10/29(四) 更新公告  (10/29 10:25 UTC+9 修正)",
+   "title_orig": "10/29(四) 更新公告  (10/29 10:25 UTC+9 修正)",
+   "url": "https://starsavior.com/tw/news/01a17c90-481b-73a9-860f-fc9f86952e1d",
+   "is_new": false
+  },
+  {
+   "id": "01a15861-36ae-7529-84b9-a6270cf6efef",
+   "category": "EVENT",
+   "category_label": "活动",
+   "published_at": "2026-10-22 15:00",
+   "date": "2026-10-22",
+   "title": "10月第四周特别登入活动",
+   "title_orig": "10月第四週特別登入活動",
+   "url": "https://starsavior.com/tw/news/01a15861-36ae-7529-84b9-a6270cf6efef",
+   "is_new": false
+  },
+  {
+   "id": "01a1613f-0afc-770b-a544-68821b431259",
+   "category": "EVENT",
+   "category_label": "活动",
+   "published_at": "2026-10-22 09:24",
+   "date": "2026-10-22",
+   "title": "《星之救援者》2026年灰色研究更新满意度调查",
+   "title_orig": "《星之救援者》2026年灰色研究更新滿意度調查",
+   "url": "https://starsavior.com/tw/news/01a1613f-0afc-770b-a544-68821b431259",
+   "is_new": false
+  },
+  {
+   "id": "01a15861-f0de-71a7-993b-60939a935367",
+   "category": "UPDATE",
+   "category_label": "更新公告",
+   "published_at": "2026-10-21 18:00",
+   "date": "2026-10-21",
+   "title": "10/22(四) 更新公告 (10/22 16:30 UTC+9 新增)",
+   "title_orig": "10/22(四) 更新公告 (10/22 16:30 UTC+9 新增)",
+   "url": "https://starsavior.com/tw/news/01a15861-f0de-71a7-993b-60939a935367",
+   "is_new": false
+  },
+  {
+   "id": "01a13e37-2a51-7439-94d2-6309ea7d97ce",
+   "category": "DEVELOPER_NOTE",
+   "category_label": "开发者笔记",
+   "published_at": "2026-10-16 17:00",
+   "date": "2026-10-16",
+   "title": "《星之救援者》10月16日开发者笔记",
+   "title_orig": "《星之救援者》10月16日開發者筆記",
+   "url": "https://starsavior.com/tw/news/01a13e37-2a51-7439-94d2-6309ea7d97ce",
+   "is_new": false
+  },
+  {
+   "id": "01a133e6-5e54-74ae-a6b5-4b51ba5dafb0",
+   "category": "EVENT",
+   "category_label": "活动",
+   "published_at": "2026-10-15 11:30",
+   "date": "2026-10-15",
+   "title": "10月第三周特别登入活动",
+   "title_orig": "10月第三週特別登入活動",
+   "url": "https://starsavior.com/tw/news/01a133e6-5e54-74ae-a6b5-4b51ba5dafb0",
+   "is_new": false
+  },
+  {
+   "id": "01a1332c-79fe-73b7-9759-5ae2fa33a078",
+   "category": "WEBTOON",
+   "category_label": "媒体",
+   "published_at": "2026-10-15 11:30",
+   "date": "2026-10-15",
+   "title": "【四格漫画】第17集, 奉献之心，亦是战士之心 (MUINE)",
+   "title_orig": "【四格漫畫】第17集, 奉獻之心，亦是戰士之心 (MUINE)",
+   "url": "https://starsavior.com/tw/news/01a1332c-79fe-73b7-9759-5ae2fa33a078",
+   "is_new": false
+  },
+  {
+   "id": "01a13409-8fa0-73d8-a0b9-09c51a762b64",
+   "category": "UPDATE",
+   "category_label": "更新公告",
+   "published_at": "2026-10-14 18:00",
+   "date": "2026-10-14",
+   "title": "10/15(四) 更新公告",
+   "title_orig": "10/15(四) 更新公告",
+   "url": "https://starsavior.com/tw/news/01a13409-8fa0-73d8-a0b9-09c51a762b64",
+   "is_new": false
+  },
+  {
+   "id": "01a12f40-5ef3-775a-93c9-3edb19016def",
+   "category": "EVENT",
+   "category_label": "活动",
+   "published_at": "2026-10-13 17:00",
+   "date": "2026-10-13",
+   "title": "《星之救援者》2026年灰色研究更新满意度调查",
+   "title_orig": "《星之救援者》2026年灰色研究更新滿意度調查",
+   "url": "https://starsavior.com/tw/news/01a12f40-5ef3-775a-93c9-3edb19016def",
+   "is_new": false
+  },
+  {
+   "id": "01a11048-6489-72be-ac5d-612ec2773197",
+   "category": "UPDATE",
+   "category_label": "更新公告",
+   "published_at": "2026-10-07 16:00",
+   "date": "2026-10-07",
+   "title": "10/08(四) 更新公告",
+   "title_orig": "10/08(四) 更新公告",
+   "url": "https://starsavior.com/tw/news/01a11048-6489-72be-ac5d-612ec2773197",
+   "is_new": false
+  },
+  {
+   "id": "01a0f162-4750-7577-9f00-da59d6fa5ef8",
+   "category": "WEBTOON",
+   "category_label": "媒体",
+   "published_at": "2026-10-01 11:30",
+   "date": "2026-10-01",
+   "title": "【救援团观测日记】第20集, 人类观察与研究 (Takiki)",
+   "title_orig": "【救援團觀測日記】第20集, 人類觀察與研究 (Takiki)",
+   "url": "https://starsavior.com/tw/news/01a0f162-4750-7577-9f00-da59d6fa5ef8",
+   "is_new": false
+  },
+  {
+   "id": "01a0ebc7-f780-717f-83c5-fb8047d2ee94",
+   "category": "UPDATE",
+   "category_label": "更新公告",
+   "published_at": "2026-09-30 16:00",
+   "date": "2026-09-30",
+   "title": "10/01(四) 更新公告",
+   "title_orig": "10/01(四) 更新公告",
+   "url": "https://starsavior.com/tw/news/01a0ebc7-f780-717f-83c5-fb8047d2ee94",
+   "is_new": false
+  },
+  {
+   "id": "01a0b300-22fc-775e-b1dd-940c0bf6c280",
+   "category": "DEVELOPER_NOTE",
+   "category_label": "开发者笔记",
+   "published_at": "2026-09-18 15:00",
+   "date": "2026-09-18",
+   "title": "捎来的消息 — 9月18日迷你开发者笔记",
+   "title_orig": "捎來的消息 — 9月18日迷你開發者筆記",
+   "url": "https://starsavior.com/tw/news/01a0b300-22fc-775e-b1dd-940c0bf6c280",
+   "is_new": false
+  },
+  {
+   "id": "01a089e2-bddb-722d-a828-6b6460e1aabc",
+   "category": "DEVELOPER_NOTE",
+   "category_label": "开发者笔记",
+   "published_at": "2026-09-10 18:30",
+   "date": "2026-09-10",
+   "title": "开发者访谈：“灰色研究”更新特别放送内容整理",
+   "title_orig": "開發者訪談：「灰色研究」更新特別放送內容整理",
+   "url": "https://starsavior.com/tw/news/01a089e2-bddb-722d-a828-6b6460e1aabc",
+   "is_new": false
+  },
+  {
+   "id": "019ffe20-30a9-7050-a53d-0c29b9611244",
+   "category": "DEVELOPER_NOTE",
+   "category_label": "开发者笔记",
+   "published_at": "2026-08-14 16:00",
+   "date": "2026-08-14",
+   "title": "《星之救援者》8月14日开发者笔记",
+   "title_orig": "《星之救援者》8月14日開發者筆記",
+   "url": "https://starsavior.com/tw/news/019ffe20-30a9-7050-a53d-0c29b9611244",
+   "is_new": false
+  },
+  {
+   "id": "019fb5d7-f87b-720b-aff1-780590f46df9",
+   "category": "DEVELOPER_NOTE",
+   "category_label": "开发者笔记",
+   "published_at": "2026-07-31 14:00",
+   "date": "2026-07-31",
+   "title": "捎来的消息 — 7月31日迷你开发者笔记",
+   "title_orig": "捎來的消息 — 7月31日迷你開發者筆記",
+   "url": "https://starsavior.com/tw/news/019fb5d7-f87b-720b-aff1-780590f46df9",
+   "is_new": false
+  },
+  {
+   "id": "019f64bb-fbdf-7003-8c0b-f260035654c1",
+   "category": "DEVELOPER_NOTE",
+   "category_label": "开发者笔记",
+   "published_at": "2026-07-16 20:40",
+   "date": "2026-07-16",
+   "title": "开发者访谈：“遗失的盛夏！命运乐园”更新特别放送内容整理",
+   "title_orig": "開發者訪談：「遺失的盛夏！命運樂園」更新特別放送內容整理",
+   "url": "https://starsavior.com/tw/news/019f64bb-fbdf-7003-8c0b-f260035654c1",
+   "is_new": false
+  },
+  {
+   "id": "019ef853-dd9f-7749-a890-ce9aa7757752",
+   "category": "DEVELOPER_NOTE",
+   "category_label": "开发者笔记",
+   "published_at": "2026-06-24 16:31",
+   "date": "2026-06-24",
+   "title": "往后内容更新详细日程说明",
+   "title_orig": "往後內容更新詳細日程說明",
+   "url": "https://starsavior.com/tw/news/019ef853-dd9f-7749-a890-ce9aa7757752",
+   "is_new": false
+  },
+  {
+   "id": "019eddd6-50f3-773c-913d-92d31341faa0",
+   "category": "DEVELOPER_NOTE",
+   "category_label": "开发者笔记",
+   "published_at": "2026-06-19 16:00",
+   "date": "2026-06-19",
+   "title": "《星之救援者》6月19日 开发者笔记",
+   "title_orig": "《星之救援者》6月19日 開發者筆記",
+   "url": "https://starsavior.com/tw/news/019eddd6-50f3-773c-913d-92d31341faa0",
+   "is_new": false
+  }
+ ],
+ "groups": [
+  {
+   "key": "UPDATE",
+   "label": "更新公告",
+   "items": [
+    {
+     "id": "01a2109f-1258-76fe-a0b6-fd5ce6b3e440",
+     "category": "UPDATE",
+     "category_label": "更新公告",
+     "published_at": "2026-11-25 16:00",
+     "date": "2026-11-25",
+     "title": "11/26(四) 更新公告",
+     "title_orig": "11/26(四) 更新公告",
+     "url": "https://starsavior.com/tw/news/01a2109f-1258-76fe-a0b6-fd5ce6b3e440",
+     "is_new": false
+    },
+    {
+     "id": "01a1e887-a501-7277-b017-c7d641bbdcb8",
+     "category": "UPDATE",
+     "category_label": "更新公告",
+     "published_at": "2026-11-18 16:00",
+     "date": "2026-11-18",
+     "title": "11/19(四) 更新公告 (11/19 10:55 UTC+9 新增)",
+     "title_orig": "11/19(四) 更新公告 (11/19 10:55 UTC+9 新增)",
+     "url": "https://starsavior.com/tw/news/01a1e887-a501-7277-b017-c7d641bbdcb8",
+     "is_new": false
+    },
+    {
+     "id": "01a1bf72-5ac3-71da-8bfc-6fea33e8cd0e",
+     "category": "UPDATE",
+     "category_label": "更新公告",
+     "published_at": "2026-11-11 19:00",
+     "date": "2026-11-11",
+     "title": "11/12(四) 更新公告 (11/12 11:48 UTC+9 修正)",
+     "title_orig": "11/12(四) 更新公告 (11/12 11:48 UTC+9 修正)",
+     "url": "https://starsavior.com/tw/news/01a1bf72-5ac3-71da-8bfc-6fea33e8cd0e",
+     "is_new": false
+    },
+    {
+     "id": "01a19fe2-013d-757e-b5ab-bc29f3f41cfa",
+     "category": "UPDATE",
+     "category_label": "更新公告",
+     "published_at": "2026-11-04 16:00",
+     "date": "2026-11-04",
+     "title": "11/05(四) 更新公告 (11/05 17:00 UTC+9 修正)",
+     "title_orig": "11/05(四) 更新公告 (11/05 17:00 UTC+9 修正)",
+     "url": "https://starsavior.com/tw/news/01a19fe2-013d-757e-b5ab-bc29f3f41cfa",
+     "is_new": false
+    },
+    {
+     "id": "01a17c90-481b-73a9-860f-fc9f86952e1d",
+     "category": "UPDATE",
+     "category_label": "更新公告",
+     "published_at": "2026-10-28 18:00",
+     "date": "2026-10-28",
+     "title": "10/29(四) 更新公告  (10/29 10:25 UTC+9 修正)",
+     "title_orig": "10/29(四) 更新公告  (10/29 10:25 UTC+9 修正)",
+     "url": "https://starsavior.com/tw/news/01a17c90-481b-73a9-860f-fc9f86952e1d",
+     "is_new": false
+    },
+    {
+     "id": "01a15861-f0de-71a7-993b-60939a935367",
+     "category": "UPDATE",
+     "category_label": "更新公告",
+     "published_at": "2026-10-21 18:00",
+     "date": "2026-10-21",
+     "title": "10/22(四) 更新公告 (10/22 16:30 UTC+9 新增)",
+     "title_orig": "10/22(四) 更新公告 (10/22 16:30 UTC+9 新增)",
+     "url": "https://starsavior.com/tw/news/01a15861-f0de-71a7-993b-60939a935367",
+     "is_new": false
+    },
+    {
+     "id": "01a13409-8fa0-73d8-a0b9-09c51a762b64",
+     "category": "UPDATE",
+     "category_label": "更新公告",
+     "published_at": "2026-10-14 18:00",
+     "date": "2026-10-14",
+     "title": "10/15(四) 更新公告",
+     "title_orig": "10/15(四) 更新公告",
+     "url": "https://starsavior.com/tw/news/01a13409-8fa0-73d8-a0b9-09c51a762b64",
+     "is_new": false
+    },
+    {
+     "id": "01a11048-6489-72be-ac5d-612ec2773197",
+     "category": "UPDATE",
+     "category_label": "更新公告",
+     "published_at": "2026-10-07 16:00",
+     "date": "2026-10-07",
+     "title": "10/08(四) 更新公告",
+     "title_orig": "10/08(四) 更新公告",
+     "url": "https://starsavior.com/tw/news/01a11048-6489-72be-ac5d-612ec2773197",
+     "is_new": false
+    },
+    {
+     "id": "01a0ebc7-f780-717f-83c5-fb8047d2ee94",
+     "category": "UPDATE",
+     "category_label": "更新公告",
+     "published_at": "2026-09-30 16:00",
+     "date": "2026-09-30",
+     "title": "10/01(四) 更新公告",
+     "title_orig": "10/01(四) 更新公告",
+     "url": "https://starsavior.com/tw/news/01a0ebc7-f780-717f-83c5-fb8047d2ee94",
+     "is_new": false
+    }
+   ]
+  },
+  {
+   "key": "NOTICE",
+   "label": "公告",
+   "items": [
+    {
+     "id": "01a21c25-d238-7135-a526-d4017dcd397b",
+     "category": "NOTICE",
+     "category_label": "公告",
+     "published_at": "2026-11-27 18:20",
+     "date": "2026-11-27",
+     "title": "11/27(五) 无停机服务器更新公告",
+     "title_orig": "11/27(五) 無停機伺服器更新公告",
+     "url": "https://starsavior.com/tw/news/01a21c25-d238-7135-a526-d4017dcd397b",
+     "is_new": false
+    },
+    {
+     "id": "01a20bfa-5d8f-75cc-8e95-7e98968f1c8c",
+     "category": "NOTICE",
+     "category_label": "公告",
+     "published_at": "2026-11-25 16:00",
+     "date": "2026-11-25",
+     "title": "11/26(四) 定期维护公告 (12:00 UTC+9 完成)",
+     "title_orig": "11/26(四) 定期維護公告 (12:00 UTC+9 完成)",
+     "url": "https://starsavior.com/tw/news/01a20bfa-5d8f-75cc-8e95-7e98968f1c8c",
+     "is_new": false
+    },
+    {
+     "id": "01a1f1c2-fe5d-72b2-9a0f-8c6ebfb0078a",
+     "category": "NOTICE",
+     "category_label": "公告",
+     "published_at": "2026-11-19 11:00",
+     "date": "2026-11-19",
+     "title": "1周年纪念优惠券礼物",
+     "title_orig": "1週年紀念優惠券禮物",
+     "url": "https://starsavior.com/tw/news/01a1f1c2-fe5d-72b2-9a0f-8c6ebfb0078a",
+     "is_new": false
+    },
+    {
+     "id": "01a1e870-55db-7154-95ac-d4d8ed424748",
+     "category": "NOTICE",
+     "category_label": "公告",
+     "published_at": "2026-11-18 16:00",
+     "date": "2026-11-18",
+     "title": "11/19(四) 定期维护公告 (12:00 UTC+9 完成)",
+     "title_orig": "11/19(四) 定期維護公告 (12:00 UTC+9 完成)",
+     "url": "https://starsavior.com/tw/news/01a1e870-55db-7154-95ac-d4d8ed424748",
+     "is_new": false
+    },
+    {
+     "id": "01a1e24e-5474-7782-93b6-d147a793e714",
+     "category": "NOTICE",
+     "category_label": "公告",
+     "published_at": "2026-11-16 15:30",
+     "date": "2026-11-16",
+     "title": "T2温迪哥装备相关追加修正事项说明",
+     "title_orig": "T2溫迪哥裝備相關追加修正事項說明",
+     "url": "https://starsavior.com/tw/news/01a1e24e-5474-7782-93b6-d147a793e714",
+     "is_new": false
+    },
+    {
+     "id": "01a1e2dc-393a-738b-85ac-69598b76e9a8",
+     "category": "NOTICE",
+     "category_label": "公告",
+     "published_at": "2026-11-16 14:30",
+     "date": "2026-11-16",
+     "title": "11/16(一) 游戏资料更新公告 ",
+     "title_orig": "11/16(一) 遊戲資料更新公告 ",
+     "url": "https://starsavior.com/tw/news/01a1e2dc-393a-738b-85ac-69598b76e9a8",
+     "is_new": false
+    },
+    {
+     "id": "01a1e203-09fe-7222-842e-6c40058f7b2d",
+     "category": "NOTICE",
+     "category_label": "公告",
+     "published_at": "2026-11-16 10:30",
+     "date": "2026-11-16",
+     "title": "11/16(一) 无停机服务器更新公告",
+     "title_orig": "11/16(一) 無停機伺服器更新公告",
+     "url": "https://starsavior.com/tw/news/01a1e203-09fe-7222-842e-6c40058f7b2d",
+     "is_new": false
+    },
+    {
+     "id": "01a1d7b5-6f94-7569-a88f-3eeb76b4c7a6",
+     "category": "NOTICE",
+     "category_label": "公告",
+     "published_at": "2026-11-14 10:04",
+     "date": "2026-11-14",
+     "title": "11/14(六) 国际服连线异常修复公告",
+     "title_orig": "11/14(六) 國際服連線異常修復公告",
+     "url": "https://starsavior.com/tw/news/01a1d7b5-6f94-7569-a88f-3eeb76b4c7a6",
+     "is_new": false
+    },
+    {
+     "id": "01a1d3b1-249f-74ff-8c82-d842fbc6c741",
+     "category": "NOTICE",
+     "category_label": "公告",
+     "published_at": "2026-11-13 15:05",
+     "date": "2026-11-13",
+     "title": "11/13(五) 无停机服务器更新公告",
+     "title_orig": "11/13(五) 無停機伺服器更新公告",
+     "url": "https://starsavior.com/tw/news/01a1d3b1-249f-74ff-8c82-d842fbc6c741",
+     "is_new": false
+    }
+   ]
+  },
+  {
+   "key": "EVENT",
+   "label": "活动",
+   "items": [
+    {
+     "id": "01a20bf8-7e1f-769b-98a7-4c4046a58039",
+     "category": "EVENT",
+     "category_label": "活动",
+     "published_at": "2026-11-26 11:00",
+     "date": "2026-11-26",
+     "title": "11月第四周特别登入活动",
+     "title_orig": "11月第四週特別登入活動",
+     "url": "https://starsavior.com/tw/news/01a20bf8-7e1f-769b-98a7-4c4046a58039",
+     "is_new": false
+    },
+    {
+     "id": "01a1e860-e4d7-7069-82fc-0054875efe87",
+     "category": "EVENT",
+     "category_label": "活动",
+     "published_at": "2026-11-19 11:00",
+     "date": "2026-11-19",
+     "title": "11月第三周特别登入活动",
+     "title_orig": "11月第三週特別登入活動",
+     "url": "https://starsavior.com/tw/news/01a1e860-e4d7-7069-82fc-0054875efe87",
+     "is_new": false
+    },
+    {
+     "id": "01a1bf6f-9dcc-726e-9f56-b32326eafc8d",
+     "category": "EVENT",
+     "category_label": "活动",
+     "published_at": "2026-11-12 15:00",
+     "date": "2026-11-12",
+     "title": "11月第二周特别登入活动",
+     "title_orig": "11月第二週特別登入活動",
+     "url": "https://starsavior.com/tw/news/01a1bf6f-9dcc-726e-9f56-b32326eafc8d",
+     "is_new": false
+    },
+    {
+     "id": "01a19b6d-8177-775b-bd8d-3d9ec1963eb8",
+     "category": "EVENT",
+     "category_label": "活动",
+     "published_at": "2026-11-05 11:00",
+     "date": "2026-11-05",
+     "title": "11月第一周特别登入活动",
+     "title_orig": "11月第一週特別登入活動",
+     "url": "https://starsavior.com/tw/news/01a19b6d-8177-775b-bd8d-3d9ec1963eb8",
+     "is_new": false
+    },
+    {
+     "id": "01a18176-bab5-704e-af69-ecee6efd0775",
+     "category": "EVENT",
+     "category_label": "活动",
+     "published_at": "2026-10-29 11:00",
+     "date": "2026-10-29",
+     "title": "10月第五周特别登入活动",
+     "title_orig": "10月第五週特別登入活動",
+     "url": "https://starsavior.com/tw/news/01a18176-bab5-704e-af69-ecee6efd0775",
+     "is_new": false
+    },
+    {
+     "id": "01a15861-36ae-7529-84b9-a6270cf6efef",
+     "category": "EVENT",
+     "category_label": "活动",
+     "published_at": "2026-10-22 15:00",
+     "date": "2026-10-22",
+     "title": "10月第四周特别登入活动",
+     "title_orig": "10月第四週特別登入活動",
+     "url": "https://starsavior.com/tw/news/01a15861-36ae-7529-84b9-a6270cf6efef",
+     "is_new": false
+    },
+    {
+     "id": "01a1613f-0afc-770b-a544-68821b431259",
+     "category": "EVENT",
+     "category_label": "活动",
+     "published_at": "2026-10-22 09:24",
+     "date": "2026-10-22",
+     "title": "《星之救援者》2026年灰色研究更新满意度调查",
+     "title_orig": "《星之救援者》2026年灰色研究更新滿意度調查",
+     "url": "https://starsavior.com/tw/news/01a1613f-0afc-770b-a544-68821b431259",
+     "is_new": false
+    },
+    {
+     "id": "01a133e6-5e54-74ae-a6b5-4b51ba5dafb0",
+     "category": "EVENT",
+     "category_label": "活动",
+     "published_at": "2026-10-15 11:30",
+     "date": "2026-10-15",
+     "title": "10月第三周特别登入活动",
+     "title_orig": "10月第三週特別登入活動",
+     "url": "https://starsavior.com/tw/news/01a133e6-5e54-74ae-a6b5-4b51ba5dafb0",
+     "is_new": false
+    },
+    {
+     "id": "01a12f40-5ef3-775a-93c9-3edb19016def",
+     "category": "EVENT",
+     "category_label": "活动",
+     "published_at": "2026-10-13 17:00",
+     "date": "2026-10-13",
+     "title": "《星之救援者》2026年灰色研究更新满意度调查",
+     "title_orig": "《星之救援者》2026年灰色研究更新滿意度調查",
+     "url": "https://starsavior.com/tw/news/01a12f40-5ef3-775a-93c9-3edb19016def",
+     "is_new": false
+    }
+   ]
+  },
+  {
+   "key": "DEVELOPER_NOTE",
+   "label": "开发者笔记",
+   "items": [
+    {
+     "id": "01a1c449-fdb8-74ca-8aa1-c739be8de90c",
+     "category": "DEVELOPER_NOTE",
+     "category_label": "开发者笔记",
+     "published_at": "2026-11-10 19:00",
+     "date": "2026-11-10",
+     "title": "开发者访谈：《星之救援者》1周年纪念更新特别放送整理",
+     "title_orig": "開發者訪談：《星之救援者》1週年紀念更新特別放送整理",
+     "url": "https://starsavior.com/tw/news/01a1c449-fdb8-74ca-8aa1-c739be8de90c",
+     "is_new": false
+    },
+    {
+     "id": "01a13e37-2a51-7439-94d2-6309ea7d97ce",
+     "category": "DEVELOPER_NOTE",
+     "category_label": "开发者笔记",
+     "published_at": "2026-10-16 17:00",
+     "date": "2026-10-16",
+     "title": "《星之救援者》10月16日开发者笔记",
+     "title_orig": "《星之救援者》10月16日開發者筆記",
+     "url": "https://starsavior.com/tw/news/01a13e37-2a51-7439-94d2-6309ea7d97ce",
+     "is_new": false
+    },
+    {
+     "id": "01a0b300-22fc-775e-b1dd-940c0bf6c280",
+     "category": "DEVELOPER_NOTE",
+     "category_label": "开发者笔记",
+     "published_at": "2026-09-18 15:00",
+     "date": "2026-09-18",
+     "title": "捎来的消息 — 9月18日迷你开发者笔记",
+     "title_orig": "捎來的消息 — 9月18日迷你開發者筆記",
+     "url": "https://starsavior.com/tw/news/01a0b300-22fc-775e-b1dd-940c0bf6c280",
+     "is_new": false
+    },
+    {
+     "id": "01a089e2-bddb-722d-a828-6b6460e1aabc",
+     "category": "DEVELOPER_NOTE",
+     "category_label": "开发者笔记",
+     "published_at": "2026-09-10 18:30",
+     "date": "2026-09-10",
+     "title": "开发者访谈：“灰色研究”更新特别放送内容整理",
+     "title_orig": "開發者訪談：「灰色研究」更新特別放送內容整理",
+     "url": "https://starsavior.com/tw/news/01a089e2-bddb-722d-a828-6b6460e1aabc",
+     "is_new": false
+    },
+    {
+     "id": "019ffe20-30a9-7050-a53d-0c29b9611244",
+     "category": "DEVELOPER_NOTE",
+     "category_label": "开发者笔记",
+     "published_at": "2026-08-14 16:00",
+     "date": "2026-08-14",
+     "title": "《星之救援者》8月14日开发者笔记",
+     "title_orig": "《星之救援者》8月14日開發者筆記",
+     "url": "https://starsavior.com/tw/news/019ffe20-30a9-7050-a53d-0c29b9611244",
+     "is_new": false
+    },
+    {
+     "id": "019fb5d7-f87b-720b-aff1-780590f46df9",
+     "category": "DEVELOPER_NOTE",
+     "category_label": "开发者笔记",
+     "published_at": "2026-07-31 14:00",
+     "date": "2026-07-31",
+     "title": "捎来的消息 — 7月31日迷你开发者笔记",
+     "title_orig": "捎來的消息 — 7月31日迷你開發者筆記",
+     "url": "https://starsavior.com/tw/news/019fb5d7-f87b-720b-aff1-780590f46df9",
+     "is_new": false
+    },
+    {
+     "id": "019f64bb-fbdf-7003-8c0b-f260035654c1",
+     "category": "DEVELOPER_NOTE",
+     "category_label": "开发者笔记",
+     "published_at": "2026-07-16 20:40",
+     "date": "2026-07-16",
+     "title": "开发者访谈：“遗失的盛夏！命运乐园”更新特别放送内容整理",
+     "title_orig": "開發者訪談：「遺失的盛夏！命運樂園」更新特別放送內容整理",
+     "url": "https://starsavior.com/tw/news/019f64bb-fbdf-7003-8c0b-f260035654c1",
+     "is_new": false
+    },
+    {
+     "id": "019ef853-dd9f-7749-a890-ce9aa7757752",
+     "category": "DEVELOPER_NOTE",
+     "category_label": "开发者笔记",
+     "published_at": "2026-06-24 16:31",
+     "date": "2026-06-24",
+     "title": "往后内容更新详细日程说明",
+     "title_orig": "往後內容更新詳細日程說明",
+     "url": "https://starsavior.com/tw/news/019ef853-dd9f-7749-a890-ce9aa7757752",
+     "is_new": false
+    },
+    {
+     "id": "019eddd6-50f3-773c-913d-92d31341faa0",
+     "category": "DEVELOPER_NOTE",
+     "category_label": "开发者笔记",
+     "published_at": "2026-06-19 16:00",
+     "date": "2026-06-19",
+     "title": "《星之救援者》6月19日 开发者笔记",
+     "title_orig": "《星之救援者》6月19日 開發者筆記",
+     "url": "https://starsavior.com/tw/news/019eddd6-50f3-773c-913d-92d31341faa0",
+     "is_new": false
+    }
+   ]
+  },
+  {
+   "key": "WEBTOON",
+   "label": "媒体",
+   "items": [
+    {
+     "id": "01a2065d-dfba-714b-8e1f-d9d01bbbc04c",
+     "category": "WEBTOON",
+     "category_label": "媒体",
+     "published_at": "2026-11-26 11:30",
+     "date": "2026-11-26",
+     "title": "【拉维斯塔报告】第22集,Brand New Days (ZL100)",
+     "title_orig": "【拉維斯塔報告】第22集,Brand New Days (ZL100)",
+     "url": "https://starsavior.com/tw/news/01a2065d-dfba-714b-8e1f-d9d01bbbc04c",
+     "is_new": false
+    },
+    {
+     "id": "01a1ed65-ff95-7367-ba6f-b942753a018e",
+     "category": "WEBTOON",
+     "category_label": "媒体",
+     "published_at": "2026-11-19 11:30",
+     "date": "2026-11-19",
+     "title": "【四格漫画】第19集, 归乡 (MUINE)",
+     "title_orig": "【四格漫畫】第19集, 歸鄉 (MUINE)",
+     "url": "https://starsavior.com/tw/news/01a1ed65-ff95-7367-ba6f-b942753a018e",
+     "is_new": false
+    },
+    {
+     "id": "01a1e25f-52fe-76da-a16b-35d770f0b26f",
+     "category": "WEBTOON",
+     "category_label": "媒体",
+     "published_at": "2026-11-16 11:19",
+     "date": "2026-11-16",
+     "title": "【拉维斯塔报告】第21集,一周年方程式 (ZL100)",
+     "title_orig": "【拉維斯塔報告】第21集,一周年方程式 (ZL100)",
+     "url": "https://starsavior.com/tw/news/01a1e25f-52fe-76da-a16b-35d770f0b26f",
+     "is_new": false
+    },
+    {
+     "id": "01a1e221-a6dc-77d6-8eb1-97811c7203d5",
+     "category": "WEBTOON",
+     "category_label": "媒体",
+     "published_at": "2026-11-16 10:12",
+     "date": "2026-11-16",
+     "title": "【四格漫画】第18集, 满载一年的心意 (MUINE)",
+     "title_orig": "【四格漫畫】第18集, 滿載一年的心意 (MUINE)",
+     "url": "https://starsavior.com/tw/news/01a1e221-a6dc-77d6-8eb1-97811c7203d5",
+     "is_new": false
+    },
+    {
+     "id": "01a1cd52-7407-720e-b6c7-048ad3618333",
+     "category": "WEBTOON",
+     "category_label": "媒体",
+     "published_at": "2026-11-12 11:31",
+     "date": "2026-11-12",
+     "title": "【救援团观测日记】第22集, 失去星辰的世界 (Takiki)",
+     "title_orig": "【救援團觀測日記】第22集, 失去星辰的世界 (Takiki)",
+     "url": "https://starsavior.com/tw/news/01a1cd52-7407-720e-b6c7-048ad3618333",
+     "is_new": false
+    },
+    {
+     "id": "01a1cd4b-1a17-750c-8208-51bb2434a033",
+     "category": "WEBTOON",
+     "category_label": "媒体",
+     "published_at": "2026-11-12 11:30",
+     "date": "2026-11-12",
+     "title": "【救援团观测日记】第21集, 《星之救援者》一周年快乐！(Takiki)",
+     "title_orig": "【救援團觀測日記】第21集, 《星之救援者》一週年快樂！(Takiki)",
+     "url": "https://starsavior.com/tw/news/01a1cd4b-1a17-750c-8208-51bb2434a033",
+     "is_new": false
+    },
+    {
+     "id": "01a1804d-56b4-761a-aef7-118ea315c91f",
+     "category": "WEBTOON",
+     "category_label": "媒体",
+     "published_at": "2026-10-29 11:30",
+     "date": "2026-10-29",
+     "title": "【拉维斯塔报告】第20集,请问您今天要来点女仆吗？ (ZL100)",
+     "title_orig": "【拉維斯塔報告】第20集,請問您今天要來點女僕嗎？ (ZL100)",
+     "url": "https://starsavior.com/tw/news/01a1804d-56b4-761a-aef7-118ea315c91f",
+     "is_new": false
+    },
+    {
+     "id": "01a1332c-79fe-73b7-9759-5ae2fa33a078",
+     "category": "WEBTOON",
+     "category_label": "媒体",
+     "published_at": "2026-10-15 11:30",
+     "date": "2026-10-15",
+     "title": "【四格漫画】第17集, 奉献之心，亦是战士之心 (MUINE)",
+     "title_orig": "【四格漫畫】第17集, 奉獻之心，亦是戰士之心 (MUINE)",
+     "url": "https://starsavior.com/tw/news/01a1332c-79fe-73b7-9759-5ae2fa33a078",
+     "is_new": false
+    },
+    {
+     "id": "01a0f162-4750-7577-9f00-da59d6fa5ef8",
+     "category": "WEBTOON",
+     "category_label": "媒体",
+     "published_at": "2026-10-01 11:30",
+     "date": "2026-10-01",
+     "title": "【救援团观测日记】第20集, 人类观察与研究 (Takiki)",
+     "title_orig": "【救援團觀測日記】第20集, 人類觀察與研究 (Takiki)",
+     "url": "https://starsavior.com/tw/news/01a0f162-4750-7577-9f00-da59d6fa5ef8",
+     "is_new": false
+    }
+   ]
+  }
+ ]
+}

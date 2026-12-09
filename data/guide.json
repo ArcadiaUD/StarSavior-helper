@@ -1,0 +1,182 @@
+{
+ "chars": {
+  "兰帕迪斯·克温": {
+   "groups": [
+    {
+     "name": "通用输出卡组",
+     "main": [
+      {
+       "img": "image1.png",
+       "label": "潜能『坚固的破坏』"
+      },
+      {
+       "img": "image2.png",
+       "label": "潜能『锐利攻势』"
+      },
+      {
+       "img": "image3.png",
+       "label": "『战斗热意（大剑专用）』"
+      },
+      {
+       "img": "image5.png",
+       "label": "潜能『速度星痕』"
+      },
+      {
+       "img": "image4.png",
+       "label": "潜能『洞察星痕』"
+      }
+     ],
+     "sub": [
+      {
+       "img": "image7.png",
+       "label": "『随机应变（大剑专用）』"
+      },
+      {
+       "img": "image8.png",
+       "label": "潜能『触发层叠』"
+      },
+      {
+       "img": "image6.png",
+       "label": "潜能『速度星痕』替代"
+      },
+      {
+       "img": "image9.png",
+       "label": "潜能『攻击圣痕』"
+      }
+     ],
+     "note": "如果要输出拉满可以下了8速换成水大剑卡或者女儿卡,没有格温的可以直接把水大剑卡跟女儿卡一起上"
+    },
+    {
+     "name": "过渡卡组",
+     "main": [
+      {
+       "img": "image3.png",
+       "label": "『战斗热意（大剑专用）』"
+      },
+      {
+       "img": "image10.png",
+       "label": "潜能『锐利攻势』替代"
+      },
+      {
+       "img": "image6.png",
+       "label": "潜能『速度星痕』替代"
+      },
+      {
+       "img": "image8.png",
+       "label": "潜能『触发层叠』"
+      },
+      {
+       "img": "image11.png",
+       "label": "潜能『洞察星痕』替代"
+      }
+     ],
+     "sub": [
+      {
+       "img": "image9.png",
+       "label": "潜能『攻击圣痕』"
+      },
+      {
+       "img": "image12.png",
+       "label": "潜能『锐利成长』"
+      },
+      {
+       "img": "image8.png",
+       "label": "潜能『触发层叠』"
+      },
+      {
+       "img": "image7.png",
+       "label": "『随机应变（大剑专用）』"
+      }
+     ],
+     "note": "萌新跑马可替代卡组，如没有对应卡组也可选择其他增幅卡\nPS：带椅子卡可以，别学大技能"
+    }
+   ],
+   "witch": [
+    {
+     "title": "跑马套装选择（PVE）",
+     "label": "AX5（攻击+暴击）",
+     "cards": [
+      {
+       "img": "image13.png",
+       "label": ""
+      },
+      {
+       "img": "image14.png",
+       "label": ""
+      }
+     ]
+    },
+    {
+     "title": "跑马套装选择（PVE）",
+     "label": "AX5（攻击+暴击）",
+     "cards": [
+      {
+       "img": "image13.png",
+       "label": ""
+      },
+      {
+       "img": "image14.png",
+       "label": ""
+      }
+     ]
+    },
+    {
+     "title": "跑马套装选择（PVE）",
+     "label": "AX5（攻击+暴击）",
+     "cards": [
+      {
+       "img": "image13.png",
+       "label": ""
+      },
+      {
+       "img": "image14.png",
+       "label": ""
+      }
+     ]
+    },
+    {
+     "title": "跑马套装选择（纯攻）",
+     "label": "AX1（攻击+攻击）",
+     "cards": [
+      {
+       "img": "image13.png",
+       "label": ""
+      },
+      {
+       "img": "image15.png",
+       "label": ""
+      }
+     ]
+    },
+    {
+     "title": "跑马套装选择（30速）",
+     "label": "DX4（速度+速度）",
+     "cards": [
+      {
+       "img": "image16.png",
+       "label": ""
+      },
+      {
+       "img": "image17.png",
+       "label": ""
+      }
+     ]
+    },
+    {
+     "title": "跑马套装选择（纯攻）",
+     "label": "AX1（攻击+攻击）",
+     "cards": [
+      {
+       "img": "image13.png",
+       "label": ""
+      },
+      {
+       "img": "image15.png",
+       "label": ""
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
