@@ -23,14 +23,14 @@
     ]
   },
   "data": {
-    "version": "2026-12-10.2",
+    "version": "2026-12-10.3",
     "min_app_version": "4.0.0",
-    "released_at": "2026-12-10T05:39:46+08:00",
+    "released_at": "2026-12-10T06:00:31+08:00",
     "file_base_url": "https://raw.githubusercontent.com/ArcadiaUD/StarSavior-helper/data/",
     "package_url": "",
     "package_size": 0,
     "sha256": "",
-    "total_size": 102112913,
+    "total_size": 102159334,
     "file_count": 2386,
     "notes": "逐文件清单：客户端按 sha256 只下载变化的文件。",
     "files": {
@@ -84,7 +84,7 @@
       },
       "data/database/index.json": {
         "size": 343,
-        "sha256": "3ce6520477608c0a866d34ffc4ab1f90e53fdb933d0c9344ccfe43663059bf15"
+        "sha256": "79f61719c1e6b1c268c8c01305e126e310319a25def64f164c01983eec851dd0"
       },
       "data/database/operations.json": {
         "size": 47957,
@@ -107,8 +107,8 @@
         "sha256": "0c6b965399baf4fecba42f95e1af90db585b62530598ad70a8660bae586c1e21"
       },
       "data/database/stories.json": {
-        "size": 5065721,
-        "sha256": "f2156716c00ac78b739604c3fd6917fd65853db00b93f14c1e2555c200a6f907"
+        "size": 5112142,
+        "sha256": "0ac03a28cec4c18096eb383d657fd8d6fa16a4f2235b59457b453e3b22883735"
       },
       "data/database/titles.json": {
         "size": 40696,
