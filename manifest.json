@@ -7,48 +7,36 @@
   "mirrors": {
     "github_prefixes": [
       {
-        "label": "ghproxy.vip",
-        "value": "https://ghproxy.vip/"
-      },
-      {
-        "label": "ghproxy.site",
-        "value": "https://ghproxy.site/"
-      },
-      {
         "label": "ghfast.top",
         "value": "https://ghfast.top/"
-      },
-      {
-        "label": "ghproxy.net",
-        "value": "https://ghproxy.net/"
       }
     ],
     "cdn_templates": [
       {
-        "label": "jsDelivr（gcore）",
-        "value": "https://gcore.jsdelivr.net/gh/{owner}/{repo}@{branch}/{path}"
-      },
-      {
         "label": "jsDelivr（fastly）",
         "value": "https://fastly.jsdelivr.net/gh/{owner}/{repo}@{branch}/{path}"
+      },
+      {
+        "label": "jsDelivr（gcore）",
+        "value": "https://gcore.jsdelivr.net/gh/{owner}/{repo}@{branch}/{path}"
       }
     ]
   },
   "data": {
     "version": "2026-12-10.1",
     "min_app_version": "4.0.0",
-    "released_at": "2026-12-10T03:36:11+08:00",
+    "released_at": "2026-12-10T04:45:57+08:00",
     "file_base_url": "https://raw.githubusercontent.com/ArcadiaUD/StarSavior-helper/data/",
     "package_url": "",
     "package_size": 0,
     "sha256": "",
-    "total_size": 102085798,
+    "total_size": 102077838,
     "file_count": 2384,
     "notes": "逐文件清单：客户端按 sha256 只下载变化的文件。",
     "files": {
       "data/codes.json": {
-        "size": 1539,
-        "sha256": "099fb8f5898b90ac578e8fafcc9a704d3d4795e88ef6886fbff4b87789be94cc"
+        "size": 1479,
+        "sha256": "7197a3c94339c883c40c8dc586a7bc1a8df9e2839b242603d8671925647f6126"
       },
       "data/database/arcanas.json": {
         "size": 30844,
@@ -83,12 +71,12 @@
         "sha256": "759156f995339fec60dc45a7180205fee256f1bfb4eede6ae3a278ff63345a08"
       },
       "data/database/horse_decks.json": {
-        "size": 3863,
-        "sha256": "9855a58eea30fba037dfb62fd9b2fa1f641bb84696e99c66f4c006ade575df8d"
+        "size": 3643,
+        "sha256": "28d6dc572a6709b2f665985631d099d2ee7a8013fe93164d3b0eff0090ce932e"
       },
       "data/database/horse_reco.json": {
-        "size": 405,
-        "sha256": "320e77bdb32a8b601088d890d550a0f2ce1ca2b3f6020605d8c6329b0d3b0366"
+        "size": 388,
+        "sha256": "2a6fef52d1e119d9fac99190ddb8475342b75e84cf807c73a655bbf81b6ad3ab"
       },
       "data/database/hunts.json": {
         "size": 18668,
@@ -127,8 +115,8 @@
         "sha256": "121c7d63064f2128951b7e9b582cdd73897ea922898e73a85c74f797a3891ce9"
       },
       "data/database/unit_aliases.json": {
-        "size": 539,
-        "sha256": "8e4e95a6a67ccf264455c16cb4ce212b36cf9489fda6f7f75ced8e6297c42614"
+        "size": 521,
+        "sha256": "1a772570d2a438e9a202dbe29c3b115c00191979401e821e56363ec9025b3f4a"
       },
       "data/database/unreleased.json": {
         "size": 6524,
@@ -207,20 +195,20 @@
         "sha256": "369cb0978c261addbe3425607e27f5de81d9fec9522cfd1b360da00ee2b5dc79"
       },
       "data/guide.json": {
-        "size": 3902,
-        "sha256": "ce4f8d532a49d44390a00aef4d6688b0d409d942caf7b948fa0493da9608cc04"
+        "size": 3721,
+        "sha256": "ffd29584798a291a53256232711113d25e55b80804710b046148874004f19296"
       },
       "data/journey-kb.json": {
         "size": 1468208,
         "sha256": "a82d6b7f0b5d243903352bce0c02f8dfe3b5229699946510a5e6b62d0f839f43"
       },
       "data/news.json": {
-        "size": 40129,
-        "sha256": "c225684742ea4f7e23a147c25c0a4a53ad6c294dea5e9d120e700b1e9d0e9314"
+        "size": 39091,
+        "sha256": "92080b4a81b6212049af5d90b78c961d94ce503eec532a8b72190a05342eced9"
       },
       "data/portrait-index.json": {
-        "size": 133158,
-        "sha256": "86457591545c902df6117f921328db2d46b61b0298ce2b3b49978dbc4dae7c48"
+        "size": 132404,
+        "sha256": "40a6a17ec408a2d438e6ae94c7a46e61bc70bcd8f657ae9ca1a75cce5258d02e"
       },
       "data/role-sheets.json": {
         "size": 392508,
@@ -7051,8 +7039,8 @@
         "sha256": "4020837552ca9eabb5f4ce6319d134bd3be842bd9536744f6d23de8e25e02828"
       },
       "assets/database-index.json": {
-        "size": 210852,
-        "sha256": "246a7a5f8f1b0b7702868cca825e9c91479c235c5df2f825f892b6629e1efe19"
+        "size": 207404,
+        "sha256": "fe25e6194135ab6806a4c2092866a85e8932c4186a4097ad5dc7163f4a0ababd"
       },
       "assets/faces/UFS_NKM_UNIT_S_APOSTLE_GILLE.webp": {
         "size": 5808,
@@ -7411,8 +7399,8 @@
         "sha256": "b4137f9e77e906ccf5002e717413db997e9f8d4b690ede10cbd56637a5f2e97c"
       },
       "assets/index.json": {
-        "size": 28214,
-        "sha256": "e21151be826bace451b4d9ce3880131272e7f756d7b804ae775ea14ed6d4b8dc"
+        "size": 27852,
+        "sha256": "653ba0ba793ad822251dea4b49d35d0dcbeb8f8fdc9bd6e04ced98106e2147f0"
       },
       "assets/portraits/NKM_UNIT_S_APOSTLE_GILLE_ILLUST.webp": {
         "size": 24312,
@@ -8747,8 +8735,8 @@
         "sha256": "7f4fb20a14817eaa341f6359418b8c040ae5f6c5d548cc5c8dc17dd9db967c87"
       },
       "assets/tier/board/board.json": {
-        "size": 35812,
-        "sha256": "9ddb0f2379603bb71b5bee9ff3d2e4b52239c9cba524b3c0d2955dd96ef0cf38"
+        "size": 33950,
+        "sha256": "69cc732e341b32b38c560b726d255e16516c93de15f293e0c424a8c7855ba4a2"
       },
       "assets/tier/board/board_data.js": {
         "size": 35223,
