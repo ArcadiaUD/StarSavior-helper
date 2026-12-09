@@ -23,9 +23,9 @@
     ]
   },
   "data": {
-    "version": "2026-12-10.1",
+    "version": "2026-12-10.2",
     "min_app_version": "4.0.0",
-    "released_at": "2026-12-10T05:39:25+08:00",
+    "released_at": "2026-12-10T05:39:46+08:00",
     "file_base_url": "https://raw.githubusercontent.com/ArcadiaUD/StarSavior-helper/data/",
     "package_url": "",
     "package_size": 0,
