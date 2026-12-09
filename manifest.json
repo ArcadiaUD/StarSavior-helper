@@ -25,12 +25,12 @@
   "data": {
     "version": "2026-12-10.1",
     "min_app_version": "4.0.0",
-    "released_at": "2026-12-10T05:35:50+08:00",
+    "released_at": "2026-12-10T05:39:25+08:00",
     "file_base_url": "https://raw.githubusercontent.com/ArcadiaUD/StarSavior-helper/data/",
     "package_url": "",
     "package_size": 0,
     "sha256": "",
-    "total_size": 102116365,
+    "total_size": 102112913,
     "file_count": 2386,
     "notes": "逐文件清单：客户端按 sha256 只下载变化的文件。",
     "files": {
@@ -7047,8 +7047,8 @@
         "sha256": "4020837552ca9eabb5f4ce6319d134bd3be842bd9536744f6d23de8e25e02828"
       },
       "assets/database-index.json": {
-        "size": 211039,
-        "sha256": "bbf7fccf25fbc8eae0b59c9040079dc944e58dab72636d85bd921842203a2db5"
+        "size": 207587,
+        "sha256": "02d8b3eae70d1e5cfaa5e48e35bd4cdaf1225ab52c4a69ef2bab9a1021e0c585"
       },
       "assets/faces/UFS_NKM_UNIT_S_APOSTLE_GILLE.webp": {
         "size": 5808,
