@@ -13,11 +13,11 @@
     ],
     "cdn_templates": [
       {
-        "label": "jsDelivr（fastly）",
+        "label": "jsDelivr(fastly)",
         "value": "https://fastly.jsdelivr.net/gh/{owner}/{repo}@{branch}/{path}"
       },
       {
-        "label": "jsDelivr（gcore）",
+        "label": "jsDelivr(gcore)",
         "value": "https://gcore.jsdelivr.net/gh/{owner}/{repo}@{branch}/{path}"
       }
     ]
@@ -25,13 +25,13 @@
   "data": {
     "version": "2026-12-10.1",
     "min_app_version": "4.0.0",
-    "released_at": "2026-12-10T04:46:49+08:00",
+    "released_at": "2026-12-10T05:35:50+08:00",
     "file_base_url": "https://raw.githubusercontent.com/ArcadiaUD/StarSavior-helper/data/",
     "package_url": "",
     "package_size": 0,
     "sha256": "",
-    "total_size": 102077838,
-    "file_count": 2384,
+    "total_size": 102116365,
+    "file_count": 2386,
     "notes": "逐文件清单：客户端按 sha256 只下载变化的文件。",
     "files": {
       "data/codes.json": {
@@ -84,7 +84,7 @@
       },
       "data/database/index.json": {
         "size": 343,
-        "sha256": "117fae4cc802f2a718cd359f1224dd88e39d273644d03e1117f9f557dfcd50ad"
+        "sha256": "3ce6520477608c0a866d34ffc4ab1f90e53fdb933d0c9344ccfe43663059bf15"
       },
       "data/database/operations.json": {
         "size": 47957,
@@ -107,8 +107,8 @@
         "sha256": "0c6b965399baf4fecba42f95e1af90db585b62530598ad70a8660bae586c1e21"
       },
       "data/database/stories.json": {
-        "size": 5066077,
-        "sha256": "52553c6002a86a587de0c81c14f0fd1771f6dc790a187a88701bdd86e14db470"
+        "size": 5065721,
+        "sha256": "f2156716c00ac78b739604c3fd6917fd65853db00b93f14c1e2555c200a6f907"
       },
       "data/database/titles.json": {
         "size": 40696,
@@ -625,6 +625,10 @@
       "assets/database/ARCANA_BUNNY_SPEAR_SSR_01_S.webp": {
         "size": 5700,
         "sha256": "14959a8f5aa30d66d963e51a00cee7b2c984d812e54bee8922581572e31103d4"
+      },
+      "assets/database/ARCANA_CMN_CARD_BACK.webp": {
+        "size": 19700,
+        "sha256": "81870b194cc70dbaf58a4175045583e1305de500abde1aa7da58dc5889b96dcd"
       },
       "assets/database/ARCANA_CONSTRUCT_BOMB_SSR_01.webp": {
         "size": 15196,
@@ -4874,6 +4878,10 @@
         "size": 20702,
         "sha256": "665a62c889371fc260416b221a3ac5f860dcf0ff11a7ed861f067c1149f19060"
       },
+      "assets/database/T_MS_BG_S_EP_08.webp": {
+        "size": 15548,
+        "sha256": "b1ee04a0878be55855827b7e55e5c3de23b08988a60fea31af951e38c9d750f2"
+      },
       "assets/database/TAB_EVENT_CASINO.webp": {
         "size": 7372,
         "sha256": "9451bb63bb3263dd488186aaa63f3b699ad1925df648a17c750dabdb42b06930"
@@ -7039,8 +7047,8 @@
         "sha256": "4020837552ca9eabb5f4ce6319d134bd3be842bd9536744f6d23de8e25e02828"
       },
       "assets/database-index.json": {
-        "size": 207404,
-        "sha256": "fe25e6194135ab6806a4c2092866a85e8932c4186a4097ad5dc7163f4a0ababd"
+        "size": 211039,
+        "sha256": "bbf7fccf25fbc8eae0b59c9040079dc944e58dab72636d85bd921842203a2db5"
       },
       "assets/faces/UFS_NKM_UNIT_S_APOSTLE_GILLE.webp": {
         "size": 5808,

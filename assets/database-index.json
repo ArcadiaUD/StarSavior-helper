@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-10 02:23",
+ "built_at": "2026-12-10 05:29",
  "items": {
   "ARCANA_APOSTLE_GILLE_SSR_01.png": "database/ARCANA_APOSTLE_GILLE_SSR_01.webp",
   "ARCANA_APOSTLE_GILLE_SSR_01_S.png": "database/ARCANA_APOSTLE_GILLE_SSR_01_S.webp",
@@ -15,6 +15,7 @@
   "ARCANA_BUNNY_SCISSORS_SSR_01_S.png": "database/ARCANA_BUNNY_SCISSORS_SSR_01_S.webp",
   "ARCANA_BUNNY_SPEAR_SSR_01.png": "database/ARCANA_BUNNY_SPEAR_SSR_01.webp",
   "ARCANA_BUNNY_SPEAR_SSR_01_S.png": "database/ARCANA_BUNNY_SPEAR_SSR_01_S.webp",
+  "ARCANA_CMN_CARD_BACK.png": "database/ARCANA_CMN_CARD_BACK.webp",
   "ARCANA_CONSTRUCT_BOMB_SSR_01.png": "database/ARCANA_CONSTRUCT_BOMB_SSR_01.webp",
   "ARCANA_CONSTRUCT_BOMB_SSR_01_S.png": "database/ARCANA_CONSTRUCT_BOMB_SSR_01_S.webp",
   "ARCANA_CONSTRUCT_GADGET_SSR_01.png": "database/ARCANA_CONSTRUCT_GADGET_SSR_01.webp",
@@ -1089,6 +1090,7 @@
   "T_MS_BG_S_EP_05.png": "database/T_MS_BG_S_EP_05.webp",
   "T_MS_BG_S_EP_06.png": "database/T_MS_BG_S_EP_06.webp",
   "T_MS_BG_S_EP_07.png": "database/T_MS_BG_S_EP_07.webp",
+  "T_MS_BG_S_EP_08.png": "database/T_MS_BG_S_EP_08.webp",
   "UFM_NKM_UNIT_MON_ALDEBARAN_RULER_WHITE.png": "database/UFM_NKM_UNIT_MON_ALDEBARAN_RULER_WHITE.webp",
   "UFM_NKM_UNIT_MON_ARCHIVE_INFORMER_BLACK.png": "database/UFM_NKM_UNIT_MON_ARCHIVE_INFORMER_BLACK.webp",
   "UFM_NKM_UNIT_MON_ARCHIVE_INFORMER_BLUE.png": "database/UFM_NKM_UNIT_MON_ARCHIVE_INFORMER_BLUE.webp",
@@ -3436,6 +3438,7 @@
    "SKILL_WHITEDRAGON_WINDFAN_SPECIAL.png"
   ],
   "stories": [
+   "ARCANA_CMN_CARD_BACK.png",
    "T_MS_BG_S_EP_00.png",
    "T_MS_BG_S_EP_01.png",
    "T_MS_BG_S_EP_02.png",
@@ -3443,7 +3446,8 @@
    "T_MS_BG_S_EP_04.png",
    "T_MS_BG_S_EP_05.png",
    "T_MS_BG_S_EP_06.png",
-   "T_MS_BG_S_EP_07.png"
+   "T_MS_BG_S_EP_07.png",
+   "T_MS_BG_S_EP_08.png"
   ]
  }
 }
