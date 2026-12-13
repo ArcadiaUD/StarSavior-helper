@@ -4,8 +4,8 @@
     "version": "4.0.0",
     "tag": "V4.0",
     "package_url": "https://github.com/ArcadiaUD/StarSavior-helper/releases/download/V4.0/StarSavior.Helper.Neo_4.0.0_x64-setup.exe",
-    "package_size": 53548908,
-    "sha256": "",
+    "package_size": 53569564,
+    "sha256": "5f2f7317437637b0b8eeba6225b6f92e200bc521d10b44488f54b5e8f9824ac8",
     "notes": "已更新V4.0，请重新下载，"
   },
   "mirrors": {
@@ -36,7 +36,7 @@
       "https://gitee.com/wqc19980524/StarSavior-helper/repository/archive/mirror.zip",
       "https://github.com/ArcadiaUD/StarSavior-helper/releases/download/data-2026-12-13.1/data-2026-12-13.1.zip"
     ],
-    "package_size": 81578000,
+    "package_size": 81618910,
     "sha256": "f78efb1630c151563fd00750b2a788e6a4125e9f8f1e081a652c038b1487b81b",
     "total_size": 102540466,
     "file_count": 2402,
