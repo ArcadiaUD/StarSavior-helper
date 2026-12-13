@@ -107,7 +107,8 @@
     "니엘|航行者救援团": "SSR",
     "亚瑟菈|偏爱魔女": "SSR",
     "吉莱": "SSR",
-    "吉莱|执行者": "SSR"
+    "吉莱|执行者": "SSR",
+    "莱希|蝶梦": "SSR"
   },
   "h": 8331,
   "items": [
@@ -327,12 +328,6 @@
       "text": "免疫单次伤害/奶妈"
     },
     {
-      "cell": true,
-      "char": "贝拉",
-      "form": "送货员协会",
-      "group": "T2功能角色"
-    },
-    {
       "abs": true,
       "box": [
         1309,
@@ -390,12 +385,6 @@
       "text": "草叠层/增伤"
     },
     {
-      "cell": true,
-      "char": "佩特拉",
-      "form": "佩特拉联合",
-      "group": "T2功能角色"
-    },
-    {
       "abs": true,
       "box": [
         2496,
@@ -450,7 +439,8 @@
       "cell": true,
       "char": "安娜",
       "form": "NOA城镇守卫",
-      "group": "T1功能角色"
+      "group": "T1功能角色",
+      "note": "SR开花"
     },
     {
       "abs": true,
@@ -573,12 +563,6 @@
       "text": "挂减攻/挂燃烧"
     },
     {
-      "cell": true,
-      "char": "莱希",
-      "form": "流浪者",
-      "group": "T1功能角色"
-    },
-    {
       "abs": true,
       "box": [
         2903,
@@ -597,7 +581,8 @@
       "cell": true,
       "char": "薇丝塔",
       "form": "西部收复部队",
-      "group": "T1功能角色"
+      "group": "T1功能角色",
+      "note": "SR开花"
     },
     {
       "abs": true,
@@ -795,12 +780,6 @@
       "char": "奥米嘉",
       "group": "星辰",
       "tier": "T3"
-    },
-    {
-      "cell": true,
-      "char": "达娜",
-      "group": "星辰",
-      "tier": "T4"
     },
     {
       "cell": true,
@@ -1168,60 +1147,9 @@
     },
     {
       "cell": true,
-      "char": "丝卡蕾",
-      "form": "小暴君",
-      "group": "太阳",
-      "ringColor": "rgb(254, 221, 98)",
-      "tier": "T3"
-    },
-    {
-      "cell": true,
-      "char": "佩特拉",
-      "group": "太阳",
-      "tier": "T3"
-    },
-    {
-      "cell": true,
       "char": "希尔德",
       "group": "太阳",
       "tier": "T3"
-    },
-    {
-      "cell": true,
-      "char": "安娜",
-      "group": "太阳",
-      "tier": "T3"
-    },
-    {
-      "cell": true,
-      "char": "绮拉",
-      "group": "太阳",
-      "tier": "T2"
-    },
-    {
-      "cell": true,
-      "char": "丝卡蕾",
-      "group": "太阳",
-      "tier": "T2"
-    },
-    {
-      "cell": true,
-      "char": "夏尔",
-      "group": "太阳",
-      "tier": "T2"
-    },
-    {
-      "cell": true,
-      "char": "缪莉尔",
-      "group": "太阳",
-      "tier": "T2"
-    },
-    {
-      "cell": true,
-      "char": "露娜",
-      "form": "白珍珠",
-      "group": "太阳",
-      "tier": "T2"
     },
     {
       "cell": true,
@@ -1239,12 +1167,6 @@
       "file": "layers/暗系__矩形 1.png",
       "seq": 119,
       "t": "img"
-    },
-    {
-      "cell": true,
-      "char": "卡奈莉亚",
-      "group": "混沌",
-      "tier": "T0"
     },
     {
       "box": [
@@ -1340,18 +1262,6 @@
     },
     {
       "cell": true,
-      "char": "莱希",
-      "group": "混沌",
-      "tier": "T2"
-    },
-    {
-      "cell": true,
-      "char": "莉迪亚",
-      "group": "混沌",
-      "tier": "T2"
-    },
-    {
-      "cell": true,
       "char": "罗莎莉亚",
       "group": "混沌",
       "tier": "T1"
@@ -1381,7 +1291,8 @@
       "cell": true,
       "char": "克拉丽莎",
       "form": "卡诺普斯警备队",
-      "group": "全场景必练T0.5"
+      "group": "全场景必练T0.5",
+      "note": "SR开花"
     },
     {
       "cell": true,
@@ -1393,7 +1304,8 @@
       "cell": true,
       "char": "亚瑟菈",
       "form": "星光华尔兹",
-      "group": "全场景必练T0.5"
+      "group": "全场景必练T0.5",
+      "note": "刚需三星"
     },
     {
       "cell": true,
@@ -1455,7 +1367,8 @@
       "cell": true,
       "char": "克温",
       "form": "兰帕迪斯",
-      "group": "全场景必练T1"
+      "group": "全场景必练T1",
+      "note": "隐身上位"
     },
     {
       "abs": true,
@@ -1478,13 +1391,6 @@
       "form": "乖巧萌犬",
       "group": "月亮",
       "tier": "T1.5"
-    },
-    {
-      "cell": true,
-      "char": "瑟乐芬",
-      "form": "风月堂",
-      "group": "太阳",
-      "tier": "T3"
     },
     {
       "cell": true,
@@ -1520,13 +1426,6 @@
       "tier": "T0",
       "char": "偏爱魔女",
       "face": "faces/UFS_NKM_UNIT_S_DARK_UNKNOWN.webp"
-    },
-    {
-      "cell": true,
-      "char": "瑟莱丝",
-      "form": "锐利甜心",
-      "group": "太阳",
-      "tier": "T1"
     },
     {
       "cell": true,
@@ -1643,31 +1542,34 @@
       "cell": true,
       "char": "艾黛",
       "form": "莫雷尔海运商会",
-      "group": "T0",
-      "tier": ""
+      "group": "T0主线推图必练（包含输出 承伤 奶量 增伤）",
+      "tier": "",
+      "note": "三星"
     },
     {
       "t": "img",
       "cell": true,
       "char": "M教授",
       "form": "兰帕迪斯",
-      "group": "T0",
-      "tier": ""
+      "group": "T0主线推图必练（包含输出 承伤 奶量 增伤）",
+      "tier": "",
+      "note": "三星"
     },
     {
       "t": "img",
       "cell": true,
       "char": "克拉丽莎",
       "form": "卡诺普斯警备队",
-      "group": "T0",
-      "tier": ""
+      "group": "T0主线推图必练（包含输出 承伤 奶量 增伤）",
+      "tier": "",
+      "note": "SR开花"
     },
     {
       "t": "img",
       "cell": true,
       "char": "瑟莱丝",
       "form": "西部收复部队",
-      "group": "T0",
+      "group": "T0主线推图必练（包含输出 承伤 奶量 增伤）",
       "tier": ""
     },
     {
@@ -1675,7 +1577,7 @@
       "cell": true,
       "char": "瑟莱丝",
       "form": "锐利甜心",
-      "group": "T0",
+      "group": "T0主线推图必练（包含输出 承伤 奶量 增伤）",
       "tier": ""
     },
     {
@@ -1683,7 +1585,7 @@
       "cell": true,
       "char": "亚瑟菈",
       "form": "偏爱魔女",
-      "group": "T0",
+      "group": "T0主线推图必练（包含输出 承伤 奶量 增伤）",
       "tier": ""
     },
     {
@@ -1691,7 +1593,7 @@
       "cell": true,
       "char": "阿莫拉",
       "form": "斯特拉尼斯伯爵家",
-      "group": "T0",
+      "group": "T0主线推图必练（包含输出 承伤 奶量 增伤）",
       "tier": ""
     },
     {
@@ -1699,7 +1601,7 @@
       "cell": true,
       "char": "卡蜜",
       "form": "永恒誓约",
-      "group": "T0",
+      "group": "T0主线推图必练（包含输出 承伤 奶量 增伤）",
       "tier": ""
     },
     {
@@ -1707,7 +1609,7 @@
       "cell": true,
       "char": "微笑",
       "form": "阳光猫娘",
-      "group": "T0.5",
+      "group": "T0.5主线推图必练",
       "tier": ""
     },
     {
@@ -1715,7 +1617,7 @@
       "cell": true,
       "char": "亚瑟菈",
       "form": "星光华尔兹",
-      "group": "T0.5",
+      "group": "T0.5主线推图必练",
       "tier": ""
     },
     {
@@ -1723,7 +1625,7 @@
       "cell": true,
       "char": "吉莱",
       "form": "执行者",
-      "group": "T0.5",
+      "group": "T0.5主线推图必练",
       "tier": ""
     },
     {
@@ -1731,7 +1633,7 @@
       "cell": true,
       "char": "夏尔",
       "form": "莫纳斯提尔之心",
-      "group": "T1",
+      "group": "T1主线推图 可选练",
       "tier": ""
     },
     {
@@ -1739,7 +1641,7 @@
       "cell": true,
       "char": "缇莉雅",
       "form": "执行者",
-      "group": "T1",
+      "group": "T1主线推图 可选练",
       "tier": ""
     },
     {
@@ -1747,7 +1649,7 @@
       "cell": true,
       "char": "克温",
       "form": "兰帕迪斯",
-      "group": "T1",
+      "group": "T1主线推图 可选练",
       "tier": ""
     },
     {
@@ -1755,7 +1657,7 @@
       "cell": true,
       "char": "埃米莉",
       "form": "烛光广场",
-      "group": "T1",
+      "group": "T1主线推图 可选练",
       "tier": ""
     },
     {
@@ -1763,7 +1665,7 @@
       "cell": true,
       "char": "克莉丝特",
       "form": "莫雷尔海运商会",
-      "group": "T1",
+      "group": "T1主线推图 可选练",
       "tier": ""
     },
     {
@@ -1771,7 +1673,7 @@
       "cell": true,
       "char": "安娜",
       "form": "NOA城镇守卫",
-      "group": "T1",
+      "group": "T1主线推图 可选练",
       "tier": ""
     },
     {
@@ -1779,7 +1681,7 @@
       "cell": true,
       "char": "霏",
       "form": "流浪者",
-      "group": "T1",
+      "group": "T1主线推图 可选练",
       "tier": ""
     },
     {
@@ -1787,7 +1689,7 @@
       "cell": true,
       "char": "赛拉",
       "form": "梦魇",
-      "group": "T2",
+      "group": "T2推图对策或下位替代 可选练",
       "tier": ""
     },
     {
@@ -1795,7 +1697,7 @@
       "cell": true,
       "char": "哈莉",
       "form": "地狱救援者",
-      "group": "T2",
+      "group": "T2推图对策或下位替代 可选练",
       "tier": ""
     },
     {
@@ -1803,7 +1705,7 @@
       "cell": true,
       "char": "希尔德",
       "form": "芬里尔小队",
-      "group": "T2",
+      "group": "T2推图对策或下位替代 可选练",
       "tier": ""
     },
     {
@@ -1811,7 +1713,7 @@
       "cell": true,
       "char": "露娜",
       "form": "白珍珠",
-      "group": "T2",
+      "group": "T2推图对策或下位替代 可选练",
       "tier": ""
     },
     {
@@ -1819,7 +1721,7 @@
       "cell": true,
       "char": "缪莉尔",
       "form": "莫诺利斯教团",
-      "group": "T2",
+      "group": "T2推图对策或下位替代 可选练",
       "tier": ""
     },
     {
@@ -1827,7 +1729,7 @@
       "cell": true,
       "char": "薇丝塔",
       "form": "西部收复部队",
-      "group": "T2",
+      "group": "T2推图对策或下位替代 可选练",
       "tier": ""
     },
     {
@@ -1835,8 +1737,163 @@
       "cell": true,
       "char": "芙蕾",
       "form": "莫纳斯提尔骑士团",
-      "group": "T2",
+      "group": "T2推图对策或下位替代 可选练",
       "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "亚瑟菈",
+      "form": "偏爱魔女",
+      "group": "全场景必练T0.5",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "吉莱",
+      "form": "执行者",
+      "group": "全场景必练T1",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "瑟莱丝",
+      "form": "锐利甜心",
+      "group": "全场景必练T1",
+      "tier": ""
+    },
+    {
+      "cell": true,
+      "char": "莱希",
+      "form": "流浪者",
+      "group": "T2功能角色",
+      "tier": ""
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "莱希",
+      "form": "蝶梦",
+      "group": "T1功能角色",
+      "tier": ""
+    },
+    {
+      "cell": true,
+      "char": "瑟莱丝",
+      "form": "锐利甜心",
+      "group": "太阳",
+      "tier": "T0"
+    },
+    {
+      "cell": true,
+      "char": "露娜",
+      "form": "白珍珠",
+      "group": "太阳",
+      "tier": "T1"
+    },
+    {
+      "cell": true,
+      "char": "瑟乐芬",
+      "form": "风月堂",
+      "group": "太阳",
+      "tier": "T4"
+    },
+    {
+      "cell": true,
+      "char": "丝卡蕾",
+      "form": "小暴君",
+      "group": "太阳",
+      "ringColor": "rgb(254, 221, 98)",
+      "tier": "T4"
+    },
+    {
+      "cell": true,
+      "char": "佩特拉",
+      "group": "太阳",
+      "tier": "T4"
+    },
+    {
+      "cell": true,
+      "char": "安娜",
+      "group": "太阳",
+      "tier": "T2"
+    },
+    {
+      "cell": true,
+      "char": "绮拉",
+      "group": "太阳",
+      "tier": "T3"
+    },
+    {
+      "cell": true,
+      "char": "夏尔",
+      "group": "太阳",
+      "tier": "T3"
+    },
+    {
+      "cell": true,
+      "char": "缪莉尔",
+      "group": "太阳",
+      "tier": "T3"
+    },
+    {
+      "cell": true,
+      "char": "丝卡蕾",
+      "group": "太阳",
+      "tier": "T3"
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "莱希",
+      "form": "蝶梦",
+      "group": "太阳",
+      "tier": "T1"
+    },
+    {
+      "cell": true,
+      "char": "达娜",
+      "group": "星辰",
+      "tier": "T3"
+    },
+    {
+      "cell": true,
+      "char": "卡奈莉亚",
+      "group": "混沌",
+      "tier": "T1"
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "吉莱",
+      "form": "执行者",
+      "group": "混沌",
+      "tier": "T0"
+    },
+    {
+      "cell": true,
+      "char": "莉迪亚",
+      "group": "混沌",
+      "tier": "T1"
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "莱希",
+      "form": "流浪者",
+      "group": "混沌",
+      "tier": "T2"
+    },
+    {
+      "t": "img",
+      "cell": true,
+      "char": "艾黛",
+      "form": "莫雷尔海运商会",
+      "group": "T1主线推图 可选练",
+      "tier": "",
+      "note": "自动（蛆）"
     }
   ],
   "w": 3621,
@@ -1856,8 +1913,480 @@
       "混沌"
     ]
   },
+  "story": {
+    "break": {
+      "title": "破防技能汇总及推荐",
+      "items": [
+        {
+          "name": "女儿",
+          "skill": "立方过载",
+          "face": "assets/database/NKM_UNIT_ORBITAL_ARRAY_OMEGA_ILLUST_UI.webp",
+          "char": "",
+          "form": "",
+          "effects": [
+            "回血增伤",
+            "加速"
+          ]
+        },
+        {
+          "name": "男主",
+          "skill": "星之穿刺者",
+          "face": "assets/database/NKM_UNIT_S_VOYAGER_GUNBLADE_ILLUST_UI.webp",
+          "char": "",
+          "form": "",
+          "effects": [
+            "拉条",
+            "双爆增伤"
+          ]
+        },
+        {
+          "name": "丽莎",
+          "skill": "特殊点观测",
+          "face": "assets/database/NKM_UNIT_S_NOA_LISA_ILLUST_UI.webp",
+          "char": "",
+          "form": "",
+          "effects": [
+            "提供4魂",
+            "加攻击/防御"
+          ]
+        },
+        {
+          "name": "大魔女",
+          "skill": "行星净化",
+          "face": "assets/database/NKM_UNIT_S_NOA_ALICIA_ILLUST_UI.webp",
+          "char": "",
+          "form": "",
+          "effects": [
+            "强韧伤害+1",
+            "攻击额外回魂"
+          ]
+        },
+        {
+          "name": "破空船",
+          "skill": "次元强袭",
+          "face": "assets/database/NKM_UNIT_ORBITAL_ARRAY_GLEIPNIRE_ILLUST_UI.webp",
+          "char": "",
+          "form": "",
+          "effects": [
+            "提供4魂",
+            "强韧伤害+1",
+            "攻击力增伤"
+          ]
+        }
+      ],
+      "ps": "自动挡优先选择女儿、男主即可；手动挡可选择大魔女或破空船，下策丽莎也可以。其中破空船是未来战联动，暂时绝版。",
+      "pps": "除女儿外其余全部都是场内造成AOE伤害，主线中会导致不可避免的AOE小怪检测导致胡乱索敌。"
+    },
+    "teams": [
+      {
+        "title": "破韧队",
+        "sub": "开荒首推 / 可全自动",
+        "rows": [
+          {
+            "note": "卡蜜需绑定偏爱",
+            "members": [
+              {
+                "name": "女仆瑟莱丝",
+                "char": "瑟莱丝",
+                "form": "西部收复部队"
+              },
+              {
+                "name": "偏爱魔女",
+                "char": "亚瑟菈",
+                "form": "偏爱魔女"
+              },
+              {
+                "name": "婚纱卡密",
+                "char": "卡蜜",
+                "form": "永恒誓约"
+              },
+              {
+                "name": "吉莱",
+                "char": "吉莱",
+                "form": "执行者"
+              }
+            ],
+            "alts": []
+          },
+          {
+            "note": "无卡蜜直接上盾",
+            "members": [
+              {
+                "name": "女仆瑟莱丝",
+                "char": "瑟莱丝",
+                "form": "西部收复部队"
+              },
+              {
+                "name": "偏爱魔女",
+                "char": "亚瑟菈",
+                "form": "偏爱魔女"
+              },
+              {
+                "name": "木盾艾黛",
+                "char": "艾黛",
+                "form": "莫雷尔海运商会"
+              },
+              {
+                "name": "吉莱",
+                "char": "吉莱",
+                "form": "执行者"
+              }
+            ],
+            "alts": []
+          },
+          {
+            "note": "无女仆可上光奶",
+            "members": [
+              {
+                "name": "礼服亚瑟菈",
+                "char": "亚瑟菈",
+                "form": "星光华尔兹"
+              },
+              {
+                "name": "偏爱魔女",
+                "char": "亚瑟菈",
+                "form": "偏爱魔女"
+              },
+              {
+                "name": "木盾艾黛",
+                "char": "艾黛",
+                "form": "莫雷尔海运商会"
+              },
+              {
+                "name": "吉莱",
+                "char": "吉莱",
+                "form": "执行者"
+              }
+            ]
+          },
+          {
+            "note": "无奶妈可考虑火盾+火枪",
+            "members": [
+              {
+                "name": "克莉丝特",
+                "char": "克莉丝特",
+                "form": "莫雷尔海运商会"
+              },
+              {
+                "name": "偏爱魔女",
+                "char": "亚瑟菈",
+                "form": "偏爱魔女"
+              },
+              {
+                "name": "火盾安娜",
+                "char": "安娜",
+                "form": "NOA城镇守卫"
+              },
+              {
+                "name": "吉莱",
+                "char": "吉莱",
+                "form": "执行者"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "推条队",
+        "sub": "后期必备",
+        "rows": [
+          {
+            "note": "克拉丽莎需绑定教授",
+            "members": [
+              {
+                "name": "教授大人",
+                "char": "M教授",
+                "form": "兰帕迪斯"
+              },
+              {
+                "name": "木盾艾黛",
+                "char": "艾黛",
+                "form": "莫雷尔海运商会"
+              },
+              {
+                "name": "瑟莱丝",
+                "char": "瑟莱丝",
+                "form": "西部收复部队"
+              },
+              {
+                "name": "克拉丽莎",
+                "char": "克拉丽莎",
+                "form": "卡诺普斯警备队"
+              }
+            ]
+          },
+          {
+            "note": "全推条，不留活路",
+            "members": [
+              {
+                "name": "教授大人",
+                "char": "M教授",
+                "form": "兰帕迪斯"
+              },
+              {
+                "name": "野猪哈莉",
+                "char": "哈莉",
+                "form": "地狱救援者"
+              },
+              {
+                "name": "瑟莱丝",
+                "char": "瑟莱丝",
+                "form": "西部收复部队"
+              },
+              {
+                "name": "克拉丽莎",
+                "char": "克拉丽莎",
+                "form": "卡诺普斯警备队"
+              }
+            ]
+          },
+          {
+            "note": "自动推条队",
+            "members": [
+              {
+                "name": "教授大人",
+                "char": "M教授",
+                "form": "兰帕迪斯"
+              },
+              {
+                "name": "火盾安娜",
+                "char": "安娜",
+                "form": "NOA城镇守卫"
+              },
+              {
+                "name": "女仆瑟莱丝",
+                "char": "瑟莱丝",
+                "form": "西部收复部队"
+              },
+              {
+                "name": "克拉丽莎",
+                "char": "克拉丽莎",
+                "form": "卡诺普斯警备队"
+              }
+            ]
+          },
+          {
+            "note": "老式推条队",
+            "members": [
+              {
+                "name": "瑟莱丝",
+                "char": "瑟莱丝",
+                "form": "西部收复部队"
+              },
+              {
+                "name": "木盾艾黛",
+                "char": "艾黛",
+                "form": "莫雷尔海运商会"
+              },
+              {
+                "name": "礼服亚瑟菈",
+                "char": "亚瑟菈",
+                "form": "星光华尔兹"
+              },
+              {
+                "name": "克拉丽莎",
+                "char": "克拉丽莎",
+                "form": "卡诺普斯警备队"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "装备本阵容",
+        "sub": "小头像可替代",
+        "rows": [
+          {
+            "note": "1王阵容",
+            "members": [
+              {
+                "name": "教授大人",
+                "char": "M教授",
+                "form": "兰帕迪斯"
+              },
+              {
+                "name": "克莱儿·无瑕蓝玫瑰​",
+                "char": "克莱儿",
+                "form": "无瑕蓝玫瑰​",
+                "face": "@asset:577d7f20197c6ded"
+              },
+              {
+                "name": "婚纱卡密",
+                "char": "卡蜜",
+                "form": "永恒誓约"
+              },
+              {
+                "name": "瑟莱丝",
+                "char": "瑟莱丝",
+                "form": "西部收复部队"
+              }
+            ],
+            "alts": [
+              {
+                "name": "克莱儿·烛光广场",
+                "char": "克莱儿",
+                "form": "烛光广场",
+                "face": "@asset:04ca2e0c04836571"
+              },
+              {
+                "name": "霏·流浪者",
+                "char": "霏",
+                "form": "流浪者",
+                "face": "@asset:810a440b38ceea30"
+              },
+              {
+                "name": "阿莫拉·斯特拉尼斯伯爵家",
+                "char": "阿莫拉",
+                "form": "斯特拉尼斯伯爵家",
+                "face": "@asset:7de64f278f8293f6"
+              },
+              {
+                "name": "埃米莉·烛光广场",
+                "char": "埃米莉",
+                "form": "烛光广场",
+                "face": "@asset:c4fd6b7c6acaf603"
+              },
+              {
+                "name": "芙蕾·贵族公主",
+                "char": "芙蕾",
+                "form": "贵族公主",
+                "face": "@asset:6bca5629c9799a84"
+              },
+              {
+                "name": "卢格·轨道搜索队",
+                "char": "卢格",
+                "form": "轨道搜索队",
+                "face": "@asset:cf7753f590993899"
+              }
+            ]
+          },
+          {
+            "note": "2王阵容",
+            "members": [
+              {
+                "name": "泳装微笑",
+                "char": "微笑",
+                "form": "阳光猫娘"
+              },
+              {
+                "name": "木盾艾黛",
+                "char": "艾黛",
+                "form": "莫雷尔海运商会"
+              },
+              {
+                "name": "女仆瑟莱丝",
+                "char": "瑟莱丝",
+                "form": "西部收复部队"
+              },
+              {
+                "name": "水盾埃米莉",
+                "char": "埃米莉",
+                "form": "烛光广场"
+              }
+            ],
+            "alts": [
+              {
+                "name": "夏尔·莫纳斯提尔之心",
+                "char": "夏尔",
+                "form": "莫纳斯提尔之心",
+                "face": "@asset:060b58232bbda16b"
+              },
+              {
+                "name": "霏·流浪者",
+                "char": "霏",
+                "form": "流浪者",
+                "face": "@asset:810a440b38ceea30"
+              },
+              {
+                "name": "薇丝塔·西部收复部队",
+                "char": "薇丝塔",
+                "form": "西部收复部队",
+                "face": "@asset:37f52a2155b1949d"
+              },
+              {
+                "name": "亚瑟菈·偏爱魔女",
+                "char": "亚瑟菈",
+                "form": "偏爱魔女",
+                "face": "@asset:31ee42c4ea1acae0"
+              },
+              {
+                "name": "吉莱·执行者",
+                "char": "吉莱",
+                "form": "执行者",
+                "face": "@asset:bc309e51e0824a93"
+              },
+              {
+                "name": "凌·风月堂",
+                "char": "凌",
+                "form": "风月堂",
+                "face": "@asset:58813a7bfd9d8f2e"
+              }
+            ]
+          },
+          {
+            "note": "3王阵容",
+            "members": [
+              {
+                "name": "阿莫拉",
+                "char": "阿莫拉",
+                "form": "斯特拉尼斯伯爵家"
+              },
+              {
+                "name": "木盾艾黛",
+                "char": "艾黛",
+                "form": "莫雷尔海运商会"
+              },
+              {
+                "name": "偏爱魔女",
+                "char": "亚瑟菈",
+                "form": "偏爱魔女"
+              },
+              {
+                "name": "吉莱",
+                "char": "吉莱",
+                "form": "执行者"
+              }
+            ],
+            "alts": [
+              {
+                "name": "希尔德·芬里尔小队",
+                "char": "希尔德",
+                "form": "芬里尔小队",
+                "face": "@asset:2ac2d7063898db15"
+              },
+              {
+                "name": "克拉丽莎·卡诺普斯警备队",
+                "char": "克拉丽莎",
+                "form": "卡诺普斯警备队",
+                "face": "@asset:523a6d90a0a4c446"
+              },
+              {
+                "name": "缇莉雅·执行者",
+                "char": "缇莉雅",
+                "form": "执行者",
+                "face": "@asset:75e5781430557a12"
+              },
+              {
+                "name": "罗莎莉亚·堕落之鹰",
+                "char": "罗莎莉亚",
+                "form": "堕落之鹰",
+                "face": "@asset:33fb083a75dec368"
+              },
+              {
+                "name": "哈莉·地狱救援者",
+                "char": "哈莉",
+                "form": "地狱救援者",
+                "face": "@asset:a227da28469e25c5"
+              }
+            ]
+          }
+        ],
+        "mech": "机制简略：\n1王：开盾后非水属性受击加韧性，受到草属性攻击拉条\n2王：每受击5次减大招CD，我方增益BUFF不到2层及以上攻击后BOSS会拉条，非草属性角色攻击减伤50%\n3王：我方释放非攻击技能后BOSS减大招CD+拉条\n小怪攻击后增加BOSS速度跟攻击，需要AOE清怪。"
+      }
+    ]
+  },
   "bases": {
     "faces": "faces/",
-    "layers": "layers/"
+    "layers": "file:///E:/AI/WORK/StarSavior-helper/NEO/V3.3/assets/tier/board/layers/"
   }
 }

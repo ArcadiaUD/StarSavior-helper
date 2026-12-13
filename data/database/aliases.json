@@ -1,0 +1,270 @@
+{
+  "_说明": "角色昵称/俗称统一档案。输入任意昵称，输出标准角色名（以 journey_kb 数据库名为准）。供面板内所有「需要识别但不确定的名字」复用：宇宙门阵容、攻略头像、练度表队友、卡库等。改这一处，各栏目统一生效。",
+  "version": "2026-12-12.2",
+  "_核验": "A=journey_kb 官方形态称号；B=攻略页名；C=用户 2026-12-12 逐条核验的社区俗称；D=其它栏目已确认（fill_mates）。",
+  "canonical": [
+    "亚瑟菈",
+    "微笑",
+    "露娜",
+    "卡奈莉亚",
+    "贝尔·莉丝",
+    "埃米莉",
+    "夏尔",
+    "卡蜜",
+    "芙蕾",
+    "赛拉",
+    "崔瑞丝",
+    "凌",
+    "克莉丝特",
+    "艾黛",
+    "瑟乐芬",
+    "吉莱",
+    "达娜",
+    "缪莉尔",
+    "艾莉莎",
+    "缇莉雅",
+    "萝贝塔",
+    "卢格",
+    "霏",
+    "艾芬黛尔",
+    "奥米嘉",
+    "瑟莱丝",
+    "莉迪亚",
+    "M教授",
+    "克温",
+    "哈莉",
+    "佩特拉",
+    "丝卡蕾",
+    "克莱儿",
+    "莱希",
+    "塔妮娅",
+    "莉莉",
+    "绮拉",
+    "阿莫拉",
+    "薇丝塔",
+    "安娜",
+    "玛尔希",
+    "贝拉",
+    "娜鲁",
+    "克拉丽莎",
+    "希尔德",
+    "刘米娜",
+    "罗莎莉亚"
+  ],
+  "aliases": {
+    "A_官方形态称号": {
+      "偏爱魔女": "亚瑟菈",
+      "星光华尔兹": "亚瑟菈",
+      "白珍珠": "露娜",
+      "夜幕前夕": "卡奈莉亚",
+      "莫纳斯提尔之心": "夏尔",
+      "永恒誓约": "卡蜜",
+      "贵族公主": "芙蕾",
+      "阳光猫娘": "微笑",
+      "小暴君": "丝卡蕾",
+      "无瑕蓝玫瑰": "克莱儿",
+      "锐利甜心": "瑟莱丝",
+      "乖巧萌犬": "莉迪亚",
+      "蝶梦": "莱希",
+      "花绽祝福": "艾芬黛尔"
+    },
+    "B_攻略页形态": {
+      "兔女郎夏尔": "夏尔",
+      "兔女郎克莱儿": "克莱儿",
+      "兔女郎芙蕾": "芙蕾",
+      "兔女郎斯卡蕾": "丝卡蕾",
+      "泳装露娜": "露娜",
+      "泳装微笑": "微笑",
+      "婚纱卡蜜": "卡蜜",
+      "婚纱艾芬黛尔": "艾芬黛尔",
+      "艾黛(木盾)": "艾黛"
+    },
+    "C_社区俗称_用户核验": {
+      "木盾艾黛": "艾黛",
+      "礼服亚瑟拉": "亚瑟菈",
+      "礼服": "亚瑟菈",
+      "教授大人": "M教授",
+      "女仆瑟莱丝": "瑟莱丝",
+      "婚纱卡密": "卡蜜",
+      "霏大人": "霏",
+      "火龙": "莱希",
+      "大火龙": "莱希",
+      "礼服火龙": "莱希",
+      "小火龙": "丝卡蕾",
+      "礼服莱希大火龙": "莱希",
+      "火枪木盾妈": "克莉丝特",
+      "火枪": "克莉丝特",
+      "木盾妈": "克莉丝特",
+      "女仆莉迪亚": "莉迪亚",
+      "水盾": "埃米莉",
+      "艾米莉": "埃米莉",
+      "格温": "克温",
+      "塞拉": "赛拉",
+      "卡蜜": "卡蜜",
+      "艾黛": "艾黛",
+      "埃米莉": "埃米莉"
+    },
+    "D_其它栏目已确认": {
+      "火盾安娜": "安娜",
+      "野猪哈莉": "哈莉",
+      "SI_NIEL": "니엘"
+    }
+  },
+  "_形态细化": {
+    "_说明": "同一个角色不同形态的俗称。标准名仍是角色本体，形态信息单独记，供取对应形态头像用。form 填头像库页名里的形态称号。",
+    "偏爱魔女": {
+      "角色": "亚瑟菈",
+      "形态": "偏爱魔女"
+    },
+    "礼服火龙": {
+      "角色": "莱希",
+      "形态": "蝶梦"
+    },
+    "礼服莱希大火龙": {
+      "角色": "莱希",
+      "形态": "蝶梦"
+    },
+    "礼服亚瑟拉": {
+      "角色": "亚瑟菈",
+      "形态": "星光华尔兹"
+    },
+    "星光华尔兹": {
+      "角色": "亚瑟菈",
+      "形态": "星光华尔兹"
+    },
+    "女仆瑟莱丝": {
+      "角色": "瑟莱丝",
+      "形态": "锐利甜心"
+    },
+    "锐利甜心": {
+      "角色": "瑟莱丝",
+      "形态": "锐利甜心"
+    },
+    "婚纱卡蜜": {
+      "角色": "卡蜜",
+      "形态": "永恒誓约"
+    },
+    "婚纱卡密": {
+      "角色": "卡蜜",
+      "形态": "永恒誓约"
+    },
+    "永恒誓约": {
+      "角色": "卡蜜",
+      "形态": "永恒誓约"
+    },
+    "女仆莉迪亚": {
+      "角色": "莉迪亚",
+      "形态": "乖巧萌犬"
+    },
+    "乖巧萌犬": {
+      "角色": "莉迪亚",
+      "形态": "乖巧萌犬"
+    },
+    "兔女郎夏尔": {
+      "角色": "夏尔",
+      "形态": "莫纳斯提尔之心"
+    },
+    "泳装微笑": {
+      "角色": "微笑",
+      "形态": "阳光猫娘"
+    },
+    "白珍珠": {
+      "角色": "露娜",
+      "形态": "白珍珠"
+    },
+    "火龙": {
+      "角色": "莱希",
+      "形态": ""
+    },
+    "大火龙": {
+      "角色": "莱希",
+      "形态": ""
+    }
+  },
+  "faceByForm": {
+    "航行者救援团": "UFS_NKM_UNIT_S_STARPIERCER_OMEGA.webp",
+    "星光华尔兹": "UFS_NKM_UNIT_S_DRESS_STRANIS.webp",
+    "偏爱魔女": "UFS_NKM_UNIT_S_DARK_UNKNOWN.webp",
+    "阳光猫娘": "UFS_NKM_UNIT_S_SUMMER_SMILE.webp",
+    "白珍珠": "UFS_NKM_UNIT_S_SUMMER_ORACLE.webp",
+    "流浪者": "UFS_NKM_UNIT_S_INDEPENDENT_DRAGON.webp",
+    "夜幕前夕": "UFS_NKM_UNIT_S_DRESS_LANTERN.webp",
+    "烛光广场": "UFS_NKM_UNIT_S_MAID_SPEAR.webp",
+    "莫纳斯提尔骑士团": "UFS_NKM_UNIT_S_KINGDOM_PRAY.webp",
+    "莫纳斯提尔之心": "UFS_NKM_UNIT_S_BUNNY_KNIGHT.webp",
+    "永恒誓约": "UFS_NKM_UNIT_S_WEDDING_SHIELDER.webp",
+    "贵族公主": "UFS_NKM_UNIT_S_BUNNY_PRAY.webp",
+    "梦魇": "UFS_NKM_UNIT_S_NIGHTMARE_REAPER.webp",
+    "阿塞卢斯协会": "UFS_NKM_UNIT_S_STELLAR_THIEF.webp",
+    "风月堂": "UFS_NKM_UNIT_S_EASTERN_OWL.webp",
+    "莫雷尔海运商会": "UFS_NKM_UNIT_S_INCOGNITA_FLOWER.webp",
+    "执行者": "UFS_NKM_UNIT_S_APOSTLE_TYRIA.webp",
+    "卡诺普斯警备队": "UFS_NKM_UNIT_S_MAGICIAN_SNIPER.webp",
+    "莫诺利斯教团": "UFS_NKM_UNIT_S_SAINTESS_ELF.webp",
+    "轨道搜索队": "UFS_NKM_UNIT_S_NOA_OBSERVER.webp",
+    "奥尔兰家族": "UFS_NKM_UNIT_S_GRACE_DUALSWORD.webp",
+    "花绽祝福": "UFS_NKM_UNIT_S_WEDDING_DUALSWORD.webp",
+    "西部收复部队": "UFS_NKM_UNIT_S_WEST_LANCER.webp",
+    "锐利甜心": "UFS_NKM_UNIT_S_HALLOWEEN_BEAMSWORD.webp",
+    "乖巧萌犬": "UFS_NKM_UNIT_S_HALLOWEEN_ROD.webp",
+    "兰帕迪斯": "UFS_NKM_UNIT_S_DETECTIVE_WATSON.webp",
+    "地狱救援者": "UFS_NKM_UNIT_S_WILD_HOG.webp",
+    "佩特拉联合": "UFS_NKM_UNIT_S_CONSTRUCT_WRENCH.webp",
+    "小暴君": "UFS_NKM_UNIT_S_BUNNY_SCISSORS.webp",
+    "无瑕蓝玫瑰​": "UFS_NKM_UNIT_S_BUNNY_SPEAR.webp",
+    "蝶梦": "UFS_NKM_UNIT_S_DRESS_DRAGON.webp",
+    "绮拉根本没有朋友": "UFS_NKM_UNIT_S_MUTANT_MASK.webp",
+    "斯特拉尼斯伯爵家": "UFS_NKM_UNIT_S_STRANISEARL_ROSEBLADE.webp",
+    "NOA城镇守卫": "UFS_NKM_UNIT_S_OFFICER_POLICE.webp",
+    "送货员协会": "UFS_NKM_UNIT_S_LPU_POST.webp",
+    "芬里尔小队": "UFS_NKM_UNIT_S_COUNTERSIDE_MINA.webp",
+    "堕落之鹰": "UFS_NKM_UNIT_S_COUNTERSIDE_ROSARIA.webp",
+    "亚瑟菈": "UFS_NKM_UNIT_S_VOYAGER_STRANIS.webp",
+    "微笑": "UFS_NKM_UNIT_S_VOYAGER_SMILE.webp",
+    "露娜": "UFS_NKM_UNIT_S_VOYAGER_ORACLE.webp",
+    "卡奈莉亚": "UFS_NKM_UNIT_S_MAID_LANTERN.webp",
+    "贝尔·莉丝": "UFS_NKM_UNIT_S_MAID_BELL.webp",
+    "埃米莉": "UFS_NKM_UNIT_S_MAID_TWOHANDER.webp",
+    "夏尔": "UFS_NKM_UNIT_S_KINGDOM_KNIGHT.webp",
+    "卡蜜": "UFS_NKM_UNIT_S_KINGDOM_SHIELDER.webp",
+    "芙蕾": "UFS_NKM_UNIT_S_KINGDOM_PRAY.webp",
+    "赛拉": "UFS_NKM_UNIT_S_NIGHTMARE_REAPER.webp",
+    "崔瑞丝": "UFS_NKM_UNIT_S_STELLAR_THIEF.webp",
+    "凌": "UFS_NKM_UNIT_S_EASTERN_SWORDMASTER.webp",
+    "克莉丝特": "UFS_NKM_UNIT_S_INCOGNITA_LANDGRAVE.webp",
+    "艾黛": "UFS_NKM_UNIT_S_INCOGNITA_FLOWER.webp",
+    "瑟乐芬": "UFS_NKM_UNIT_S_EASTERN_OWL.webp",
+    "吉莱": "UFS_NKM_UNIT_S_APOSTLE_GILLE.webp",
+    "达娜": "UFS_NKM_UNIT_S_MAGICIAN_DRUID.webp",
+    "缪莉尔": "UFS_NKM_UNIT_S_SAINTESS_DEMON.webp",
+    "艾莉莎": "UFS_NKM_UNIT_S_SAINTESS_ELF.webp",
+    "缇莉雅": "UFS_NKM_UNIT_S_APOSTLE_TYRIA.webp",
+    "萝贝塔": "UFS_NKM_UNIT_S_RECON_KNUCKLE.webp",
+    "卢格": "UFS_NKM_UNIT_S_RECON_AMULET.webp",
+    "霏": "UFS_NKM_UNIT_S_INDEPENDENT_VAGABOND.webp",
+    "艾芬黛尔": "UFS_NKM_UNIT_S_GRACE_DUALSWORD.webp",
+    "奥米嘉": "UFS_NKM_UNIT_S_STARPIERCER_OMEGA.webp",
+    "瑟莱丝": "UFS_NKM_UNIT_S_WEST_BEAMSWORD.webp",
+    "莉迪亚": "UFS_NKM_UNIT_S_WEST_ROD.webp",
+    "M教授": "UFS_NKM_UNIT_S_DETECTIVE_PROFESSOR.webp",
+    "克温": "UFS_NKM_UNIT_S_DETECTIVE_SHERIFF.webp",
+    "哈莉": "UFS_NKM_UNIT_S_WILD_HOG.webp",
+    "佩特拉": "UFS_NKM_UNIT_S_CONSTRUCT_BOMB.webp",
+    "丝卡蕾": "UFS_NKM_UNIT_S_MAID_SCISSORS.webp",
+    "克莱儿": "UFS_NKM_UNIT_S_MAID_SPEAR.webp",
+    "莱希": "UFS_NKM_UNIT_S_INDEPENDENT_DRAGON.webp",
+    "塔妮娅": "UFS_NKM_UNIT_S_CONSTRUCT_GADGET.webp",
+    "莉莉": "UFS_NKM_UNIT_S_DETECTIVE_WATSON.webp",
+    "绮拉": "UFS_NKM_UNIT_S_MUTANT_MASK.webp",
+    "阿莫拉": "UFS_NKM_UNIT_S_STRANISEARL_ROSEBLADE.webp",
+    "薇丝塔": "UFS_NKM_UNIT_S_WEST_LANCER.webp",
+    "安娜": "UFS_NKM_UNIT_S_OFFICER_POLICE.webp",
+    "玛尔希": "UFS_NKM_UNIT_S_CONSTRUCT_WRENCH.webp",
+    "贝拉": "UFS_NKM_UNIT_S_LPU_POST.webp",
+    "娜鲁": "UFS_NKM_UNIT_S_NOA_OBSERVER.webp",
+    "克拉丽莎": "UFS_NKM_UNIT_S_MAGICIAN_SNIPER.webp",
+    "希尔德": "UFS_NKM_UNIT_S_COUNTERSIDE_HILDE.webp",
+    "刘米娜": "UFS_NKM_UNIT_S_COUNTERSIDE_MINA.webp",
+    "罗莎莉亚": "UFS_NKM_UNIT_S_COUNTERSIDE_ROSARIA.webp"
+  }
+}

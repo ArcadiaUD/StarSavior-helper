@@ -23,20 +23,24 @@
     ]
   },
   "data": {
-    "version": "2026-12-10.3",
+    "version": "2026-12-13.1",
     "min_app_version": "4.0.0",
-    "released_at": "2026-12-10T06:00:31+08:00",
+    "released_at": "2026-12-14T00:34:35+08:00",
     "file_base_url": "https://raw.githubusercontent.com/ArcadiaUD/StarSavior-helper/data/",
     "package_url": "",
     "package_size": 0,
     "sha256": "",
-    "total_size": 102159334,
-    "file_count": 2386,
+    "total_size": 102540466,
+    "file_count": 2402,
     "notes": "逐文件清单：客户端按 sha256 只下载变化的文件。",
     "files": {
       "data/codes.json": {
         "size": 1479,
         "sha256": "7197a3c94339c883c40c8dc586a7bc1a8df9e2839b242603d8671925647f6126"
+      },
+      "data/database/aliases.json": {
+        "size": 9542,
+        "sha256": "55d6c841f11824dc4dabeeb5ec0aa32cbc11b09ec568b409706280a9a28abeb4"
       },
       "data/database/arcanas.json": {
         "size": 30844,
@@ -67,32 +71,36 @@
         "sha256": "444012ac65803abc863ad76a0f739709a4492fabecb5082eff80a4a63014e85a"
       },
       "data/database/events.json": {
-        "size": 3157876,
-        "sha256": "759156f995339fec60dc45a7180205fee256f1bfb4eede6ae3a278ff63345a08"
+        "size": 3158013,
+        "sha256": "dca24821dc7edef70569486f83518ae0375ea18e2009ab5b91e068534fca8838"
       },
       "data/database/horse_decks.json": {
-        "size": 3643,
-        "sha256": "28d6dc572a6709b2f665985631d099d2ee7a8013fe93164d3b0eff0090ce932e"
+        "size": 3800,
+        "sha256": "c8090b0e2e79acd1266166630504bd0a3ff9caaf7f4b54198b018f104c9157f7"
+      },
+      "data/database/horse_guide.json": {
+        "size": 1236,
+        "sha256": "cc813d9fd8398cc242b7007e79fff4ab67a864cd59afa475d4d86f799b85af88"
       },
       "data/database/horse_reco.json": {
-        "size": 388,
-        "sha256": "2a6fef52d1e119d9fac99190ddb8475342b75e84cf807c73a655bbf81b6ad3ab"
+        "size": 413,
+        "sha256": "42daf9e1c3a783e18a6f7d6b5d482db94d22a9787aadd2b85330978737573060"
       },
       "data/database/hunts.json": {
         "size": 18668,
         "sha256": "bfad53e304ab8a92ff533633cb1057b0f38bf114069eb03942746a98324314ab"
       },
       "data/database/index.json": {
-        "size": 343,
-        "sha256": "79f61719c1e6b1c268c8c01305e126e310319a25def64f164c01983eec851dd0"
+        "size": 357,
+        "sha256": "f2b345c7bde4ad2ea2b8e124ade8b176fdf57b1ee1e9327447e0f325cf8a2eb3"
       },
       "data/database/operations.json": {
         "size": 47957,
         "sha256": "cbaa00a7164204c071366b64e8a0303d2d4c358dcafff428e5b149130e740bba"
       },
       "data/database/potentials.json": {
-        "size": 83941,
-        "sha256": "3324ca4a331021c0c1a6df860227b6c5ddacc87a8b0be095a56153fc521426af"
+        "size": 86031,
+        "sha256": "ff3b750bc5d05481dbbc55837874467d13bd2d68000250282e30b4489123a206"
       },
       "data/database/resonance.json": {
         "size": 46099,
@@ -117,6 +125,10 @@
       "data/database/unit_aliases.json": {
         "size": 521,
         "sha256": "1a772570d2a438e9a202dbe29c3b115c00191979401e821e56363ec9025b3f4a"
+      },
+      "data/database/universe.json": {
+        "size": 5211,
+        "sha256": "c93fcb83cc34b82e33089e8164e85876038fe848f144616ee5f646e51e52492c"
       },
       "data/database/unreleased.json": {
         "size": 6524,
@@ -200,7 +212,7 @@
       },
       "data/journey-kb.json": {
         "size": 1468208,
-        "sha256": "a82d6b7f0b5d243903352bce0c02f8dfe3b5229699946510a5e6b62d0f839f43"
+        "sha256": "c8085a24d611d1384e14d61d8d5d9c3b5fc7d3e4e48d77fa21c0a73e01af7337"
       },
       "data/news.json": {
         "size": 39091,
@@ -211,8 +223,8 @@
         "sha256": "40a6a17ec408a2d438e6ae94c7a46e61bc70bcd8f657ae9ca1a75cce5258d02e"
       },
       "data/role-sheets.json": {
-        "size": 392508,
-        "sha256": "df66641711bf3eed26f1bae9901d13bd4f9e3161ba682e81f97db47d5e10c898"
+        "size": 403073,
+        "sha256": "bf583be7129f9d22c45053dd7fa9a28aac2aefbc3200e20b72767710d40c59d8"
       },
       "assets/app.ico": {
         "size": 49595,
@@ -7048,7 +7060,7 @@
       },
       "assets/database-index.json": {
         "size": 207587,
-        "sha256": "02d8b3eae70d1e5cfaa5e48e35bd4cdaf1225ab52c4a69ef2bab9a1021e0c585"
+        "sha256": "096491ef348e293bf87787d8b4cb402226d85395f9cbdf7dc1c580ad51bf3311"
       },
       "assets/faces/UFS_NKM_UNIT_S_APOSTLE_GILLE.webp": {
         "size": 5808,
@@ -8266,6 +8278,14 @@
         "size": 8460,
         "sha256": "93319173126cd3e1d83d6e2dc6798ecc7b940394b20817e14a8650b7227eab4b"
       },
+      "assets/role-sheet/faces/UFS_NKM_UNIT_S_DRESS_DRAGON.webp": {
+        "size": 9032,
+        "sha256": "eee204a46f8899d5a3ecb209ce1385c59b46a0c761377569e8aa94fa6c25d0c6"
+      },
+      "assets/role-sheet/faces/UFS_NKM_UNIT_S_DRESS_LANTERN.webp": {
+        "size": 7044,
+        "sha256": "afce809579b13b914dd613b217f1cb0aeb4acd21b84aeec82988faa9e7a53b4f"
+      },
       "assets/role-sheet/faces/UFS_NKM_UNIT_S_DRESS_STRANIS.webp": {
         "size": 8436,
         "sha256": "96d849e66a015147fe3623c1698d72690734217487c518b7154823c849e4418b"
@@ -8442,6 +8462,10 @@
         "size": 21152,
         "sha256": "790fc5a3be2fff7e4aa4d1d847b46868699d069dd96662f7c796399a3c36c1c5"
       },
+      "assets/role-sheet/role-icons/card/7040101.webp": {
+        "size": 31428,
+        "sha256": "60566fe8a02fb6360eb7b9859d8c7f907c89b238a4cc538eb7187ac1da7838be"
+      },
       "assets/role-sheet/role-icons/card/7100301.webp": {
         "size": 24408,
         "sha256": "240f24625a7e3e37ee732c54003536ba61975ff3bba548aaea3951bee7003a39"
@@ -8461,6 +8485,10 @@
       "assets/role-sheet/role-icons/card/7101001.webp": {
         "size": 20216,
         "sha256": "b47e7954caf34b798d1c4a8325b4f7a35b93df648205f16fd3537c8f9cfda8b0"
+      },
+      "assets/role-sheet/role-icons/card/7101101.webp": {
+        "size": 30670,
+        "sha256": "2811171e1862ac4099b6aebda5ef3d2237a4e4be33f484a3c22c26d964d4c728"
       },
       "assets/role-sheet/role-icons/card/7101301.webp": {
         "size": 27336,
@@ -8502,6 +8530,10 @@
         "size": 26726,
         "sha256": "4af7ea592c7081d0cdd498dd15ca6c3993e4a6fbecd01bbc26ba036c2be9dd47"
       },
+      "assets/role-sheet/role-icons/card/7102601.webp": {
+        "size": 22802,
+        "sha256": "bdd7c5ef13edb20d4269420d95e42c536263b56905e4e305de8cfdff1e6ed48a"
+      },
       "assets/role-sheet/role-icons/card/7102901.webp": {
         "size": 22612,
         "sha256": "53e1610886248722dc79da55b10b9e436d745a443729df3f12d7b7b9a631dd46"
@@ -8513,6 +8545,10 @@
       "assets/role-sheet/role-icons/card/7103201.webp": {
         "size": 25548,
         "sha256": "f004bef9299509ec82171c5f94f178b5e6fbfbc76604e04be1aa7a506ba5ea12"
+      },
+      "assets/role-sheet/role-icons/card/7103301.webp": {
+        "size": 23246,
+        "sha256": "3ea884a636d955a536876348bd8e82f4e460455bcff1e9d43b10a14a2ab20010"
       },
       "assets/role-sheet/role-icons/card/7103302.webp": {
         "size": 30238,
@@ -8534,6 +8570,10 @@
         "size": 28258,
         "sha256": "50037858304ef5dc20f495c3dc961d32020f7fb6995466c4bf8afe6076b13523"
       },
+      "assets/role-sheet/role-icons/card/7104301.webp": {
+        "size": 36030,
+        "sha256": "a6482d9820df089100c2c70146be9025eb1d973a42cc8d4e014edb66648ea467"
+      },
       "assets/role-sheet/role-icons/card/7104401.webp": {
         "size": 27414,
         "sha256": "6ba71b945dd5177457d8afbdf9d3ec2ac59e66d27d24f76cc0ba77431935ff44"
@@ -8549,6 +8589,14 @@
       "assets/role-sheet/role-icons/card/7104901.webp": {
         "size": 18504,
         "sha256": "f36479679368de34b1579dd9c44f3715ec1f11b14829e6d1e081dbcbd0f9625b"
+      },
+      "assets/role-sheet/role-icons/card/7105101.webp": {
+        "size": 31664,
+        "sha256": "f2b68f9a9613da2aa98ff7ffab73423f5853d4ff1aef7ad4d331c46d36eacfd6"
+      },
+      "assets/role-sheet/role-icons/card/7105201.webp": {
+        "size": 26722,
+        "sha256": "0ce7e3a54e53bdd23af4d375ea05b171600b0e1c4c20b8b8f4f8927e57f40d55"
       },
       "assets/role-sheet/role-icons/card/7105301.webp": {
         "size": 23238,
@@ -8586,6 +8634,10 @@
         "size": 18672,
         "sha256": "678d3d9ae7ec1448d8e044e0bf9c5cd2aadef9a7645d102af60bf97a4e95a803"
       },
+      "assets/role-sheet/role-icons/card/7106401.webp": {
+        "size": 25958,
+        "sha256": "e72e8ad5f1e888502593b654660bd3f7b92d17fa641bf4fc23756e5e90c74c34"
+      },
       "assets/role-sheet/role-icons/card/7150101.webp": {
         "size": 20326,
         "sha256": "3a4267f6a7c772d7469710a9fadffc971f0325c4ee0d4ed51bec5cc765a17c77"
@@ -8598,9 +8650,17 @@
         "size": 21224,
         "sha256": "7809b311c3f20b9af814875ca446ab1b6db405cbd431ea6dae2e14f8619f0773"
       },
+      "assets/role-sheet/role-icons/card/7150801.webp": {
+        "size": 32082,
+        "sha256": "82d10912a97495608c64740f0142883acc6f6b5ff747561ba65e1463f1640c09"
+      },
       "assets/role-sheet/role-icons/card/7300101.webp": {
         "size": 18872,
         "sha256": "21d7ffc35473a7de40e1972b8b00962e7c24ca61e5f57d6fac6cd0f58e243063"
+      },
+      "assets/role-sheet/role-icons/card/7300201.webp": {
+        "size": 31426,
+        "sha256": "8d3d81f53728c1ea14ffc699defe2732d047c94ec7c14073621fb9a99025b419"
       },
       "assets/role-sheet/role-icons/card/7300301.webp": {
         "size": 21088,
@@ -8743,8 +8803,8 @@
         "sha256": "7f4fb20a14817eaa341f6359418b8c040ae5f6c5d548cc5c8dc17dd9db967c87"
       },
       "assets/tier/board/board.json": {
-        "size": 33950,
-        "sha256": "69cc732e341b32b38c560b726d255e16516c93de15f293e0c424a8c7855ba4a2"
+        "size": 52816,
+        "sha256": "e1dbadc60cd5feef6e13559892c9faed9cc2cb7d5014693c1bcca054fb5d2483"
       },
       "assets/tier/board/board_data.js": {
         "size": 35223,
@@ -9322,6 +9382,10 @@
         "size": 18672,
         "sha256": "678d3d9ae7ec1448d8e044e0bf9c5cd2aadef9a7645d102af60bf97a4e95a803"
       },
+      "assets/tier/sc/cards/7106401.webp": {
+        "size": 25958,
+        "sha256": "e72e8ad5f1e888502593b654660bd3f7b92d17fa641bf4fc23756e5e90c74c34"
+      },
       "assets/tier/sc/cards/7150101.webp": {
         "size": 19732,
         "sha256": "abeb3c7192e018f413e355bc9d5520bea187b823b9e43f8539ad0b6f2d6ac14c"
@@ -9563,8 +9627,8 @@
         "sha256": "b08e0c83dd431023b7d92fe3d0b53ab38d630be9e3b6fa426da7033d9bb196af"
       },
       "assets/tier/sc/sc_board.json": {
-        "size": 29436,
-        "sha256": "3a537e7577d98d19b6b6c3370da95276ca73457f0150a7263f2415d08f3c5da7"
+        "size": 28663,
+        "sha256": "219a5748d57e471c19b5a1d29c1285be9a64c5a1f9bbcf60abdab91189a7bd8f"
       },
       "assets/tier/tier_race.webp": {
         "size": 1924458,
