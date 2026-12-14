@@ -23,20 +23,16 @@
     ]
   },
   "data": {
-    "version": "2026-12-13.1",
+    "version": "2026-12-14.1",
     "min_app_version": "4.0.0",
-    "released_at": "2026-12-14T00:34:35+08:00",
+    "released_at": "2026-12-14T18:53:17+08:00",
     "file_base_url": "https://raw.githubusercontent.com/ArcadiaUD/StarSavior-helper/data/",
-    "package_url": "https://github.com/ArcadiaUD/StarSavior-helper/releases/download/data-2026-12-13.1/data-2026-12-13.1.zip",
-    "package_size": 81618910,
-    "sha256": "f78efb1630c151563fd00750b2a788e6a4125e9f8f1e081a652c038b1487b81b",
-    "package_urls": [
-      "https://gitee.com/wqc19980524/StarSavior-helper/repository/archive/mirror.zip",
-      "https://github.com/ArcadiaUD/StarSavior-helper/releases/download/data-2026-12-13.1/data-2026-12-13.1.zip"
-    ],
-    "total_size": 102540466,
+    "package_url": "",
+    "package_size": 0,
+    "sha256": "",
+    "total_size": 102595889,
     "file_count": 2402,
-    "notes": "整包与逐文件双源：整包走 Gitee 更快，逐文件只下变化的文件。",
+    "notes": "逐文件清单：客户端按 sha256 只下载变化的文件。",
     "files": {
       "data/codes.json": {
         "size": 1479,
@@ -95,8 +91,8 @@
         "sha256": "bfad53e304ab8a92ff533633cb1057b0f38bf114069eb03942746a98324314ab"
       },
       "data/database/index.json": {
-        "size": 357,
-        "sha256": "f2b345c7bde4ad2ea2b8e124ade8b176fdf57b1ee1e9327447e0f325cf8a2eb3"
+        "size": 367,
+        "sha256": "5e8e7e557fc935dd07d527e198e475fc323caa5fec36f7730e5e4240b78d78a0"
       },
       "data/database/operations.json": {
         "size": 47957,
@@ -111,8 +107,8 @@
         "sha256": "3a0bae88b7787b9de62c33cf3bfbabeeea695a1f34c8096a3662ff02457a959d"
       },
       "data/database/roster.json": {
-        "size": 3861040,
-        "sha256": "38f26cb8147adb0434617c7b19ca0c6c38f1f6100c4e8e1be616336551878ab3"
+        "size": 3918844,
+        "sha256": "9703be1f82e4756cc7f979220953127d8c1ad36cd29a0088265ce7eb52286c5f"
       },
       "data/database/status_effects.json": {
         "size": 85397,
@@ -8807,8 +8803,8 @@
         "sha256": "7f4fb20a14817eaa341f6359418b8c040ae5f6c5d548cc5c8dc17dd9db967c87"
       },
       "assets/tier/board/board.json": {
-        "size": 52816,
-        "sha256": "e1dbadc60cd5feef6e13559892c9faed9cc2cb7d5014693c1bcca054fb5d2483"
+        "size": 50425,
+        "sha256": "50254cb673b6afec76076f711907e1b542c0929d1f42bf546709a08b3d355e8c"
       },
       "assets/tier/board/board_data.js": {
         "size": 35223,
