@@ -27,15 +27,15 @@
     ]
   },
   "data": {
-    "version": "2026-12-14.1",
+    "version": "2026-12-17.1",
     "min_app_version": "4.0.0",
-    "released_at": "2026-12-14T18:53:17+08:00",
+    "released_at": "2026-12-17T10:43:28+08:00",
     "file_base_url": "https://raw.githubusercontent.com/ArcadiaUD/StarSavior-helper/data/",
-    "package_url": "https://github.com/ArcadiaUD/StarSavior-helper/releases/download/data-2026-12-14.1/data-2026-12-14.1.zip",
-    "package_size": 81625992,
-    "sha256": "05e2d18628fbcc2e9d947974ff635517ee5d53bf32a4ab969a223ca39162b8ec",
-    "total_size": 102595889,
-    "file_count": 2402,
+    "package_url": "https://github.com/ArcadiaUD/StarSavior-helper/releases/download/data-2026-12-17.1/data-2026-12-17.1.zip",
+    "package_size": 81780158,
+    "sha256": "f6eac3871c27649bcd36103f1330c4504c21cf673bd1397d14254815b341ce17",
+    "total_size": 103243550,
+    "file_count": 2416,
     "notes": "整包与逐文件双源：整包走 Gitee 更快，逐文件只下变化的文件。",
     "files": {
       "data/codes.json": {
@@ -47,24 +47,24 @@
         "sha256": "55d6c841f11824dc4dabeeb5ec0aa32cbc11b09ec568b409706280a9a28abeb4"
       },
       "data/database/arcanas.json": {
-        "size": 30844,
-        "sha256": "c1850609271cd658d435dd6004c2f080984cc412147a12a6f41b20206082a47a"
+        "size": 31209,
+        "sha256": "a43f881a2d93ad18300d2879ea567a55d1ac8fd3bd3f21333001ad58ebd1fdee"
       },
       "data/database/bosses.json": {
-        "size": 3824930,
-        "sha256": "cbc5e8965e319e094689490854cdd94137f88aaa2ea4ffcb46cc145cd2b28dd5"
+        "size": 4031211,
+        "sha256": "31ccce5d4b7680e3a3f682cc19b7636e5758c580d2a8c8519725ed2b353f8e35"
       },
       "data/database/break_skills.json": {
         "size": 21020,
         "sha256": "1eb0104b6b8097e7bbdabb9efbffb5da8a053d777de9b757c3f791732923204b"
       },
       "data/database/corridors.json": {
-        "size": 452519,
-        "sha256": "40a58a4a7baadbe6348c7425c2f0f0e927a0805d9d867c99a42f4e4e0afad630"
+        "size": 495517,
+        "sha256": "676c5b047e18ab365f2e407bce3dad0db7710a42655e3ee26375635489302e87"
       },
       "data/database/enemies.json": {
-        "size": 4439678,
-        "sha256": "5fc87af671532f20cc22c6ca797a7a3fc97a019ad9c7507bf38a21e0752d7e5c"
+        "size": 4698989,
+        "sha256": "4a3d9b7c8337d5ecb89d511f4dc398789429b19fca169af5ebb351090cd73a28"
       },
       "data/database/enemy_skills.json": {
         "size": 348060,
@@ -95,12 +95,12 @@
         "sha256": "bfad53e304ab8a92ff533633cb1057b0f38bf114069eb03942746a98324314ab"
       },
       "data/database/index.json": {
-        "size": 367,
-        "sha256": "5e8e7e557fc935dd07d527e198e475fc323caa5fec36f7730e5e4240b78d78a0"
+        "size": 378,
+        "sha256": "0b55b73c92ee367371aba4537a8522d74bca84a6165d7e410ba2b20cc06e1e6d"
       },
       "data/database/operations.json": {
-        "size": 47957,
-        "sha256": "cbaa00a7164204c071366b64e8a0303d2d4c358dcafff428e5b149130e740bba"
+        "size": 49506,
+        "sha256": "ee4bd0cf1beb593b1e9828114309ec5b38a9c351ef2a151409b7d7fb2866c146"
       },
       "data/database/potentials.json": {
         "size": 86031,
@@ -111,20 +111,20 @@
         "sha256": "3a0bae88b7787b9de62c33cf3bfbabeeea695a1f34c8096a3662ff02457a959d"
       },
       "data/database/roster.json": {
-        "size": 3918844,
-        "sha256": "9703be1f82e4756cc7f979220953127d8c1ad36cd29a0088265ce7eb52286c5f"
+        "size": 3918972,
+        "sha256": "0b1dce41738fffbf6b99a6ef549063cff7654614dc0db9bd89d924dfe79f32e1"
       },
       "data/database/status_effects.json": {
-        "size": 85397,
-        "sha256": "0c6b965399baf4fecba42f95e1af90db585b62530598ad70a8660bae586c1e21"
+        "size": 88291,
+        "sha256": "3c6fcb957e91ef208b2caa5465363a3b52d02b95837b4322b5acb720dd411537"
       },
       "data/database/stories.json": {
-        "size": 5112142,
-        "sha256": "0ac03a28cec4c18096eb383d657fd8d6fa16a4f2235b59457b453e3b22883735"
+        "size": 5111278,
+        "sha256": "64fb60b89e4114bb6228aa5c10a08df616e22841d29666339f8ebd807325b960"
       },
       "data/database/titles.json": {
-        "size": 40696,
-        "sha256": "121c7d63064f2128951b7e9b582cdd73897ea922898e73a85c74f797a3891ce9"
+        "size": 40820,
+        "sha256": "8dfd65994e63150e98773bd5b7e32cfcbe3906b4601a8761f46329821b20f0df"
       },
       "data/database/unit_aliases.json": {
         "size": 521,
@@ -215,8 +215,8 @@
         "sha256": "ffd29584798a291a53256232711113d25e55b80804710b046148874004f19296"
       },
       "data/journey-kb.json": {
-        "size": 1468208,
-        "sha256": "c8085a24d611d1384e14d61d8d5d9c3b5fc7d3e4e48d77fa21c0a73e01af7337"
+        "size": 1474450,
+        "sha256": "9f3fdc11736641c24545cb3ca76f8a5187ff6eaeed5f48469c85a51df610696b"
       },
       "data/news.json": {
         "size": 39091,
@@ -558,6 +558,10 @@
         "size": 11208,
         "sha256": "a86676d98e176caa0eeed99d4b66f0c28169da7d6d5885a845167397949b2c19"
       },
+      "assets/cards/7106501.webp": {
+        "size": 10376,
+        "sha256": "0829f296e26d4304ebcdc7eaf2a1aec3c4ed208c344317d057488386ab39fdc6"
+      },
       "assets/cards/7150101.webp": {
         "size": 11394,
         "sha256": "8a6688525482f2f226d5444bcd8286b05d97bf67c9a411642e2abf4d3fe10036"
@@ -741,6 +745,14 @@
       "assets/database/ARCANA_DRESS_DRAGON_SSR_01_S.webp": {
         "size": 5798,
         "sha256": "cfd127b77ff513c45131dd5f1ba56ad9a18d17a9870e16adc2223b7eb5b11f03"
+      },
+      "assets/database/ARCANA_DRESS_LANTERN_SSR_01.webp": {
+        "size": 12476,
+        "sha256": "a5d31f56d0dc7baf40c3c0aba18e2ee8c8edfa7dc7ae02ef79bc1a46afe0b8d8"
+      },
+      "assets/database/ARCANA_DRESS_LANTERN_SSR_01_S.webp": {
+        "size": 4120,
+        "sha256": "d7a7c2ae52e18abdf8df187924e6675072546d8534258926a1f4757aa815ec93"
       },
       "assets/database/ARCANA_DRESS_STRANIS_SSR_01.webp": {
         "size": 14002,
@@ -1341,6 +1353,22 @@
       "assets/database/BUFF_BOOST_INSIGHT.webp": {
         "size": 1252,
         "sha256": "71a03d00838fd5a81146939e7e43772c3ceba69f0d39a772284010c777552d18"
+      },
+      "assets/database/BUFF_BOSS_COMMON_ATTACK.webp": {
+        "size": 1586,
+        "sha256": "88e61248880ad64568fdadfd4de133719eef0352ddc90d53d7968c048b2b4803"
+      },
+      "assets/database/BUFF_BOSS_COMMON_ATTACK_CANNOTDISPEL.webp": {
+        "size": 1828,
+        "sha256": "c1af71bb046ff3fcc2179cf7bf34d59b7aa49340efc60a27dd4fcc32ff4cabe7"
+      },
+      "assets/database/BUFF_BOSS_COMMON_DEFENSE_CANNOTDISPEL.webp": {
+        "size": 1780,
+        "sha256": "6e1525c56b800c67a9643dd54d1362cc380e98ab5cdfdb67e002388b2dd39beb"
+      },
+      "assets/database/BUFF_BOSS_COMMON_UTILITY_CANNOTDISPEL.webp": {
+        "size": 1946,
+        "sha256": "cec6e8cd50ce915f6e97630e9ed734de5044adc3da52fed5cf8c7632c4e19b45"
       },
       "assets/database/BUFF_BOUQUET.webp": {
         "size": 1818,
@@ -2037,6 +2065,18 @@
       "assets/database/DEBUFF_BLOOD_OATH.webp": {
         "size": 1628,
         "sha256": "3092ef776624b7fb0226362f65ce7a046239e415c8e18528d1f2b3c6daf10d15"
+      },
+      "assets/database/DEBUFF_BOSS_COMMON_ATTACK_CANNOTDISPEL.webp": {
+        "size": 1500,
+        "sha256": "8d5998586468dd5914185d35d7a36d101e42fda0ad5d64677214bf2801a853ff"
+      },
+      "assets/database/DEBUFF_BOSS_COMMON_DEFENSE_CANNOTDISPEL.webp": {
+        "size": 1504,
+        "sha256": "c0edaddecbdd61f9941641410ea9d8a2218de0174a5a6d4a0cfa31bd36caaba7"
+      },
+      "assets/database/DEBUFF_BOSS_COMMON_UTILITY_CANNOTDISPEL.webp": {
+        "size": 1594,
+        "sha256": "2e3a68164bfe3ef458db953aff47c78060f18f41c3a06f5d6af476780975db2e"
       },
       "assets/database/DEBUFF_BRIDESMAID.webp": {
         "size": 1576,
@@ -7063,8 +7103,8 @@
         "sha256": "4020837552ca9eabb5f4ce6319d134bd3be842bd9536744f6d23de8e25e02828"
       },
       "assets/database-index.json": {
-        "size": 207587,
-        "sha256": "096491ef348e293bf87787d8b4cb402226d85395f9cbdf7dc1c580ad51bf3311"
+        "size": 209612,
+        "sha256": "5585bf81bfc322385555c97d0ff4ae49a97d3b561703136d28f32bb27a0a8dea"
       },
       "assets/faces/UFS_NKM_UNIT_S_APOSTLE_GILLE.webp": {
         "size": 5808,
@@ -7262,6 +7302,10 @@
         "size": 8846,
         "sha256": "f2104634d53823dee9b599d89b904b95cf7c1dc9889d542b7b9eab4d79cde6d9"
       },
+      "assets/faces/UFS_NKM_UNIT_S_SKIN_DRESS_LANTERN_VARIANT_RED.webp": {
+        "size": 6966,
+        "sha256": "aedca46f10bec5dbdaf70af6f81008b8dff0e9c7ef88eefb450903920a1ca131"
+      },
       "assets/faces/UFS_NKM_UNIT_S_SKIN_FLOWER_GAUNTLET_VARIANT_BLACK.webp": {
         "size": 7842,
         "sha256": "869af2697abd28d47d93a377ad305b58b1b696aa7262bc549e917a93f7c83577"
@@ -7423,8 +7467,8 @@
         "sha256": "b4137f9e77e906ccf5002e717413db997e9f8d4b690ede10cbd56637a5f2e97c"
       },
       "assets/index.json": {
-        "size": 27852,
-        "sha256": "653ba0ba793ad822251dea4b49d35d0dcbeb8f8fdc9bd6e04ced98106e2147f0"
+        "size": 28212,
+        "sha256": "1e8a022e69305fabcbb83179cf03b8919dd6cd32ad731275982d194c8bde21ad"
       },
       "assets/portraits/NKM_UNIT_S_APOSTLE_GILLE_ILLUST.webp": {
         "size": 24312,
@@ -7805,6 +7849,10 @@
       "assets/portraits/NKM_UNIT_S_SKIN_DRESS_DRAGON_VARIANT_WHITE_ILLUST.webp": {
         "size": 24656,
         "sha256": "67def47aede0703b4606a8691556b2daacf31f1720f7c0ba75a4473ad6656aef"
+      },
+      "assets/portraits/NKM_UNIT_S_SKIN_DRESS_LANTERN_VARIANT_RED_ILLUST.webp": {
+        "size": 19616,
+        "sha256": "23f4af745e2a9ae223ab1f3f0900dc80a1256b7d3fdd91024f1912016d4a9605"
       },
       "assets/portraits/NKM_UNIT_S_SKIN_FLOWER_GAUNTLET_VARIANT_BLACK_ILLUST.webp": {
         "size": 30494,
@@ -8642,6 +8690,10 @@
         "size": 25958,
         "sha256": "e72e8ad5f1e888502593b654660bd3f7b92d17fa641bf4fc23756e5e90c74c34"
       },
+      "assets/role-sheet/role-icons/card/7106501.webp": {
+        "size": 29102,
+        "sha256": "d2e87ed4dacf5196ffa18d9c43d66961e52ce8fce28e8e6dd9a01493f1a26da6"
+      },
       "assets/role-sheet/role-icons/card/7150101.webp": {
         "size": 20326,
         "sha256": "3a4267f6a7c772d7469710a9fadffc971f0325c4ee0d4ed51bec5cc765a17c77"
@@ -9390,6 +9442,10 @@
         "size": 25958,
         "sha256": "e72e8ad5f1e888502593b654660bd3f7b92d17fa641bf4fc23756e5e90c74c34"
       },
+      "assets/tier/sc/cards/7106501.webp": {
+        "size": 29102,
+        "sha256": "d2e87ed4dacf5196ffa18d9c43d66961e52ce8fce28e8e6dd9a01493f1a26da6"
+      },
       "assets/tier/sc/cards/7150101.webp": {
         "size": 19732,
         "sha256": "abeb3c7192e018f413e355bc9d5520bea187b823b9e43f8539ad0b6f2d6ac14c"
@@ -9631,8 +9687,8 @@
         "sha256": "b08e0c83dd431023b7d92fe3d0b53ab38d630be9e3b6fa426da7033d9bb196af"
       },
       "assets/tier/sc/sc_board.json": {
-        "size": 28663,
-        "sha256": "219a5748d57e471c19b5a1d29c1285be9a64c5a1f9bbcf60abdab91189a7bd8f"
+        "size": 31404,
+        "sha256": "ed08bd2b5d7f63280fa98b8a7ba93a63aadf205bc1ee5e5d7910587085ce544d"
       },
       "assets/tier/tier_race.webp": {
         "size": 1924458,
@@ -9649,7 +9705,7 @@
     },
     "package_urls": [
       "https://gitee.com/wqc19980524/StarSavior-helper/repository/archive/mirror.zip",
-      "https://github.com/ArcadiaUD/StarSavior-helper/releases/download/data-2026-12-14.1/data-2026-12-14.1.zip"
+      "https://github.com/ArcadiaUD/StarSavior-helper/releases/download/data-2026-12-17.1/data-2026-12-17.1.zip"
     ]
   },
   "changelog_url": "https://github.com/ArcadiaUD/StarSavior-helper/releases/tag/V4.0"
