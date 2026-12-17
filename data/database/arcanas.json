@@ -1053,6 +1053,19 @@
   "card_img_small": "ARCANA_DRESS_DRAGON_SSR_01_S.png"
  },
  {
+  "id": 7106501,
+  "title": "卡奈莉亚",
+  "name": "黎明之舞",
+  "grade": "SSR",
+  "tag": "体力",
+  "special_tag": "AST_RATE_CRITICAL",
+  "class_tag": "ACT_SAVIOR",
+  "class_name": "救援者",
+  "portrait": "UFS_NKM_UNIT_S_DRESS_LANTERN.png",
+  "card_img": "ARCANA_DRESS_LANTERN_SSR_01.png",
+  "card_img_small": "ARCANA_DRESS_LANTERN_SSR_01_S.png"
+ },
+ {
   "id": 7150101,
   "title": "薇丝塔",
   "name": "心满意足的一餐",
