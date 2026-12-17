@@ -27,12 +27,12 @@
     "min_app_version": "4.0.0",
     "released_at": "2026-12-17T10:43:28+08:00",
     "file_base_url": "https://raw.githubusercontent.com/ArcadiaUD/StarSavior-helper/data/",
-    "package_url": "",
-    "package_size": 0,
-    "sha256": "",
+    "package_url": "https://github.com/ArcadiaUD/StarSavior-helper/releases/download/data-2026-12-17.1/data-2026-12-17.1.zip",
+    "package_size": 81780158,
+    "sha256": "f6eac3871c27649bcd36103f1330c4504c21cf673bd1397d14254815b341ce17",
     "total_size": 103243550,
     "file_count": 2416,
-    "notes": "逐文件清单：客户端按 sha256 只下载变化的文件。",
+    "notes": "整包与逐文件双源：整包走 Gitee 更快，逐文件只下变化的文件。",
     "files": {
       "data/codes.json": {
         "size": 1479,
@@ -9698,7 +9698,11 @@
         "size": 2998904,
         "sha256": "b6a8c5cbf2ff80cf7010ad0ccd69d5c88c996ff7c04c56275d90f65919687e48"
       }
-    }
+    },
+    "package_urls": [
+      "https://gitee.com/wqc19980524/StarSavior-helper/repository/archive/mirror.zip",
+      "https://github.com/ArcadiaUD/StarSavior-helper/releases/download/data-2026-12-17.1/data-2026-12-17.1.zip"
+    ]
   },
   "changelog_url": ""
 }
