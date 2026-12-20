@@ -23,24 +23,24 @@
     ]
   },
   "data": {
-    "version": "2026-12-17.1",
+    "version": "2026-12-20.3",
     "min_app_version": "4.0.0",
-    "released_at": "2026-12-17T10:43:28+08:00",
+    "released_at": "2026-12-20T19:56:37+08:00",
     "file_base_url": "https://raw.githubusercontent.com/ArcadiaUD/StarSavior-helper/data/",
-    "package_url": "https://github.com/ArcadiaUD/StarSavior-helper/releases/download/data-2026-12-17.1/data-2026-12-17.1.zip",
-    "package_size": 81780158,
-    "sha256": "f6eac3871c27649bcd36103f1330c4504c21cf673bd1397d14254815b341ce17",
-    "total_size": 103243550,
+    "package_url": "",
+    "package_size": 0,
+    "sha256": "",
+    "total_size": 103257895,
     "file_count": 2416,
-    "notes": "整包与逐文件双源：整包走 Gitee 更快，逐文件只下变化的文件。",
+    "notes": "逐文件清单：客户端按 sha256 只下载变化的文件。",
     "files": {
       "data/codes.json": {
         "size": 1479,
         "sha256": "7197a3c94339c883c40c8dc586a7bc1a8df9e2839b242603d8671925647f6126"
       },
       "data/database/aliases.json": {
-        "size": 9542,
-        "sha256": "55d6c841f11824dc4dabeeb5ec0aa32cbc11b09ec568b409706280a9a28abeb4"
+        "size": 9815,
+        "sha256": "082de3896b71c0e8cae6eaa352c8bb029aae36cf44199bc1c455e8b269a5ab36"
       },
       "data/database/arcanas.json": {
         "size": 31209,
@@ -127,8 +127,8 @@
         "sha256": "1a772570d2a438e9a202dbe29c3b115c00191979401e821e56363ec9025b3f4a"
       },
       "data/database/universe.json": {
-        "size": 5211,
-        "sha256": "c93fcb83cc34b82e33089e8164e85876038fe848f144616ee5f646e51e52492c"
+        "size": 10182,
+        "sha256": "7e196620be00766b78330478c51b3e20186dc4958d9d2ba7c93542224f7ee12c"
       },
       "data/database/unreleased.json": {
         "size": 6524,
@@ -223,8 +223,8 @@
         "sha256": "40a6a17ec408a2d438e6ae94c7a46e61bc70bcd8f657ae9ca1a75cce5258d02e"
       },
       "data/role-sheets.json": {
-        "size": 403073,
-        "sha256": "bf583be7129f9d22c45053dd7fa9a28aac2aefbc3200e20b72767710d40c59d8"
+        "size": 412174,
+        "sha256": "8a9c53edadd6aecfc6b4d1c5a2f3b207aa7c13808563013b0ad2ff62b3eee345"
       },
       "assets/app.ico": {
         "size": 49595,
@@ -9698,11 +9698,7 @@
         "size": 2998904,
         "sha256": "b6a8c5cbf2ff80cf7010ad0ccd69d5c88c996ff7c04c56275d90f65919687e48"
       }
-    },
-    "package_urls": [
-      "https://gitee.com/wqc19980524/StarSavior-helper/repository/archive/mirror.zip",
-      "https://github.com/ArcadiaUD/StarSavior-helper/releases/download/data-2026-12-17.1/data-2026-12-17.1.zip"
-    ]
+    }
   },
   "changelog_url": ""
 }
