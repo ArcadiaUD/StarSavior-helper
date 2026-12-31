@@ -49,7 +49,9 @@
     "克拉丽莎",
     "希尔德",
     "刘米娜",
-    "罗莎莉亚"
+    "罗莎莉亚",
+    "夏拉",
+    "海瑟尔"
   ],
   "aliases": {
     "A_官方形态称号": {
@@ -104,7 +106,8 @@
       "卡蜜": "卡蜜",
       "艾黛": "艾黛",
       "埃米莉": "埃米莉",
-      "礼服卡奈莉亚": "卡奈莉亚"
+      "礼服卡奈莉亚": "卡奈莉亚",
+      "天使盾": "夏拉"
     },
     "D_其它栏目已确认": {
       "火盾安娜": "安娜",
@@ -275,6 +278,8 @@
     "克拉丽莎": "UFS_NKM_UNIT_S_MAGICIAN_SNIPER.webp",
     "希尔德": "UFS_NKM_UNIT_S_COUNTERSIDE_HILDE.webp",
     "刘米娜": "UFS_NKM_UNIT_S_COUNTERSIDE_MINA.webp",
-    "罗莎莉亚": "UFS_NKM_UNIT_S_COUNTERSIDE_ROSARIA.webp"
+    "罗莎莉亚": "UFS_NKM_UNIT_S_COUNTERSIDE_ROSARIA.webp",
+    "夏拉": "UFS_NKM_UNIT_S_STREGA_FIRSTDOLL.webp",
+    "海瑟尔": "UFS_NKM_UNIT_S_STREGA_HAZEL.webp"
   }
 }
