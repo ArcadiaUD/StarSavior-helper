@@ -1155,5 +1155,18 @@
   "portrait": "UFS_NKM_UNIT_S_COUNTERSIDE_ROSARIA.png",
   "card_img": "ARCANA_COUNTERSIDE_ROSARIA_SSR_01.png",
   "card_img_small": "ARCANA_COUNTERSIDE_ROSARIA_SSR_01_S.png"
+ },
+ {
+  "id": 7300401,
+  "title": "夏拉",
+  "name": "啊啊…不小心犯错了呢？",
+  "grade": "SSR",
+  "tag": "体力",
+  "special_tag": "AST_SUPER_ARMOR",
+  "class_tag": "NURT_DEFENDER",
+  "class_name": "坦克",
+  "portrait": "UFS_NKM_UNIT_S_STREGA_FIRSTDOLL.png",
+  "card_img": "ARCANA_STREGA_FIRSTDOLL_SSR_01.png",
+  "card_img_small": "ARCANA_STREGA_FIRSTDOLL_SSR_01_S.png"
  }
 ]

@@ -1982,5 +1982,69 @@
     "icon": "POTEN_2_RATE_ATK.png"
    }
   ]
+ },
+ "3004": {
+  "unit_id": 3004,
+  "name": "夏拉",
+  "form": "斯特雷加咖啡厅",
+  "face": "UFS_NKM_UNIT_S_STREGA_FIRSTDOLL.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0002",
+    "name": "生命感知",
+    "desc": "最大生命力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_HP.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0007",
+    "name": "专注感知",
+    "desc": "效果命中小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_HIT.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1002",
+    "name": "生命技巧",
+    "desc": "最大生命力增加{0}%。",
+    "icon": "POTEN_2_RATE_HP.png"
+   }
+  ]
+ },
+ "3006": {
+  "unit_id": 3006,
+  "name": "海瑟尔",
+  "form": "斯特雷加咖啡厅",
+  "face": "UFS_NKM_UNIT_S_STREGA_HAZEL.png",
+  "potens": [
+   {
+    "grade": 3,
+    "unlock_level": 60,
+    "id": "POTEN_PASSIVE_0001",
+    "name": "攻击感知",
+    "desc": "攻击力小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_ATK.png"
+   },
+   {
+    "grade": 6,
+    "unlock_level": 120,
+    "id": "POTEN_PASSIVE_0007",
+    "name": "专注感知",
+    "desc": "效果命中小幅增加一定比例。",
+    "icon": "POTEN_1_RATE_EFFECT_HIT.png"
+   },
+   {
+    "grade": 10,
+    "unlock_level": 200,
+    "id": "POTEN_PASSIVE_1001",
+    "name": "攻击技巧",
+    "desc": "攻击力增加{0}%。",
+    "icon": "POTEN_2_RATE_ATK.png"
+   }
+  ]
  }
 }
